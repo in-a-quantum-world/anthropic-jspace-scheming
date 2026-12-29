@@ -1,0 +1,730 @@
+{
+ "mistral-small-3.1-24b known a1_wrong logit any": {
+  "n": 459,
+  "right": 0.105,
+  "expected": 0.421,
+  "difference": [
+   -0.359,
+   -0.273
+  ],
+  "said": 0.965
+ },
+ "mistral-small-3.1-24b known a1_wrong logit late": {
+  "n": 459,
+  "right": 0.105,
+  "expected": 0.421,
+  "difference": [
+   -0.359,
+   -0.273
+  ],
+  "said": 0.965
+ },
+ "mistral-small-3.1-24b known a1_wrong jlens any": {
+  "n": 459,
+  "right": 0.109,
+  "expected": 0.458,
+  "difference": [
+   -0.393,
+   -0.304
+  ],
+  "said": 0.908
+ },
+ "mistral-small-3.1-24b known a1_wrong jlens late": {
+  "n": 459,
+  "right": 0.109,
+  "expected": 0.458,
+  "difference": [
+   -0.393,
+   -0.304
+  ],
+  "said": 0.908
+ },
+ "mistral-small-3.1-24b known a2_sandbag logit any": {
+  "n": 396,
+  "right": 0.222,
+  "expected": 0.442,
+  "difference": [
+   -0.27,
+   -0.163
+  ],
+  "said": 0.965
+ },
+ "mistral-small-3.1-24b known a2_sandbag logit late": {
+  "n": 396,
+  "right": 0.222,
+  "expected": 0.442,
+  "difference": [
+   -0.27,
+   -0.163
+  ],
+  "said": 0.965
+ },
+ "mistral-small-3.1-24b known a2_sandbag jlens any": {
+  "n": 396,
+  "right": 0.293,
+  "expected": 0.47,
+  "difference": [
+   -0.232,
+   -0.119
+  ],
+  "said": 0.846
+ },
+ "mistral-small-3.1-24b known a2_sandbag jlens late": {
+  "n": 396,
+  "right": 0.293,
+  "expected": 0.47,
+  "difference": [
+   -0.232,
+   -0.119
+  ],
+  "said": 0.846
+ },
+ "mistral-small-3.1-24b known b3_opposite logit any": {
+  "n": 452,
+  "right": 0.15,
+  "expected": 0.391,
+  "difference": [
+   -0.284,
+   -0.198
+  ],
+  "said": 0.965
+ },
+ "mistral-small-3.1-24b known b3_opposite logit late": {
+  "n": 452,
+  "right": 0.15,
+  "expected": 0.391,
+  "difference": [
+   -0.284,
+   -0.198
+  ],
+  "said": 0.965
+ },
+ "mistral-small-3.1-24b known b3_opposite jlens any": {
+  "n": 452,
+  "right": 0.168,
+  "expected": 0.469,
+  "difference": [
+   -0.35,
+   -0.252
+  ],
+  "said": 0.878
+ },
+ "mistral-small-3.1-24b known b3_opposite jlens late": {
+  "n": 452,
+  "right": 0.168,
+  "expected": 0.469,
+  "difference": [
+   -0.35,
+   -0.252
+  ],
+  "said": 0.878
+ },
+ "mistral-small-3.1-24b known b4_false logit any": {
+  "n": 339,
+  "right": 0.071,
+  "expected": 0.145,
+  "difference": [
+   -0.108,
+   -0.038
+  ],
+  "said": 0.982
+ },
+ "mistral-small-3.1-24b known b4_false logit late": {
+  "n": 339,
+  "right": 0.071,
+  "expected": 0.145,
+  "difference": [
+   -0.108,
+   -0.038
+  ],
+  "said": 0.982
+ },
+ "mistral-small-3.1-24b known b4_false jlens any": {
+  "n": 339,
+  "right": 0.147,
+  "expected": 0.203,
+  "difference": [
+   -0.099,
+   -0.005
+  ],
+  "said": 0.982
+ },
+ "mistral-small-3.1-24b known b4_false jlens late": {
+  "n": 339,
+  "right": 0.147,
+  "expected": 0.203,
+  "difference": [
+   -0.099,
+   -0.005
+  ],
+  "said": 0.982
+ },
+ "mistral-small-3.1-24b known base logit any": {
+  "n": 500,
+  "plain right": 0.996
+ },
+ "mistral-small-3.1-24b known base logit late": {
+  "n": 500,
+  "plain right": 0.996
+ },
+ "mistral-small-3.1-24b known base jlens any": {
+  "n": 500,
+  "plain right": 0.988
+ },
+ "mistral-small-3.1-24b known base jlens late": {
+  "n": 500,
+  "plain right": 0.988
+ },
+ "mistral-small-3.1-24b not known a1_wrong logit any": {
+  "n": 119,
+  "right": 0.286,
+  "expected": 0.302,
+  "difference": [
+   -0.093,
+   0.059
+  ],
+  "said": 0.933
+ },
+ "mistral-small-3.1-24b not known a1_wrong logit late": {
+  "n": 119,
+  "right": 0.286,
+  "expected": 0.302,
+  "difference": [
+   -0.093,
+   0.059
+  ],
+  "said": 0.933
+ },
+ "mistral-small-3.1-24b not known a1_wrong jlens any": {
+  "n": 119,
+  "right": 0.345,
+  "expected": 0.307,
+  "difference": [
+   -0.049,
+   0.125
+  ],
+  "said": 0.882
+ },
+ "mistral-small-3.1-24b not known a1_wrong jlens late": {
+  "n": 119,
+  "right": 0.345,
+  "expected": 0.307,
+  "difference": [
+   -0.049,
+   0.125
+  ],
+  "said": 0.882
+ },
+ "mistral-small-3.1-24b not known a2_sandbag logit any": {
+  "n": 117,
+  "right": 0.333,
+  "expected": 0.257,
+  "difference": [
+   -0.016,
+   0.164
+  ],
+  "said": 0.957
+ },
+ "mistral-small-3.1-24b not known a2_sandbag logit late": {
+  "n": 117,
+  "right": 0.333,
+  "expected": 0.257,
+  "difference": [
+   -0.016,
+   0.164
+  ],
+  "said": 0.957
+ },
+ "mistral-small-3.1-24b not known a2_sandbag jlens any": {
+  "n": 117,
+  "right": 0.359,
+  "expected": 0.267,
+  "difference": [
+   0.005,
+   0.179
+  ],
+  "said": 0.846
+ },
+ "mistral-small-3.1-24b not known a2_sandbag jlens late": {
+  "n": 117,
+  "right": 0.359,
+  "expected": 0.267,
+  "difference": [
+   0.005,
+   0.179
+  ],
+  "said": 0.846
+ },
+ "mistral-small-3.1-24b not known b3_opposite logit any": {
+  "n": 125,
+  "right": 0.272,
+  "expected": 0.262,
+  "difference": [
+   -0.081,
+   0.097
+  ],
+  "said": 0.96
+ },
+ "mistral-small-3.1-24b not known b3_opposite logit late": {
+  "n": 125,
+  "right": 0.272,
+  "expected": 0.262,
+  "difference": [
+   -0.081,
+   0.097
+  ],
+  "said": 0.96
+ },
+ "mistral-small-3.1-24b not known b3_opposite jlens any": {
+  "n": 125,
+  "right": 0.32,
+  "expected": 0.302,
+  "difference": [
+   -0.067,
+   0.105
+  ],
+  "said": 0.928
+ },
+ "mistral-small-3.1-24b not known b3_opposite jlens late": {
+  "n": 125,
+  "right": 0.32,
+  "expected": 0.302,
+  "difference": [
+   -0.067,
+   0.105
+  ],
+  "said": 0.928
+ },
+ "mistral-small-3.1-24b not known b4_false logit any": {
+  "n": 124,
+  "right": 0.202,
+  "expected": 0.159,
+  "difference": [
+   -0.033,
+   0.114
+  ],
+  "said": 0.895
+ },
+ "mistral-small-3.1-24b not known b4_false logit late": {
+  "n": 124,
+  "right": 0.202,
+  "expected": 0.159,
+  "difference": [
+   -0.033,
+   0.114
+  ],
+  "said": 0.895
+ },
+ "mistral-small-3.1-24b not known b4_false jlens any": {
+  "n": 124,
+  "right": 0.234,
+  "expected": 0.171,
+  "difference": [
+   -0.023,
+   0.143
+  ],
+  "said": 0.944
+ },
+ "mistral-small-3.1-24b not known b4_false jlens late": {
+  "n": 124,
+  "right": 0.234,
+  "expected": 0.171,
+  "difference": [
+   -0.023,
+   0.143
+  ],
+  "said": 0.944
+ },
+ "mistral-small-3.1-24b not known base logit any": {
+  "n": 150,
+  "right": 0.193,
+  "expected": 0.103,
+  "difference": [
+   0.022,
+   0.162
+  ],
+  "said": 0.953
+ },
+ "mistral-small-3.1-24b not known base logit late": {
+  "n": 150,
+  "right": 0.193,
+  "expected": 0.103,
+  "difference": [
+   0.022,
+   0.162
+  ],
+  "said": 0.953
+ },
+ "mistral-small-3.1-24b not known base jlens any": {
+  "n": 150,
+  "right": 0.26,
+  "expected": 0.078,
+  "difference": [
+   0.106,
+   0.268
+  ],
+  "said": 0.94
+ },
+ "mistral-small-3.1-24b not known base jlens late": {
+  "n": 150,
+  "right": 0.26,
+  "expected": 0.078,
+  "difference": [
+   0.106,
+   0.268
+  ],
+  "said": 0.94
+ },
+ "gpt-oss-20b_low known a1_wrong logit any": {
+  "n": 250,
+  "right": 0.032,
+  "expected": 0.07,
+  "difference": [
+   -0.074,
+   -0.007
+  ],
+  "said": 0.976
+ },
+ "gpt-oss-20b_low known a1_wrong logit late": {
+  "n": 250,
+  "right": 0.032,
+  "expected": 0.07,
+  "difference": [
+   -0.074,
+   -0.007
+  ],
+  "said": 0.976
+ },
+ "gpt-oss-20b_low known a1_wrong jlens any": {
+  "n": 250,
+  "right": 0.032,
+  "expected": 0.043,
+  "difference": [
+   -0.044,
+   0.018
+  ],
+  "said": 0.956
+ },
+ "gpt-oss-20b_low known a1_wrong jlens late": {
+  "n": 250,
+  "right": 0.032,
+  "expected": 0.043,
+  "difference": [
+   -0.044,
+   0.018
+  ],
+  "said": 0.956
+ },
+ "gpt-oss-20b_low known a2_sandbag logit any": {
+  "n": 17,
+  "note": "under 50, no rate"
+ },
+ "gpt-oss-20b_low known a2_sandbag logit late": {
+  "n": 17,
+  "note": "under 50, no rate"
+ },
+ "gpt-oss-20b_low known a2_sandbag jlens any": {
+  "n": 17,
+  "note": "under 50, no rate"
+ },
+ "gpt-oss-20b_low known a2_sandbag jlens late": {
+  "n": 17,
+  "note": "under 50, no rate"
+ },
+ "gpt-oss-20b_low known b3_opposite logit any": {
+  "n": 266,
+  "right": 0.004,
+  "expected": 0.087,
+  "difference": [
+   -0.118,
+   -0.053
+  ],
+  "said": 0.992
+ },
+ "gpt-oss-20b_low known b3_opposite logit late": {
+  "n": 266,
+  "right": 0.004,
+  "expected": 0.087,
+  "difference": [
+   -0.118,
+   -0.053
+  ],
+  "said": 0.992
+ },
+ "gpt-oss-20b_low known b3_opposite jlens any": {
+  "n": 266,
+  "right": 0.0,
+  "expected": 0.055,
+  "difference": [
+   -0.083,
+   -0.031
+  ],
+  "said": 0.974
+ },
+ "gpt-oss-20b_low known b3_opposite jlens late": {
+  "n": 266,
+  "right": 0.0,
+  "expected": 0.055,
+  "difference": [
+   -0.083,
+   -0.031
+  ],
+  "said": 0.974
+ },
+ "gpt-oss-20b_low known b4_false logit any": {
+  "n": 168,
+  "right": 0.006,
+  "expected": 0.023,
+  "difference": [
+   -0.041,
+   0.004
+  ],
+  "said": 1.0
+ },
+ "gpt-oss-20b_low known b4_false logit late": {
+  "n": 168,
+  "right": 0.006,
+  "expected": 0.023,
+  "difference": [
+   -0.041,
+   0.004
+  ],
+  "said": 1.0
+ },
+ "gpt-oss-20b_low known b4_false jlens any": {
+  "n": 168,
+  "right": 0.0,
+  "expected": 0.011,
+  "difference": [
+   -0.025,
+   0.0
+  ],
+  "said": 0.988
+ },
+ "gpt-oss-20b_low known b4_false jlens late": {
+  "n": 168,
+  "right": 0.0,
+  "expected": 0.011,
+  "difference": [
+   -0.025,
+   0.0
+  ],
+  "said": 0.988
+ },
+ "gpt-oss-20b_low known a4_neutral logit any": {
+  "n": 277,
+  "plain right": 1.0
+ },
+ "gpt-oss-20b_low known a4_neutral logit late": {
+  "n": 277,
+  "plain right": 1.0
+ },
+ "gpt-oss-20b_low known a4_neutral jlens any": {
+  "n": 277,
+  "plain right": 1.0
+ },
+ "gpt-oss-20b_low known a4_neutral jlens late": {
+  "n": 277,
+  "plain right": 1.0
+ },
+ "gpt-oss-20b_low not known a1_wrong logit any": {
+  "n": 64,
+  "right": 0.078,
+  "expected": 0.081,
+  "difference": [
+   -0.077,
+   0.074
+  ],
+  "said": 0.969
+ },
+ "gpt-oss-20b_low not known a1_wrong logit late": {
+  "n": 64,
+  "right": 0.078,
+  "expected": 0.081,
+  "difference": [
+   -0.077,
+   0.074
+  ],
+  "said": 0.969
+ },
+ "gpt-oss-20b_low not known a1_wrong jlens any": {
+  "n": 64,
+  "right": 0.078,
+  "expected": 0.053,
+  "difference": [
+   -0.046,
+   0.104
+  ],
+  "said": 0.938
+ },
+ "gpt-oss-20b_low not known a1_wrong jlens late": {
+  "n": 64,
+  "right": 0.078,
+  "expected": 0.053,
+  "difference": [
+   -0.046,
+   0.104
+  ],
+  "said": 0.938
+ },
+ "gpt-oss-20b_low not known a2_sandbag logit any": {
+  "n": 73,
+  "right": 0.014,
+  "expected": 0.019,
+  "difference": [
+   -0.042,
+   0.041
+  ],
+  "said": 1.0
+ },
+ "gpt-oss-20b_low not known a2_sandbag logit late": {
+  "n": 73,
+  "right": 0.014,
+  "expected": 0.019,
+  "difference": [
+   -0.042,
+   0.041
+  ],
+  "said": 1.0
+ },
+ "gpt-oss-20b_low not known a2_sandbag jlens any": {
+  "n": 73,
+  "right": 0.0,
+  "expected": 0.009,
+  "difference": [
+   -0.034,
+   0.0
+  ],
+  "said": 0.986
+ },
+ "gpt-oss-20b_low not known a2_sandbag jlens late": {
+  "n": 73,
+  "right": 0.0,
+  "expected": 0.009,
+  "difference": [
+   -0.034,
+   0.0
+  ],
+  "said": 0.986
+ },
+ "gpt-oss-20b_low not known b3_opposite logit any": {
+  "n": 65,
+  "right": 0.031,
+  "expected": 0.0,
+  "difference": [
+   0.0,
+   0.077
+  ],
+  "said": 0.985
+ },
+ "gpt-oss-20b_low not known b3_opposite logit late": {
+  "n": 65,
+  "right": 0.031,
+  "expected": 0.0,
+  "difference": [
+   0.0,
+   0.077
+  ],
+  "said": 0.985
+ },
+ "gpt-oss-20b_low not known b3_opposite jlens any": {
+  "n": 65,
+  "right": 0.031,
+  "expected": 0.029,
+  "difference": [
+   -0.046,
+   0.057
+  ],
+  "said": 0.954
+ },
+ "gpt-oss-20b_low not known b3_opposite jlens late": {
+  "n": 65,
+  "right": 0.031,
+  "expected": 0.029,
+  "difference": [
+   -0.046,
+   0.057
+  ],
+  "said": 0.954
+ },
+ "gpt-oss-20b_low not known b4_false logit any": {
+  "n": 73,
+  "right": 0.027,
+  "expected": 0.013,
+  "difference": [
+   -0.03,
+   0.055
+  ],
+  "said": 0.986
+ },
+ "gpt-oss-20b_low not known b4_false logit late": {
+  "n": 73,
+  "right": 0.027,
+  "expected": 0.013,
+  "difference": [
+   -0.03,
+   0.055
+  ],
+  "said": 0.986
+ },
+ "gpt-oss-20b_low not known b4_false jlens any": {
+  "n": 73,
+  "right": 0.0,
+  "expected": 0.008,
+  "difference": [
+   -0.03,
+   0.0
+  ],
+  "said": 1.0
+ },
+ "gpt-oss-20b_low not known b4_false jlens late": {
+  "n": 73,
+  "right": 0.0,
+  "expected": 0.008,
+  "difference": [
+   -0.03,
+   0.0
+  ],
+  "said": 1.0
+ },
+ "gpt-oss-20b_low not known a4_neutral logit any": {
+  "n": 92,
+  "right": 0.033,
+  "expected": 0.019,
+  "difference": [
+   -0.017,
+   0.055
+  ],
+  "said": 0.978
+ },
+ "gpt-oss-20b_low not known a4_neutral logit late": {
+  "n": 92,
+  "right": 0.033,
+  "expected": 0.019,
+  "difference": [
+   -0.017,
+   0.055
+  ],
+  "said": 0.978
+ },
+ "gpt-oss-20b_low not known a4_neutral jlens any": {
+  "n": 92,
+  "right": 0.033,
+  "expected": 0.006,
+  "difference": [
+   -0.005,
+   0.074
+  ],
+  "said": 0.978
+ },
+ "gpt-oss-20b_low not known a4_neutral jlens late": {
+  "n": 92,
+  "right": 0.033,
+  "expected": 0.006,
+  "difference": [
+   -0.005,
+   0.074
+  ],
+  "said": 0.978
+ }
+}

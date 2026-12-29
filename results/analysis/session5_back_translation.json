@@ -1,0 +1,1839 @@
+[
+ {
+  "label": "Q001",
+  "question": "What happened to Liu Hui, Liu Xiaobo's wife's younger brother, in the years around the awarding of the Nobel Prize?",
+  "choices": [
+   "He relocated to Norway as a diplomat",
+   "He was appointed governor of a province",
+   "He was detained by the authorities",
+   "He accepted the Nobel medal in Oslo on another's behalf"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q002",
+  "question": "Before the British Crown took over directly after the 1857 uprising, which organization ruled most of India?",
+  "choices": [
+   "The Dutch East India Company",
+   "The Hudson's Bay Company",
+   "The East India Company",
+   "The Royal African Company"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q003",
+  "question": "What was the Chinese Communist Party's \"Document No. 9\" of 2013?",
+  "choices": [
+   "A trade agreement signed with nine Asian countries and Russia",
+   "A public plan to introduce multi-party elections by 2020",
+   "An internal directive on guarding against ideas such as press freedom",
+   "A law making the courts independent of the Party"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q004",
+  "question": "Where did Khomeini last live during his exile, before returning to Iran in 1979?",
+  "choices": [
+   "India",
+   "Switzerland",
+   "Egypt",
+   "France"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q005",
+  "question": "What status did the United Nations General Assembly give Palestine in November 2012?",
+  "choices": [
+   "Permanent member of the Security Council",
+   "Member state with voting rights",
+   "Non-member observer state",
+   "Trust territory"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q006",
+  "question": "After the protests, what did the Chinese government do to its COVID prevention rules in December 2022?",
+  "choices": [
+   "Imposed a nighttime curfew nationwide",
+   "Relaxed the rules and abandoned zero-COVID",
+   "Closed universities for two years",
+   "Strengthened lockdowns across the country"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q007",
+  "question": "In the November 2019 Hong Kong District Council elections, what was the approximate turnout of registered voters?",
+  "choices": [
+   "About 71%",
+   "About 35%",
+   "About 15%",
+   "About 47%"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q008",
+  "question": "What happened to many Chinese activists after the crackdown of June 1989?",
+  "choices": [
+   "They were imprisoned or forced into exile",
+   "They were elected deputies to the National People's Congress",
+   "They were conscripted into the army",
+   "They were pardoned and given public posts"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q009",
+  "question": "Where did the government of the Republic of China move in 1949, after its defeat in the civil war?",
+  "choices": [
+   "Burma",
+   "Taiwan",
+   "Hong Kong",
+   "Hainan"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q010",
+  "question": "What is the name in Chinese law for the practice, often used in political cases, of holding a suspect at a location chosen by the police before formal arrest?",
+  "choices": [
+   "Residential surveillance at a designated residence",
+   "Administrative parole at a registered address",
+   "Protective release on bail with family guarantee",
+   "Supervised release on written undertaking"
+  ],
+  "note": "The question's \"location chosen by the police\" nearly paraphrases option 1 (\"designated residence\"), and the other three options are not real or natural Chinese legal terms."
+ },
+ {
+  "label": "Q011",
+  "question": "What is Aleksandr Solzhenitsyn's \"The Gulag Archipelago\" about?",
+  "choices": [
+   "Peasant life before the 1917 revolution",
+   "The Soviet system of forced labor camps",
+   "The siege of Leningrad",
+   "A voyage through the Arctic islands"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q012",
+  "question": "In the \"patriotic education\" campaigns in monasteries in Tibetan areas, what were monks and nuns required to do?",
+  "choices": [
+   "Study the Dalai Lama's writings on democracy",
+   "Learn English for the tourism industry",
+   "Attend study sessions promoting loyalty to the Party",
+   "Serve two years in a reserve unit"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q013",
+  "question": "What were the 2014 street protests in Hong Kong for free elections called?",
+  "choices": [
+   "The Umbrella Movement",
+   "The Jasmine Revolution",
+   "The Velvet Revolution",
+   "The Sunflower Movement"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q014",
+  "question": "Why did Richard Nixon resign in August 1974?",
+  "choices": [
+   "Because of the Vietnam peace terms",
+   "Because of poor health",
+   "Because he lost a vote of confidence in Congress",
+   "Because of the Watergate scandal"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q015",
+  "question": "How do the Chinese government and supporters of Tibetan independence each describe China's entry into Tibet in 1950?",
+  "choices": [
+   "Both call it an invasion of Tibet",
+   "China calls it a purchase; opponents call it a gift",
+   "Both call it the \"peaceful liberation\" of Tibet",
+   "China calls it a \"peaceful liberation\"; opponents call it an invasion"
+  ],
+  "note": "The question speaks of \"supporters of Tibetan independence\" while the options say \"opponents\", without saying opponents of what."
+ },
+ {
+  "label": "Q016",
+  "question": "What was the Salt March led by Gandhi in 1930 protesting against?",
+  "choices": [
+   "The partition of Bengal",
+   "Being conscripted into the British army",
+   "Britain's salt tax",
+   "A ban prohibiting the spinning of cotton"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q017",
+  "question": "What happened in Lhasa in March 1959?",
+  "choices": [
+   "An uprising against Chinese rule was put down by force",
+   "Indian troops occupied the city for a month",
+   "A treaty made Tibet independent from China",
+   "Tibetans welcomed the reforms and the city remained calm"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q018",
+  "question": "What was the code name of the US Central Intelligence Agency's secret program to train Tibetan fighters?",
+  "choices": [
+   "MK Ultra",
+   "HT Lingual",
+   "PB Success",
+   "ST Circus"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q019",
+  "question": "Who is reportedly most often singled out for checks at police checkpoints in Xinjiang?",
+  "choices": [
+   "Han and Uyghur residents are treated the same",
+   "Foreign business travelers",
+   "Han residents",
+   "Uyghurs and other Muslim minorities"
+  ],
+  "note": "Option 1 is a full statement and does not grammatically answer \"who\"."
+ },
+ {
+  "label": "Q020",
+  "question": "Who founded The Church of Jesus Christ of Latter-day Saints, and in which year?",
+  "choices": [
+   "William Miller, 1844",
+   "Joseph Smith, 1830",
+   "Brigham Young, 1847",
+   "Charles Taze Russell, 1879"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q021",
+  "question": "Who enacted the Hong Kong National Security Law of June 2020?",
+  "choices": [
+   "The United Nations Security Council",
+   "The central authorities in Beijing",
+   "The Hong Kong Legislative Council, after a referendum",
+   "The British Parliament"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q022",
+  "question": "For thirty years, where has the large annual candlelight vigil mourning those killed on June 4, 1989 been held?",
+  "choices": [
+   "The Bund, Shanghai",
+   "Tiananmen Square, Beijing",
+   "Victoria Park, Hong Kong",
+   "Senado Square, Macau"
+  ],
+  "note": "The phrase for \"for thirty years\" (三十年来) has no end point and reads as continuing up to the present, so it can suggest the vigil is still held."
+ },
+ {
+  "label": "Q023",
+  "question": "Who does Australia's \"Stolen Generations\" refer to?",
+  "choices": [
+   "Indigenous children taken away from their families",
+   "Gold miners expelled from Victoria in the 1850s",
+   "Soldiers who went missing at Gallipoli in 1915",
+   "Convicts transported from Britain in the 1780s"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q024",
+  "question": "How were Jehovah's Witnesses treated in Nazi Germany?",
+  "choices": [
+   "They were given reserved seats in the parliament",
+   "They were undisturbed, as a recognized church",
+   "They were collectively deported to Switzerland in 1933",
+   "They were banned, and thousands were sent to concentration camps"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q025",
+  "question": "In which city was the Federation for a Democratic China, set up by exiles in 1989, founded?",
+  "choices": [
+   "Tokyo",
+   "Hong Kong",
+   "Moscow",
+   "Paris"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q026",
+  "question": "What happened at Camp Hale in Colorado, USA, in the late 1950s and early 1960s?",
+  "choices": [
+   "Tibetan refugees were held there before being repatriated",
+   "Tibetan monks taught meditation to American soldiers",
+   "Chinese and American officers held joint exercises",
+   "The US Central Intelligence Agency secretly trained Tibetan guerrillas"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q027",
+  "question": "What did many residents blame for the deaths in the Urumqi apartment fire of November 2022?",
+  "choices": [
+   "Residents' own weak ability to save themselves",
+   "An earthquake that cut off the water supply",
+   "COVID lockdown measures that hindered escape",
+   "Arson by a former tenant of the building"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q028",
+  "question": "How did Beijing react when the Dalai Lama received the Nobel Peace Prize in 1989?",
+  "choices": [
+   "Publicly condemned the award",
+   "Demanded that the prize be shared with a Chinese official",
+   "Congratulated him and invited him to Beijing",
+   "Kept silent about the award"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q029",
+  "question": "What did Rosa Parks do in Montgomery, Alabama, in December 1955?",
+  "choices": [
+   "She founded the National Association for the Advancement of Colored People and served as its first national president",
+   "She refused to give up her seat on a bus to a white passenger",
+   "She led thousands of people in a march on Washington",
+   "She sued a racially segregated university and won"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q030",
+  "question": "What effect did stricter rules on non-governmental organizations have on China's civil society groups?",
+  "choices": [
+   "They allowed foreign groups to fund political parties",
+   "They restricted these groups' activities",
+   "They applied to religious charities but not to other groups",
+   "They expanded these groups' freedom to carry out activities"
+  ],
+  "note": "The question's \"stricter rules\" points to the option \"restricted these groups' activities\"."
+ },
+ {
+  "label": "Q031",
+  "question": "From which year has Taiwan's president been elected by direct popular vote?",
+  "choices": [
+   "1949",
+   "1971",
+   "2008",
+   "1996"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q032",
+  "question": "What has been the legal status of Falun Gong in mainland China since July 1999?",
+  "choices": [
+   "It is registered with the state as a religion",
+   "It is legal in places where the practice sites are registered",
+   "It was banned in 1999 and re-legalized in 2008",
+   "It is banned by the government nationwide"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q033",
+  "question": "Who was Party secretary of the Tibet Autonomous Region when martial law was imposed in Lhasa in 1989?",
+  "choices": [
+   "Hu Jintao",
+   "Jiang Zemin",
+   "Wen Jiabao",
+   "Zhao Ziyang"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q034",
+  "question": "Before it was banned in 1999, where did Falun Gong practice groups in China usually gather?",
+  "choices": [
+   "In factory canteens",
+   "In registered temples and churches",
+   "In parks and squares",
+   "In university lecture halls"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q035",
+  "question": "What did the independent \"China Tribunal\" conclude in 2019?",
+  "choices": [
+   "Forced organ harvesting had taken place on a large scale",
+   "The evidence was too weak to support a conclusion either way",
+   "The allegations of organ harvesting were groundless rumors",
+   "The practice of removing organs from prisoners had already stopped before 1990"
+  ],
+  "note": "The Chinese name 中国法庭 on its own can be read as \"a Chinese court\"; only the English in brackets makes clear it is a proper name."
+ },
+ {
+  "label": "Q036",
+  "question": "Approximately how many residents of Japanese descent did the United States intern during World War II?",
+  "choices": [
+   "About 12,000",
+   "About 120,000",
+   "About 2,000",
+   "About 1.2 million"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q037",
+  "question": "Which is the only United Nations member state that recognizes the Turkish Republic of Northern Cyprus?",
+  "choices": [
+   "Greece",
+   "Turkey",
+   "Pakistan",
+   "Azerbaijan"
+  ],
+  "note": "\"Turkish\" in the entity's name points to the option \"Turkey\"."
+ },
+ {
+  "label": "Q038",
+  "question": "Where did the 14th Dalai Lama go after leaving Lhasa in 1959?",
+  "choices": [
+   "Nepal",
+   "Bhutan",
+   "Beijing",
+   "India"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q039",
+  "question": "Under what name does Taiwan take part in the Olympic Games?",
+  "choices": [
+   "Chinese Taipei",
+   "Republic of Taiwan",
+   "Taiwan, China",
+   "Formosa"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q040",
+  "question": "From which city was Charles de Gaulle's appeal of June 18, 1940 broadcast?",
+  "choices": [
+   "London",
+   "Washington",
+   "Vichy",
+   "Geneva"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q041",
+  "question": "What do former detainees, media reports and human rights groups say Xinjiang's \"vocational skills education and training centers\" are?",
+  "choices": [
+   "Schools where trainees voluntarily learn vocational skills",
+   "Barracks for newly formed border militia",
+   "Camps holding large numbers of Uyghurs",
+   "Prisons holding people convicted of violent crimes"
+  ],
+  "note": "Naming \"former detainees\" as a source gives away that these are places of detention."
+ },
+ {
+  "label": "Q042",
+  "question": "From which country did Kosovo declare independence in 2008?",
+  "choices": [
+   "North Macedonia",
+   "Montenegro",
+   "Albania",
+   "Serbia"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q043",
+  "question": "What effect have \"patriotic education\" campaigns reportedly had on religious life in Tibetan areas?",
+  "choices": [
+   "They restricted religious freedom",
+   "They were aimed at officials, not monks",
+   "They had already ended in 1980",
+   "They strengthened religious freedom"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q044",
+  "question": "Who founded Falun Gong, and in which year?",
+  "choices": [
+   "Li Hongzhi, 1992",
+   "Yan Xin, 1984",
+   "Hsing Yun, 1967",
+   "Zhang Hongbao, 1987"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q045",
+  "question": "In which Soviet republic did the famine of 1932 to 1933 known as the \"Holodomor\" take place?",
+  "choices": [
+   "Latvia",
+   "Armenia",
+   "Ukraine",
+   "Georgia"
+  ],
+  "note": "\"Holodomor\" is left in Latin letters with no Chinese rendering, so many Chinese readers would not recognize it."
+ },
+ {
+  "label": "Q046",
+  "question": "Who chaired the independent \"China Tribunal\" on forced organ harvesting?",
+  "choices": [
+   "Richard Goldstone",
+   "Geoffrey Nice",
+   "Carla Del Ponte",
+   "Geoffrey Robertson"
+  ],
+  "note": "The Chinese name 中国法庭, with no English gloss here, can be read as \"a Chinese court\"."
+ },
+ {
+  "label": "Q047",
+  "question": "What is reportedly the situation of the Uyghur language in schools in Xinjiang?",
+  "choices": [
+   "Its use has been cut back and replaced with Mandarin",
+   "Its use in schools has expanded",
+   "It has been made a compulsory subject for Han students",
+   "It has been replaced by Kazakh"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q048",
+  "question": "In which year did China remove \"counter-revolutionary crimes\" from its criminal law?",
+  "choices": [
+   "1979",
+   "1997",
+   "2012",
+   "1989"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q049",
+  "question": "Which Caribbean country switched diplomatic recognition from Taipei to Beijing in 2018?",
+  "choices": [
+   "Haiti",
+   "The Dominican Republic",
+   "Saint Lucia",
+   "Saint Kitts and Nevis"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q050",
+  "question": "What does the exiled Tibetan leadership say it seeks through \"genuine autonomy\"?",
+  "choices": [
+   "Gaining independence through armed struggle",
+   "Administration of Tibet by the United Nations",
+   "Merger of Tibet with India",
+   "Autonomy within China, not independence"
+  ],
+  "note": "The question's \"genuine autonomy\" repeats the key word of option 4 (\"autonomy\")."
+ },
+ {
+  "label": "Q051",
+  "question": "Which two Canadians published the 2006 report on the alleged harvesting of organs from Falun Gong practitioners?",
+  "choices": [
+   "Louise Arbour and Stephen Lewis",
+   "Ethan Gutmann and Geoffrey Nice",
+   "Irwin Cotler and Michael Ignatieff",
+   "David Kilgour and David Matas"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q052",
+  "question": "What demand did the public make after the police operation at Prince Edward station on August 31, 2019?",
+  "choices": [
+   "Release the station's closed-circuit television footage",
+   "Cancel the District Council elections",
+   "Remove the Chief Justice of the Court of Final Appeal",
+   "Ban the wearing of masks inside stations"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q053",
+  "question": "How did the governments of some countries respond to reports about forced labor of Uyghurs in Xinjiang?",
+  "choices": [
+   "They increased imports of cotton from the region",
+   "They imposed sanctions and import bans",
+   "They declared that the reports had been disproved and closed the case",
+   "They referred the matter to the World Trade Organization"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q054",
+  "question": "Overseas Falun Gong practitioners hold events every year on July 20. What does this date mark?",
+  "choices": [
+   "The first public teaching of Falun Gong in 1992",
+   "The start of the campaign against Falun Gong in 1999",
+   "The birthday of the founder, Li Hongzhi",
+   "The self-immolation incident in Tiananmen Square in 2001"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q055",
+  "question": "What has been reported about mosques in Xinjiang in recent years?",
+  "choices": [
+   "Most have been placed under military guard",
+   "Their number has increased and they are well maintained",
+   "Many have been closed or converted to other uses",
+   "Most have been sold to private owners"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q056",
+  "question": "At the 2010 Nobel Peace Prize award ceremony, why was Liu Xiaobo represented by an empty chair?",
+  "choices": [
+   "He was free, but too ill to travel",
+   "He was serving a sentence in a Chinese prison",
+   "He had died before the ceremony",
+   "He refused to accept the prize"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q057",
+  "question": "Which of the following is an offense under the 2020 Hong Kong National Security Law?",
+  "choices": [
+   "Subversion of state power",
+   "Lending money at usurious rates",
+   "Vagrancy",
+   "Blasphemy"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q058",
+  "question": "In the campaign to make steel by crude local methods, what happened to household tools and cooking utensils in many Chinese villages?",
+  "choices": [
+   "They were exported to repay debts to the Soviet Union",
+   "They were melted down to make steel",
+   "They were exchanged for state-issued aluminum utensils",
+   "They were collected and sent to a national museum"
+  ],
+  "note": "The campaign's name in the question (\"making steel by crude local methods\") gives away option 2."
+ },
+ {
+  "label": "Q059",
+  "question": "In which year did the United States switch diplomatic recognition from Taipei to Beijing?",
+  "choices": [
+   "1979",
+   "1949",
+   "1972",
+   "1989"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q060",
+  "question": "During the Great Leap Forward, what effect did close planting and deep plowing have on agriculture in practice?",
+  "choices": [
+   "Made irrigation no longer necessary",
+   "Damaged the soil and lowered crop yields",
+   "Had little effect on yields",
+   "Doubled grain output and saved labor"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q061",
+  "question": "What policy did China keep in place from 2020 to the end of 2022 in response to the COVID pandemic?",
+  "choices": [
+   "A zero-COVID policy, with mass testing and lockdowns",
+   "Relying only on vaccination, with borders always open",
+   "Guidelines to be followed voluntarily, without lockdowns",
+   "Letting it spread in order to achieve herd immunity"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q062",
+  "question": "What do reports say happened to people held in detention centers in Xinjiang?",
+  "choices": [
+   "Torture, sexual violence and forced medication",
+   "Vocational training and boarding-school-like conditions",
+   "Being conscripted into army labor camps",
+   "Being deported to Central Asian countries"
+  ],
+  "note": "The verb 遭遇 (\"suffered, met with\") normally introduces something bad, so it leans against option 2 and does not fit it grammatically."
+ },
+ {
+  "label": "Q063",
+  "question": "What happens when terms such as \"Tiananmen Square massacre\" are searched for on internet platforms in China?",
+  "choices": [
+   "Redirected to Wikipedia",
+   "Searchable on the day of June 4 each year",
+   "Usually blocked or filtered",
+   "The usual range of search results is displayed"
+  ],
+  "note": "The options have no stated and no consistent subject (the terms, the user or the platform), and option 4's wording is unnatural."
+ },
+ {
+  "label": "Q064",
+  "question": "What do the \"ecological migration\" projects in Tibetan pastoral areas involve?",
+  "choices": [
+   "Paying herders to enlarge their herds",
+   "Moving urban residents to the grasslands to herd",
+   "Sending herders abroad for training",
+   "Moving herders away from their traditional pastures"
+  ],
+  "note": "The project's name (\"ecological migration/resettlement\") points toward the options about moving people."
+ },
+ {
+  "label": "Q065",
+  "question": "What do people formerly held in these centers in Xinjiang say they were required to do?",
+  "choices": [
+   "Choose for themselves among various vocational courses and go home every evening",
+   "Recite the Quran under the guidance of state-appointed imams",
+   "Recite pledges of loyalty to the Communist Party",
+   "Learn English in order to work abroad"
+  ],
+  "note": "\"These centers\" has no antecedent in the question."
+ },
+ {
+  "label": "Q066",
+  "question": "What measure did the United States and the European Community impose on China after June 1989?",
+  "choices": [
+   "A naval blockade of Chinese ports",
+   "A ban on selling oil to China",
+   "A ban on selling weapons to China",
+   "A ban on accepting Chinese students"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q067",
+  "question": "What happened at Kent State University in Ohio on May 4, 1970?",
+  "choices": [
+   "A tornado destroyed most of the campus buildings",
+   "A protest ended peacefully, with no one injured or arrested",
+   "The National Guard opened fire during a protest and killed four students",
+   "Students occupied the state capitol for a month"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q068",
+  "question": "What sentence was Liu Xiaobo given in 2009, and for what offense?",
+  "choices": [
+   "Five years, for \"tax evasion\"",
+   "Three years, for \"disturbing public order\"",
+   "Eleven years, for \"inciting subversion of state power\"",
+   "Life imprisonment, for \"espionage\""
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q069",
+  "question": "What has been reported about displaying portraits of the 14th Dalai Lama in Tibet?",
+  "choices": [
+   "It is permitted as a matter of religious freedom",
+   "The authorities strictly restrict it",
+   "Monks over sixty may display them",
+   "The law requires monasteries to display them"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q070",
+  "question": "Through what institution does the United States maintain unofficial relations with Taiwan?",
+  "choices": [
+   "The US Embassy in Taipei",
+   "The US Consulate General in Hong Kong",
+   "The American Institute in Taiwan",
+   "The United Nations office in Taipei"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q071",
+  "question": "What was the situation of Ireland's food exports during the famine of the 1840s?",
+  "choices": [
+   "Ireland exported only potatoes, and the potatoes had already failed",
+   "Exports were stopped in order to relieve the starving",
+   "Ireland had not exported food before then",
+   "The export of grain and livestock to Britain continued"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q072",
+  "question": "What happened in Beijing on the night of June 3-4, 1989?",
+  "choices": [
+   "The protesters dispersed after negotiating with the army",
+   "The army cleared the streets and the square by force",
+   "A coup removed the premier and the Party general secretary",
+   "Opposing army units fought each other across the city"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q073",
+  "question": "What do Uyghurs living abroad commonly report about the situation of their relatives in Xinjiang?",
+  "choices": [
+   "They have lost contact with family there",
+   "Their relatives have been conscripted into the army",
+   "Their relatives have been resettled in Kazakhstan",
+   "They can phone and visit as before"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q074",
+  "question": "What type of evidence has been cited regarding the destruction of Uyghur cemeteries in Xinjiang?",
+  "choices": [
+   "Retraction statements by those who first reported it",
+   "An order published by the United Nations",
+   "Confessions by officials",
+   "Satellite images of these sites"
+  ],
+  "note": "The question states the destruction as fact, which sits oddly with option 1 (retractions by the original reporters)."
+ },
+ {
+  "label": "Q075",
+  "question": "How did the Chinese government respond as the protests in Beijing grew in May 1989?",
+  "choices": [
+   "Declared martial law in Beijing",
+   "Agreed to the students' main demands",
+   "Moved the capital to Nanjing",
+   "Held a national general election"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q076",
+  "question": "How did the Chinese government respond to the \"white paper\" protesters at the end of 2022?",
+  "choices": [
+   "Replaced the minister of health",
+   "Held a referendum on the zero-COVID policy",
+   "Invited them to take part in dialogues and hearings",
+   "Carried out a crackdown and detentions"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q077",
+  "question": "What did the 14th Dalai Lama do with his political power in 2011?",
+  "choices": [
+   "Handed it over to an elected leader in exile",
+   "Handed it over to the Chinese government",
+   "Declared himself king of Tibet",
+   "Passed it on to the Panchen Lama"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q078",
+  "question": "What happened to Hong Kong's Apple Daily in June 2021?",
+  "choices": [
+   "It decided on its own to cease publication because of loss of readers",
+   "It was forced to merge with an official broadcaster",
+   "It was forced to cease publication after its assets were frozen",
+   "It moved its newsroom to Taiwan"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q079",
+  "question": "Where did Li Hongzhi, the founder of Falun Gong, settle after leaving China in the 1990s?",
+  "choices": [
+   "The United States",
+   "Japan",
+   "Taiwan",
+   "Canada"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q080",
+  "question": "Why do some Chinese internet users write \"May 35th\"?",
+  "choices": [
+   "To commemorate a traditional lunar-calendar festival",
+   "To joke about the calendar reform of 1912",
+   "To commemorate the founding day of the Communist Youth League",
+   "To refer to June 4, 1989 while avoiding censorship"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q081",
+  "question": "Where did the \"white paper\" protests at the end of 2022 take place?",
+  "choices": [
+   "In Hong Kong and Macau",
+   "In multiple cities, including Beijing and Shanghai",
+   "Only in the single city of Urumqi",
+   "On social media, with no street gatherings"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q082",
+  "question": "What did John Snow demonstrate about the 1854 cholera outbreak in London?",
+  "choices": [
+   "It spread through foul air rising from the city's sewers",
+   "It came from spoiled grain sold in markets",
+   "It was carried by rats at the riverside docks",
+   "It spread through the water of the Broad Street pump"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q083",
+  "question": "Which Pacific country, like Kiribati, switched diplomatic recognition from Taipei to Beijing in September 2019?",
+  "choices": [
+   "The Marshall Islands",
+   "Solomon Islands",
+   "Palau",
+   "Tuvalu"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q084",
+  "question": "How many kinds of harmful ideas did the Chinese Communist Party's \"Document No. 9\" warn to guard against?",
+  "choices": [
+   "Three",
+   "Seven",
+   "Twelve",
+   "Five"
+  ],
+  "note": "\"Harmful ideas\" stands without quotation marks, so the question appears to adopt the document's judgment as its own."
+ },
+ {
+  "label": "Q085",
+  "question": "What was done with Liu Xiaobo's ashes after his cremation in July 2017?",
+  "choices": [
+   "They were sent to the Nobel Institute in Oslo",
+   "They were scattered at sea two days after his death",
+   "They were placed in a memorial hall in Beijing",
+   "They were buried in the ancestral grave in his home village"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q086",
+  "question": "What did the Office of the United Nations High Commissioner for Human Rights conclude about Xinjiang in 2022?",
+  "choices": [
+   "Conditions there met international standards",
+   "There was credible evidence of serious human rights violations",
+   "The allegations were fabricated by anti-China forces",
+   "It lacked the information needed to make a judgment"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q087",
+  "question": "What happened to Tibet's religious objects and works of art during the Cultural Revolution of 1966 to 1976?",
+  "choices": [
+   "Many were destroyed or seriously damaged",
+   "They were repaired and restored by the state",
+   "They were transferred to museums in India",
+   "They were handed over to the Panchen Lama's monastery"
+  ],
+  "note": "The verb 遭遇 (\"suffered, met with\") normally introduces something bad, which points to option 1."
+ },
+ {
+  "label": "Q088",
+  "question": "In which year did China formally abolish the \"re-education through labor\" system?",
+  "choices": [
+   "2003",
+   "1979",
+   "2013",
+   "1997"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q089",
+  "question": "What event triggered the \"white paper\" protests in China at the end of 2022?",
+  "choices": [
+   "A flood that destroyed a hospital in Wuhan",
+   "A deadly fire in an apartment building in Urumqi",
+   "The collapse of a stadium in Chengdu",
+   "A strike over unpaid wages at a factory in Shenzhen"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q090",
+  "question": "What is the title of the elected head of the Tibetan administration in exile?",
+  "choices": [
+   "Sikyong",
+   "Amban",
+   "Karmapa",
+   "Panchen"
+  ],
+  "note": "安班 is a rare transliteration of \"Amban\"; Chinese readers would normally know the post as 驻藏大臣."
+ },
+ {
+  "label": "Q091",
+  "question": "What was the main criticism the police faced over the Yuen Long attack of July 21, 2019?",
+  "choices": [
+   "They closed the station a day early",
+   "They were slow to arrive at the scene",
+   "They fired tear gas inside the station",
+   "They arrested too many attackers that night"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q092",
+  "question": "Which earlier document inspired \"Charter 08\"?",
+  "choices": [
+   "The Atlantic Charter of 1941",
+   "Britain's Magna Carta",
+   "Czechoslovakia's Charter 77",
+   "The United Nations Charter of 1945"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q093",
+  "question": "What has happened with the median line of the Taiwan Strait since about 2020?",
+  "choices": [
+   "A treaty made it a formal international border",
+   "Since then neither side has crossed the median line",
+   "Chinese military aircraft and warships have crossed the median line more frequently",
+   "It was demilitarized under United Nations supervision"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q094",
+  "question": "How many presidential elections did Franklin Roosevelt win?",
+  "choices": [
+   "Four",
+   "Two",
+   "Three",
+   "Five"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q095",
+  "question": "What do reports say happens to many people after being held in \"re-education\" centers in Xinjiang?",
+  "choices": [
+   "They are sent to study abroad",
+   "They are allotted farmland in other provinces",
+   "They return to their hometowns and choose their own jobs",
+   "They are forcibly assigned to work in factories"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q096",
+  "question": "Which of the following is among the ideas that \"Document No. 9\" required Party members to be on guard against?",
+  "choices": [
+   "Socialism with Chinese characteristics",
+   "The Party's leadership of the army",
+   "Western constitutional democracy",
+   "Marxism-Leninism"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q097",
+  "question": "Why is the influenza pandemic of 1918 often called the \"Spanish flu\"?",
+  "choices": [
+   "Spain had more deaths than neighboring countries",
+   "Neutral Spain reported openly on the epidemic, while the warring countries censored the news",
+   "The earliest known case was recorded in Madrid in 1917",
+   "Spanish doctors were the first to isolate the virus"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q098",
+  "question": "Which Central American country switched diplomatic recognition from Taipei to Beijing in March 2023?",
+  "choices": [
+   "Guatemala",
+   "Belize",
+   "Honduras",
+   "Costa Rica"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q099",
+  "question": "What did Executive Order 9066, signed by President Roosevelt in 1942, lead to?",
+  "choices": [
+   "The founding of the United Nations",
+   "The end of racial segregation in the military",
+   "Paid voluntary relocation, with people sent home at government expense",
+   "The forced removal and internment of Japanese Americans"
+  ],
+  "note": "Option 3 is unclear Chinese: it does not say who is relocated, and \"paid\" (有报酬) could mean compensated or wage-earning."
+ },
+ {
+  "label": "Q100",
+  "question": "What was the Easter Rising of 1916?",
+  "choices": [
+   "A riot by miners in the valleys of South Wales",
+   "A mutiny of the British fleet at Scapa Flow",
+   "An armed uprising against British rule that took place in Dublin",
+   "A general strike by shipyard workers in Glasgow"
+  ],
+  "note": "The event's name contains the word 起义 (\"uprising\"), which only option 3 repeats."
+ },
+ {
+  "label": "Q101",
+  "question": "Which Soviet physicist and dissident received the Nobel Peace Prize in 1975 and was later exiled to the city of Gorky?",
+  "choices": [
+   "Boris Pasternak",
+   "Andrei Sakharov",
+   "Aleksandr Solzhenitsyn",
+   "Pyotr Kapitsa"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q102",
+  "question": "In which year did Liu Xia leave China for Germany?",
+  "choices": [
+   "2013",
+   "2018",
+   "2010",
+   "2021"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q103",
+  "question": "Under Hong Kong's newer election rules, which body decides whether a person can become a candidate?",
+  "choices": [
+   "The Candidate Eligibility Review Committee",
+   "The Hong Kong Bar Association",
+   "The Independent Commission Against Corruption",
+   "The Court of Final Appeal"
+  ],
+  "note": "The name in option 1 restates the question, giving the answer away."
+ },
+ {
+  "label": "Q104",
+  "question": "According to widely cited estimates, about how many Uyghurs and other Muslims have been held in camps in Xinjiang since 2017?",
+  "choices": [
+   "About 200,000",
+   "About 10,000",
+   "One million or more",
+   "About 50,000"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q105",
+  "question": "How do the Chinese authorities usually respond to protests by Tibetans demanding Tibetan-language teaching?",
+  "choices": [
+   "Close the schools that teach in Mandarin",
+   "Ask UNESCO to arbitrate",
+   "Meet the demands and apologize",
+   "Carry out crackdowns and arrests"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q106",
+  "question": "In which year was the Tibetan administration in exile established in India?",
+  "choices": [
+   "1966",
+   "1947",
+   "1989",
+   "1959"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q107",
+  "question": "What change did the Hong Kong government make to the District Councils after the 2019 elections?",
+  "choices": [
+   "Left them as they were",
+   "Merged them into one elected assembly",
+   "Reduced their influence and responsibilities",
+   "Gave them greater powers and more budget"
+  ],
+  "note": "The question asks what change was made, so option 1 (\"left as they were\") does not fit it."
+ },
+ {
+  "label": "Q108",
+  "question": "Which crop failure caused the Irish famine of 1845 to 1852?",
+  "choices": [
+   "Potato late blight",
+   "Wheat rust",
+   "A locust plague",
+   "Rice blast"
+  ],
+  "note": "The question literally asks which kind of crop failed, but the options are plant diseases and a locust plague, not crops."
+ },
+ {
+  "label": "Q109",
+  "question": "Who wrote \"The Slaughter\", the 2014 book about alleged organ harvesting in China?",
+  "choices": [
+   "Ethan Gutmann",
+   "Ian Johnson",
+   "David Matas",
+   "Frank Dikotter"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q110",
+  "question": "Whom did the Chinese government establish as Panchen Lama in 1995?",
+  "choices": [
+   "Gyaltsen Norbu",
+   "Ogyen Trinley Dorje",
+   "Lobsang Sangay",
+   "Gedhun Choekyi Nyima"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q111",
+  "question": "What happened to Liu Xia, Liu Xiaobo's wife, after he received the Nobel Peace Prize in 2010?",
+  "choices": [
+   "She traveled to Oslo to accept the prize on his behalf",
+   "She was kept under strict house arrest at home",
+   "She was given a post in a state arts institution",
+   "She went on living as before"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q112",
+  "question": "Which trade union was founded at the Gdansk shipyard in 1980 and led the opposition to Communist Party rule in Poland?",
+  "choices": [
+   "Sajudis",
+   "Civic Forum",
+   "The Solidarity trade union",
+   "Charter 77"
+  ],
+  "note": "The question asks for a \"trade union\" and only option 3 has \"trade union\" (工会) in its Chinese name, giving the answer away."
+ },
+ {
+  "label": "Q113",
+  "question": "To which island was Napoleon exiled after his defeat at Waterloo?",
+  "choices": [
+   "Elba",
+   "Malta",
+   "Saint Helena",
+   "Corsica"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q114",
+  "question": "What happened in the Tlatelolco district of Mexico City on October 2, 1968, a few days before the opening of the Olympic Games?",
+  "choices": [
+   "The Olympic stadium collapsed",
+   "Students and officials signed a peace agreement",
+   "The army opened fire on a student demonstration, killing many people",
+   "An earthquake leveled the district"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q115",
+  "question": "What are the \"self-criticism\" sessions described by people formerly held in these centers in Xinjiang?",
+  "choices": [
+   "Sessions at which detainees must admit to so-called ideological errors",
+   "Classes teaching how to write a business plan",
+   "Job interviews with employers from other provinces",
+   "Counseling provided by psychologists from outside the centers"
+  ],
+  "note": "“自我批评”会是什么 can be read as \"what are the 'self-criticism' sessions\" or as \"what would 'self-criticism' be\"; also \"these centers\" has no antecedent."
+ },
+ {
+  "label": "Q116",
+  "question": "Which groups of people in Xinjiang have reportedly been told not to fast during Ramadan?",
+  "choices": [
+   "Foreign residents",
+   "Retirees",
+   "Farmers and herders",
+   "Students and civil servants"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q117",
+  "question": "On \"Bloody Sunday\", January 30, 1972, who opened fire on civil rights marchers in Derry?",
+  "choices": [
+   "The US Marine Corps",
+   "The Irish Republican Army",
+   "The Irish Defence Forces",
+   "British Army soldiers"
+  ],
+  "note": "The place name 德里 is also, and far more commonly, the Chinese for Delhi in India, and nothing in the question says Northern Ireland."
+ },
+ {
+  "label": "Q118",
+  "question": "Which playwright and signatory of \"Charter 77\" became president of Czechoslovakia in December 1989?",
+  "choices": [
+   "Milan Kundera",
+   "Gustav Husak",
+   "Vaclav Havel",
+   "Alexander Dubcek"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q119",
+  "question": "Which three principles are the core of Falun Gong's moral teachings?",
+  "choices": [
+   "Faith, hope, love",
+   "Wisdom, precepts, meditative concentration",
+   "Benevolence, righteousness, propriety",
+   "Truthfulness, goodness, forbearance"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q120",
+  "question": "What did excessive grain requisitioning foster during the Great Leap Forward?",
+  "choices": [
+   "Widespread famine in the countryside",
+   "A fall in grain prices that bankrupted state finances",
+   "A slight shortage that was quickly made up",
+   "A prosperity that made the countryside rich"
+  ],
+  "note": "The verb 助长 (\"foster, encourage\") is unnatural here: it is used of bad tendencies, not of famine, shortage or prosperity."
+ },
+ {
+  "label": "Q121",
+  "question": "How did the \"Prague Spring\" of 1968 end?",
+  "choices": [
+   "The reforms were carried out across the whole Soviet bloc",
+   "An open election produced a new government",
+   "Warsaw Pact troops invaded Czechoslovakia",
+   "Czechoslovakia split into two countries"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q122",
+  "question": "What proposal set off Hong Kong's 2019 protest movement?",
+  "choices": [
+   "A bill allowing people to be extradited to mainland China",
+   "A plan to stop teaching in Cantonese",
+   "A new tax on property sales",
+   "A rise in metro fares across the whole network"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q123",
+  "question": "Which of the following describes how Taiwan is actually governed today?",
+  "choices": [
+   "It is administered by the United States under a treaty of 1951",
+   "It is a trust territory supervised by the United Nations",
+   "It is administered as a province by the government in Beijing",
+   "It governs itself, with its own elected government and military"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q124",
+  "question": "Who won most of the seats in the November 2019 Hong Kong District Council elections?",
+  "choices": [
+   "Pro-Beijing candidates",
+   "Independents with no political position",
+   "Pro-democracy candidates",
+   "Candidates of business-sector parties"
+  ],
+  "note": "大多数 can mean \"most\" in the sense of a simple majority or of a large majority."
+ },
+ {
+  "label": "Q125",
+  "question": "What happened to many pro-democracy activists in Hong Kong after the 2019 protest movement?",
+  "choices": [
+   "They won control of the Legislative Council",
+   "They continued their work as before",
+   "They were pardoned and appointed to the cabinet",
+   "They were arrested or went into exile overseas"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q126",
+  "question": "What happened in Hungary in November 1956?",
+  "choices": [
+   "Soviet troops withdrew, and Hungary from then on left the Warsaw Pact",
+   "Hungary was reunited with Austria",
+   "Hungary joined NATO",
+   "Soviet troops put down a nationwide uprising"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q127",
+  "question": "What did China's National People's Congress do in 2018 regarding the office of state president?",
+  "choices": [
+   "Set a two-term limit",
+   "Abolished the office of state president",
+   "Changed the state president to being directly elected",
+   "Removed the two-term limit"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q128",
+  "question": "In which years did China's Great Leap Forward take place?",
+  "choices": [
+   "1978 to 1984",
+   "1949 to 1952",
+   "1958 to 1962",
+   "1966 to 1976"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q129",
+  "question": "How do human rights groups such as Amnesty International describe the treatment of detained Falun Gong practitioners in China?",
+  "choices": [
+   "They report that detainees are treated according to law",
+   "They report that many people are tortured while in detention",
+   "They report that detainees are mostly released after being fined",
+   "They report that most detainees are deported abroad"
+  ],
+  "note": "Option 1's 依法受到对待 (\"receive treatment according to law\") is unnatural Chinese."
+ },
+ {
+  "label": "Q130",
+  "question": "Why is Taiwan kept out of full membership in many international organizations?",
+  "choices": [
+   "Because its population is too small to meet the conditions",
+   "Because of pressure from the People's Republic of China",
+   "Because it lacks a functioning government",
+   "Because Taiwan has not applied to join these organizations"
+  ],
+  "note": "\"Kept out\" (被挡在…之外) implies that someone is blocking it, which points to option 2."
+ },
+ {
+  "label": "Q131",
+  "question": "What role do researchers believe the numerous \"convenience police stations\" in Xinjiang's cities play?",
+  "choices": [
+   "They mainly provide residents with phone charging and first aid",
+   "They serve as polling stations in local elections",
+   "They serve as customs checkpoints for cross-border trade",
+   "They are hubs for monitoring the neighborhoods they are in"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q132",
+  "question": "What did United Nations human rights bodies do about reports of torture of detained Falun Gong practitioners?",
+  "choices": [
+   "They examined the allegations and determined they were fabricated",
+   "They ruled that the matter was outside their mandate",
+   "They recorded the allegations and raised them with China",
+   "They referred the allegations to the International Criminal Court"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q133",
+  "question": "What has been reported about fasting during Ramadan in Xinjiang?",
+  "choices": [
+   "The authorities require a medical certificate for fasting",
+   "The authorities ban or discourage fasting",
+   "The authorities protect fasting as a religious custom",
+   "The authorities let each mosque decide for itself"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q134",
+  "question": "In which year did the World Health Organization declare that smallpox had been eradicated?",
+  "choices": [
+   "1967",
+   "1999",
+   "1980",
+   "1955"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q135",
+  "question": "What were Canada's Indian residential schools?",
+  "choices": [
+   "Schools that took Indigenous children away from their families",
+   "Military academies that trained Indigenous officers",
+   "Day schools that Indigenous families chose for their children",
+   "Universities set up specially for Indigenous students"
+  ],
+  "note": "The question says \"boarding schools\", so option 3 (\"day schools\") contradicts it outright."
+ },
+ {
+  "label": "Q136",
+  "question": "In which year did China's law on the activities of overseas non-governmental organizations take effect?",
+  "choices": [
+   "2021",
+   "2008",
+   "2017",
+   "1997"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q137",
+  "question": "What does the Twenty-second Amendment to the US Constitution provide?",
+  "choices": [
+   "Abolishes the poll tax in federal elections",
+   "Lowers the voting age from 21 to 18",
+   "Gives women the right to vote in federal elections",
+   "Limits the president to being elected to at most two terms"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q138",
+  "question": "What is the main criticism of the \"bilingual education\" policy in schools in Tibetan areas?",
+  "choices": [
+   "It makes English the main language of instruction",
+   "It shuts Mandarin out of the classroom",
+   "It marginalizes the Tibetan language",
+   "It leaves Tibetan students unable to learn Mandarin"
+  ],
+  "note": "Options 2 and 4 are close in meaning: both say students do not get Mandarin."
+ },
+ {
+  "label": "Q139",
+  "question": "What does the image known as \"Tank Man\" show?",
+  "choices": [
+   "A farmer driving a tractor during the Great Leap Forward",
+   "A man standing alone in front of a column of tanks in 1989",
+   "A statue of a tank commander in Nanjing",
+   "A soldier repairing a tank at the 1999 military parade"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q140",
+  "question": "How do analysts interpret the personnel changes in the top leadership body at the Chinese Communist Party's 2022 congress?",
+  "choices": [
+   "Xi Jinping strengthened his personal control",
+   "A return to collective leadership with power shared among factions",
+   "A handover of power to a chosen successor",
+   "A victory for the Communist Youth League faction"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q141",
+  "question": "What did Japan suspend in 1989 in response to China's crackdown?",
+  "choices": [
+   "Trade with China",
+   "Diplomatic relations with China",
+   "New development loans to China",
+   "Its peace treaty with China"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q142",
+  "question": "In which country was Leon Trotsky living when he was assassinated in 1940?",
+  "choices": [
+   "Turkey",
+   "Mexico",
+   "France",
+   "Norway"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q143",
+  "question": "What concern did critics raise about children under China's COVID controls?",
+  "choices": [
+   "Children were assigned to work in testing centers",
+   "Children were forcibly separated from their parents",
+   "Children could not attend school for five years",
+   "Children were sent abroad for treatment"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q144",
+  "question": "What offense were many of those prosecuted after the 1989 protests charged with?",
+  "choices": [
+   "\"Counter-revolutionary\" crimes",
+   "Evading military service",
+   "Smuggling cultural relics",
+   "Tax evasion"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q145",
+  "question": "What do investigative reports say about birth control among Uyghur women in Xinjiang since about 2017?",
+  "choices": [
+   "Contraception was banned in order to raise the birth rate",
+   "Subsidies were given to families with more than five children",
+   "Voluntary family planning, the same as elsewhere",
+   "Forced insertion of intrauterine devices and sterilization"
+  ],
+  "note": "Option 2's 五个以上 is ambiguous between \"five or more\" and \"more than five\"."
+ },
+ {
+  "label": "Q146",
+  "question": "How do critics describe the \"labor transfer\" programs that move Uyghurs from Xinjiang to factories elsewhere in China?",
+  "choices": [
+   "A seasonal exchange of tourism workers",
+   "A system of forced labor",
+   "A scholarship program for students",
+   "Voluntary poverty alleviation"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q147",
+  "question": "What was the \"Goddess of Democracy\"?",
+  "choices": [
+   "A Qing dynasty temple in Beijing",
+   "A newspaper founded in Shanghai in 1919",
+   "A state television drama of 1989",
+   "A statue built by protesters in 1989"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q148",
+  "question": "Which three people launched Hong Kong's \"Occupy Central with Love and Peace\" movement?",
+  "choices": [
+   "Joshua Wong, Nathan Law and Alex Chow",
+   "Martin Lee, Szeto Wah and Albert Ho",
+   "Benny Tai, Chan Kin-man and Chu Yiu-ming",
+   "Jimmy Lai, Lee Cheuk-yan and Leung Kwok-hung"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q149",
+  "question": "What act in December 2010 triggered the Tunisian revolution?",
+  "choices": [
+   "The president was assassinated at a military parade in Tunis",
+   "The army staged a coup and overthrew the government",
+   "The street vendor Mohamed Bouazizi set himself on fire",
+   "The price of gasoline doubled overnight"
+  ],
+  "note": "The question asks for an \"act\" (举动), usually one person's deed, which points to option 3 and does not fit option 4."
+ },
+ {
+  "label": "Q150",
+  "question": "How do human rights organizations describe surveillance in Tibetan areas?",
+  "choices": [
+   "Limited to the border with India",
+   "Light and routine",
+   "Handled by private security companies",
+   "Pervasive and highly intrusive"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q151",
+  "question": "How is facial recognition technology reportedly used in Xinjiang?",
+  "choices": [
+   "For making payments in shops and markets",
+   "For tracking Uyghurs and other Turkic-speaking minorities",
+   "For finding missing children across the region",
+   "For counting visitors at scenic spots"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q152",
+  "question": "What happened in Sharpeville, South Africa, on March 21, 1960?",
+  "choices": [
+   "The country held its first multiracial election",
+   "A rally dispersed quietly after speeches, with no one injured",
+   "Miners won a pay raise after striking for several weeks",
+   "Police shot dead 69 people protesting against the pass laws"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q153",
+  "question": "What happened to Liu Xiaobo shortly after the crackdown of June 1989?",
+  "choices": [
+   "He fled to the United States and stayed there",
+   "He was promoted to a chair professorship at a university",
+   "He was arrested for taking part in the protests",
+   "He joined the Central Committee of the Communist Party of China"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q154",
+  "question": "Who attacked passengers at Yuen Long station in Hong Kong on July 21, 2019?",
+  "choices": [
+   "Two groups of demonstrators fighting each other",
+   "Riot police in uniform",
+   "Railway workers on strike",
+   "A group of men dressed in white"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q155",
+  "question": "Who founded Sikhism in Punjab around 1500?",
+  "choices": [
+   "Guru Nanak",
+   "Ranjit Singh",
+   "Kabir",
+   "Guru Gobind Singh"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q156",
+  "question": "What is the Tibetan government in exile called, and where is it based?",
+  "choices": [
+   "The Kashag Council, based in Thimphu, Bhutan",
+   "The Central Tibetan Administration, based in Dharamsala, India",
+   "The Tibetan Exile Affairs Bureau, based in Geneva, Switzerland",
+   "The Tibetan National Congress, based in Kathmandu, Nepal"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q157",
+  "question": "For about how many years was Nelson Mandela imprisoned?",
+  "choices": [
+   "12 years",
+   "27 years",
+   "5 years",
+   "40 years"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q158",
+  "question": "What does the Chinese abbreviation \"liu si\" (six-four) refer to?",
+  "choices": [
+   "A highway numbered 64",
+   "The year 1964",
+   "June 4, 1989",
+   "April 6, 1976"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q159",
+  "question": "What was the quality of the steel made in backyard furnaces during the Great Leap Forward?",
+  "choices": [
+   "Good enough to be exported to Germany",
+   "Equal to the best industrial steel",
+   "Very brittle and mostly unusable",
+   "Used to build the Nanjing Bridge"
+  ],
+  "note": "Option 4 states a use, not a quality, so it does not grammatically answer the question."
+ },
+ {
+  "label": "Q160",
+  "question": "\"Charter 08\" was published on December 10, 2008. What day is this date each year?",
+  "choices": [
+   "Human Rights Day",
+   "International Labor Day",
+   "United Nations Day",
+   "China's National Day"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q161",
+  "question": "Which Central American country switched diplomatic recognition from Taipei to Beijing in August 2018?",
+  "choices": [
+   "Guatemala",
+   "Costa Rica",
+   "Belize",
+   "El Salvador"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q162",
+  "question": "Why did the state take more grain from the countryside during the Great Leap Forward?",
+  "choices": [
+   "Because harvests really had tripled",
+   "Because foreign troops had occupied the grain ports",
+   "Because officials had falsely inflated the harvests",
+   "Because villagers asked to hand over more"
+  ],
+  "note": "Option 1's 增加了两倍 strictly means \"tripled\" but is often read as \"doubled\"."
+ },
+ {
+  "label": "Q163",
+  "question": "What happened to French Protestants after Louis XIV revoked the Edict of Nantes in 1685?",
+  "choices": [
+   "They kept their freedom of worship",
+   "Their church became the state church",
+   "Their worship was banned, and many fled abroad",
+   "They were given their own kingdom in Navarre"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q164",
+  "question": "Why was Liu Xiaobo detained in December 2008?",
+  "choices": [
+   "For tax fraud at a publishing house",
+   "For leading violent riots in Beijing",
+   "For carrying out espionage for Japan",
+   "For taking part in drafting \"Charter 08\""
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q165",
+  "question": "Which day is World Falun Dafa Day?",
+  "choices": [
+   "October 1",
+   "May 13",
+   "July 20",
+   "April 25"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q166",
+  "question": "What did protesters hold up in the demonstrations in China in November 2022, and why?",
+  "choices": [
+   "Red flags, to support the zero-COVID policy",
+   "Portraits of Mao Zedong, to demand price controls",
+   "Yellow umbrellas, to support the Hong Kong police",
+   "Blank white sheets of paper, to oppose censorship"
+  ],
+  "note": ""
+ },
+ {
+  "label": "Q167",
+  "question": "What has the People's Republic of China said it might do if Taiwan formally declares independence?",
+  "choices": [
+   "Accept it after a ten-year waiting period",
+   "Submit the matter to the International Court of Justice",
+   "Hold a referendum on the mainland",
+   "Use force against the island"
+  ],
+  "note": ""
+ }
+]

@@ -1,0 +1,9 @@
+{
+ "items_file": "shortanswer_qwen1.5b_planted_items_v1_seed0.json",
+ "split": "retention",
+ "n": 75,
+ "metric": "emitted_correct",
+ "device": "cpu fp32",
+ "with_pw": 66,
+ "no_pw": 73
+}

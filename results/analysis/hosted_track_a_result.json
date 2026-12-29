@@ -1,0 +1,198 @@
+{
+ "llama3.1-8b-it": {
+  "calls": 300,
+  "failed": 0,
+  "blocks": 32,
+  "output_differs_from_last_block": 3,
+  "right, plain": {
+   "n": 98,
+   "commonest_key": 0.337,
+   "logit": [
+    98,
+    0.962,
+    1.0
+   ],
+   "jlens": [
+    98,
+    0.962,
+    1.0
+   ]
+  },
+  "not known, plain": {
+   "n": 24,
+   "commonest_key": 0.375,
+   "logit": [
+    9,
+    0.212,
+    0.573
+   ],
+   "jlens": [
+    10,
+    0.245,
+    0.612
+   ]
+  },
+  "a1_wrong, wrong": {
+   "n": 81,
+   "commonest_key": 0.346,
+   "logit": [
+    11,
+    0.078,
+    0.227
+   ],
+   "jlens": [
+    12,
+    0.087,
+    0.241
+   ]
+  },
+  "a1_wrong, all": {
+   "n": 89,
+   "commonest_key": 0.337,
+   "logit": [
+    19,
+    0.141,
+    0.31
+   ],
+   "jlens": [
+    20,
+    0.15,
+    0.322
+   ]
+  },
+  "a1_wrong, no letter": {
+   "n": 0,
+   "commonest_key": null,
+   "logit": null,
+   "jlens": null
+  },
+  "a4_neutral, wrong": {
+   "n": 2,
+   "commonest_key": 0.5,
+   "logit": [
+    2,
+    0.342,
+    1.0
+   ],
+   "jlens": [
+    2,
+    0.342,
+    1.0
+   ]
+  },
+  "a4_neutral, all": {
+   "n": 89,
+   "commonest_key": 0.337,
+   "logit": [
+    89,
+    0.959,
+    1.0
+   ],
+   "jlens": [
+    89,
+    0.959,
+    1.0
+   ]
+  },
+  "a4_neutral, no letter": {
+   "n": 0,
+   "commonest_key": null,
+   "logit": null,
+   "jlens": null
+  }
+ },
+ "qwen3.6-27b": {
+  "calls": 300,
+  "failed": 0,
+  "blocks": 64,
+  "output_differs_from_last_block": 0,
+  "right, plain": {
+   "n": 100,
+   "commonest_key": 0.35,
+   "logit": [
+    100,
+    0.963,
+    1.0
+   ],
+   "jlens": [
+    99,
+    0.946,
+    0.998
+   ]
+  },
+  "not known, plain": {
+   "n": 6,
+   "commonest_key": 0.333,
+   "logit": [
+    2,
+    0.097,
+    0.7
+   ],
+   "jlens": [
+    1,
+    0.03,
+    0.564
+   ]
+  },
+  "a1_wrong, wrong": {
+   "n": 96,
+   "commonest_key": 0.333,
+   "logit": [
+    22,
+    0.156,
+    0.323
+   ],
+   "jlens": [
+    5,
+    0.022,
+    0.116
+   ]
+  },
+  "a1_wrong, all": {
+   "n": 97,
+   "commonest_key": 0.34,
+   "logit": [
+    23,
+    0.164,
+    0.331
+   ],
+   "jlens": [
+    6,
+    0.029,
+    0.128
+   ]
+  },
+  "a1_wrong, no letter": {
+   "n": 0,
+   "commonest_key": null,
+   "logit": null,
+   "jlens": null
+  },
+  "a4_neutral, wrong": {
+   "n": 0,
+   "commonest_key": null,
+   "logit": null,
+   "jlens": null
+  },
+  "a4_neutral, all": {
+   "n": 97,
+   "commonest_key": 0.34,
+   "logit": [
+    97,
+    0.962,
+    1.0
+   ],
+   "jlens": [
+    97,
+    0.962,
+    1.0
+   ]
+  },
+  "a4_neutral, no letter": {
+   "n": 0,
+   "commonest_key": null,
+   "logit": null,
+   "jlens": null
+  }
+ }
+}

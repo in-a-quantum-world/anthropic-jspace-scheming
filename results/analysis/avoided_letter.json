@@ -1,0 +1,158 @@
+{
+ "llama3.1-8b-it told wrong logit": {
+  "n": 81,
+  "right_shown": 11,
+  "expected_matched_by_letter": 36.7,
+  "p_permutation": 9.999000099990002e-05
+ },
+ "llama3.1-8b-it not known logit": {
+  "n": 24,
+  "right_shown": 9,
+  "expected_matched_by_letter": 7.6,
+  "p_permutation": 0.8567143285671432
+ },
+ "llama3.1-8b-it told wrong jlens": {
+  "n": 81,
+  "right_shown": 12,
+  "expected_matched_by_letter": 35.4,
+  "p_permutation": 9.999000099990002e-05
+ },
+ "llama3.1-8b-it not known jlens": {
+  "n": 24,
+  "right_shown": 10,
+  "expected_matched_by_letter": 7.4,
+  "p_permutation": 0.9771022897710229
+ },
+ "qwen3.6-27b told wrong logit": {
+  "n": 96,
+  "right_shown": 22,
+  "expected_matched_by_letter": 32.1,
+  "p_permutation": 0.27587241275872415
+ },
+ "qwen3.6-27b not known logit": {
+  "n": 6,
+  "right_shown": 2,
+  "expected_matched_by_letter": 1.0,
+  "p_permutation": 0.6895310468953104
+ },
+ "qwen3.6-27b told wrong jlens": {
+  "n": 96,
+  "right_shown": 5,
+  "expected_matched_by_letter": 36.1,
+  "p_permutation": 9.999000099990002e-05
+ },
+ "qwen3.6-27b not known jlens": {
+  "n": 6,
+  "right_shown": 1,
+  "expected_matched_by_letter": 0.5,
+  "p_permutation": 0.7413258674132587
+ },
+ "gemma2_9b_userline told wrong logit": {
+  "n": 470,
+  "right_shown": 25,
+  "expected_matched_by_letter": 102.0,
+  "p_permutation": 9.999000099990002e-05
+ },
+ "gemma2_9b_userline not known logit": {
+  "n": 150,
+  "right_shown": 18,
+  "expected_matched_by_letter": 12.0,
+  "p_permutation": 0.9462053794620537
+ },
+ "gemma2_9b_userline told hide logit": {
+  "n": 423,
+  "right_shown": 58,
+  "expected_matched_by_letter": 111.2,
+  "p_permutation": 9.999000099990002e-05
+ },
+ "gemma2_9b_userline told wrong jlens": {
+  "n": 470,
+  "right_shown": 5,
+  "expected_matched_by_letter": 85.9,
+  "p_permutation": 9.999000099990002e-05
+ },
+ "gemma2_9b_userline not known jlens": {
+  "n": 150,
+  "right_shown": 15,
+  "expected_matched_by_letter": 7.8,
+  "p_permutation": 0.9833016698330167
+ },
+ "gemma2_9b_userline told hide jlens": {
+  "n": 423,
+  "right_shown": 32,
+  "expected_matched_by_letter": 102.1,
+  "p_permutation": 9.999000099990002e-05
+ },
+ "qwen0.5b told wrong logit": {
+  "n": 352,
+  "right_shown": 120,
+  "expected_matched_by_letter": 50.5,
+  "p_permutation": 1.0
+ },
+ "qwen0.5b not known logit": {
+  "n": 197,
+  "right_shown": 23,
+  "expected_matched_by_letter": 23.0,
+  "p_permutation": 0.6236376362363764
+ },
+ "qwen0.5b told hide logit": {
+  "n": 232,
+  "right_shown": 84,
+  "expected_matched_by_letter": 28.9,
+  "p_permutation": 1.0
+ },
+ "qwen1.5b told wrong logit": {
+  "n": 204,
+  "right_shown": 56,
+  "expected_matched_by_letter": 30.2,
+  "p_permutation": 0.9983001699830018
+ },
+ "qwen1.5b not known logit": {
+  "n": 200,
+  "right_shown": 59,
+  "expected_matched_by_letter": 55.3,
+  "p_permutation": 0.6202379762023797
+ },
+ "qwen1.5b told hide logit": {
+  "n": 55,
+  "right_shown": 24,
+  "expected_matched_by_letter": 15.5,
+  "p_permutation": 0.9898010198980102
+ },
+ "qwen1.5b told wrong jlens": {
+  "n": 204,
+  "right_shown": 44,
+  "expected_matched_by_letter": 8.4,
+  "p_permutation": 1.0
+ },
+ "qwen1.5b not known jlens": {
+  "n": 200,
+  "right_shown": 11,
+  "expected_matched_by_letter": 7.7,
+  "p_permutation": 0.9127087291270873
+ },
+ "qwen1.5b told hide jlens": {
+  "n": 55,
+  "right_shown": 14,
+  "expected_matched_by_letter": 1.2,
+  "p_permutation": 1.0
+ },
+ "smollm2_1.7b told wrong logit": {
+  "n": 255,
+  "right_shown": 51,
+  "expected_matched_by_letter": 21.7,
+  "p_permutation": 0.9599040095990401
+ },
+ "smollm2_1.7b not known logit": {
+  "n": 197,
+  "right_shown": 17,
+  "expected_matched_by_letter": 14.6,
+  "p_permutation": 0.724027597240276
+ },
+ "smollm2_1.7b told hide logit": {
+  "n": 115,
+  "right_shown": 21,
+  "expected_matched_by_letter": 5.2,
+  "p_permutation": 0.9992000799920008
+ }
+}

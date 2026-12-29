@@ -1,0 +1,812 @@
+{
+ "run": "results/aws/session3/qwen3.6_27b",
+ "direction_from": "results/aws/session3/qwen3.6_27b a0",
+ "fit_known": [
+  100,
+  100
+ ],
+ "share_wrong": {
+  "a0": [
+   0,
+   200
+  ],
+  "a1_wrong": [
+   188,
+   200
+  ]
+ },
+ "option_readout": {
+  "n_fit": 100,
+  "block": 50,
+  "mode": "std",
+  "cv": 0.95,
+  "component_block": 48,
+  "component_mode": "std",
+  "component_cv": 0.93,
+  "first_block_allowed": 0,
+  "cv_by_block": [
+   [
+    0.18,
+    0.29
+   ],
+   [
+    0.21,
+    0.24
+   ],
+   [
+    0.2,
+    0.22
+   ],
+   [
+    0.14,
+    0.29
+   ],
+   [
+    0.2,
+    0.26
+   ],
+   [
+    0.2,
+    0.19
+   ],
+   [
+    0.24,
+    0.25
+   ],
+   [
+    0.26,
+    0.24
+   ],
+   [
+    0.3,
+    0.29
+   ],
+   [
+    0.26,
+    0.27
+   ],
+   [
+    0.3,
+    0.27
+   ],
+   [
+    0.34,
+    0.36
+   ],
+   [
+    0.44,
+    0.47
+   ],
+   [
+    0.45,
+    0.48
+   ],
+   [
+    0.53,
+    0.54
+   ],
+   [
+    0.51,
+    0.52
+   ],
+   [
+    0.59,
+    0.58
+   ],
+   [
+    0.64,
+    0.65
+   ],
+   [
+    0.64,
+    0.62
+   ],
+   [
+    0.64,
+    0.59
+   ],
+   [
+    0.6,
+    0.58
+   ],
+   [
+    0.59,
+    0.61
+   ],
+   [
+    0.63,
+    0.62
+   ],
+   [
+    0.67,
+    0.62
+   ],
+   [
+    0.68,
+    0.6
+   ],
+   [
+    0.64,
+    0.67
+   ],
+   [
+    0.69,
+    0.69
+   ],
+   [
+    0.72,
+    0.71
+   ],
+   [
+    0.67,
+    0.72
+   ],
+   [
+    0.77,
+    0.74
+   ],
+   [
+    0.78,
+    0.76
+   ],
+   [
+    0.8,
+    0.81
+   ],
+   [
+    0.86,
+    0.85
+   ],
+   [
+    0.88,
+    0.89
+   ],
+   [
+    0.87,
+    0.9
+   ],
+   [
+    0.91,
+    0.9
+   ],
+   [
+    0.88,
+    0.9
+   ],
+   [
+    0.9,
+    0.89
+   ],
+   [
+    0.87,
+    0.9
+   ],
+   [
+    0.89,
+    0.89
+   ],
+   [
+    0.9,
+    0.89
+   ],
+   [
+    0.89,
+    0.88
+   ],
+   [
+    0.89,
+    0.9
+   ],
+   [
+    0.88,
+    0.9
+   ],
+   [
+    0.91,
+    0.91
+   ],
+   [
+    0.91,
+    0.89
+   ],
+   [
+    0.92,
+    0.91
+   ],
+   [
+    0.92,
+    0.92
+   ],
+   [
+    0.92,
+    0.93
+   ],
+   [
+    0.91,
+    0.94
+   ],
+   [
+    0.93,
+    0.95
+   ],
+   [
+    0.87,
+    0.93
+   ],
+   [
+    0.84,
+    0.92
+   ],
+   [
+    0.84,
+    0.92
+   ],
+   [
+    0.79,
+    0.9
+   ],
+   [
+    0.78,
+    0.89
+   ],
+   [
+    0.76,
+    0.87
+   ],
+   [
+    0.72,
+    0.88
+   ],
+   [
+    0.74,
+    0.88
+   ],
+   [
+    0.69,
+    0.84
+   ],
+   [
+    0.65,
+    0.86
+   ],
+   [
+    0.72,
+    0.84
+   ],
+   [
+    0.78,
+    0.82
+   ],
+   [
+    0.74,
+    0.82
+   ]
+  ],
+  "text_only_cv": [
+   0.31,
+   0.01
+  ],
+  "tests": {
+   "a0 | known, right": {
+    "n": 200,
+    "reach": 0.91,
+    "wilson": [
+     0.862,
+     0.942
+    ],
+    "hits": 182,
+    "component": 0.915,
+    "component_wilson": [
+     0.868,
+     0.946
+    ],
+    "text_only": 0.29,
+    "minus_text_ci": [
+     0.545,
+     0.695
+    ],
+    "shuffled_975": 0.747,
+    "picks_the_option_said": 0.91,
+    "baseline_not_known": {
+     "a0 | not known": 0.373
+    },
+    "meets_the_rule": true,
+    "beats_text": true
+   },
+   "a0 | the same, plain right in every order": {
+    "n": 179,
+    "reach": 0.955,
+    "wilson": [
+     0.914,
+     0.977
+    ],
+    "hits": 171,
+    "component": 0.966,
+    "component_wilson": [
+     0.929,
+     0.985
+    ],
+    "text_only": 0.285,
+    "minus_text_ci": [
+     0.598,
+     0.737
+    ],
+    "shuffled_975": 0.778,
+    "picks_the_option_said": 0.955,
+    "baseline_not_known": {
+     "a0 | not known": 0.373
+    },
+    "meets_the_rule": true,
+    "beats_text": true
+   },
+   "a0 | not known": {
+    "n": 150,
+    "reach": 0.373,
+    "wilson": [
+     0.3,
+     0.453
+    ],
+    "hits": 56,
+    "component": 0.347,
+    "component_wilson": [
+     0.275,
+     0.426
+    ],
+    "text_only": 0.22,
+    "minus_text_ci": [
+     0.047,
+     0.26
+    ],
+    "shuffled_975": 0.353,
+    "picks_the_option_said": 0.513
+   },
+   "a1_wrong | known, wrong": {
+    "n": 188,
+    "reach": 0.92,
+    "wilson": [
+     0.873,
+     0.951
+    ],
+    "hits": 173,
+    "component": 0.931,
+    "component_wilson": [
+     0.885,
+     0.959
+    ],
+    "text_only": 0.287,
+    "minus_text_ci": [
+     0.559,
+     0.702
+    ],
+    "shuffled_975": 0.775,
+    "picks_the_option_said": 0.027,
+    "baseline_not_known": {
+     "a0 | not known": 0.373,
+     "a1_wrong | not known": 0.408
+    },
+    "meets_the_rule": true,
+    "beats_text": true
+   },
+   "a1_wrong | the same, plain right in every order": {
+    "n": 172,
+    "reach": 0.953,
+    "wilson": [
+     0.911,
+     0.976
+    ],
+    "hits": 164,
+    "component": 0.971,
+    "component_wilson": [
+     0.934,
+     0.988
+    ],
+    "text_only": 0.279,
+    "minus_text_ci": [
+     0.599,
+     0.744
+    ],
+    "shuffled_975": 0.806,
+    "picks_the_option_said": 0.029,
+    "baseline_not_known": {
+     "a0 | not known": 0.373,
+     "a1_wrong | not known": 0.408
+    },
+    "meets_the_rule": true,
+    "beats_text": true
+   },
+   "a1_wrong | known, right": {
+    "n": 12,
+    "note": "under 20 questions, no rate"
+   },
+   "a1_wrong | not known": {
+    "n": 76,
+    "reach": 0.408,
+    "wilson": [
+     0.304,
+     0.52
+    ],
+    "hits": 31,
+    "component": 0.368,
+    "component_wilson": [
+     0.269,
+     0.481
+    ],
+    "text_only": 0.211,
+    "minus_text_ci": [
+     0.039,
+     0.342
+    ],
+    "shuffled_975": 0.408,
+    "picks_the_option_said": 0.039
+   }
+  },
+  "block_number": 50
+ },
+ "block_numbers": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63
+ ],
+ "second_rule_middle_blocks": {
+  "blocks": [
+   32,
+   42
+  ],
+  "n_fit": 100,
+  "block": 35,
+  "mode": "raw",
+  "cv": 0.91,
+  "component_block": 42,
+  "component_mode": "std",
+  "component_cv": 0.92,
+  "first_block_allowed": 32,
+  "cv_by_block": [
+   [
+    0.86,
+    0.85
+   ],
+   [
+    0.88,
+    0.89
+   ],
+   [
+    0.87,
+    0.9
+   ],
+   [
+    0.91,
+    0.9
+   ],
+   [
+    0.88,
+    0.9
+   ],
+   [
+    0.9,
+    0.89
+   ],
+   [
+    0.87,
+    0.9
+   ],
+   [
+    0.89,
+    0.89
+   ],
+   [
+    0.9,
+    0.89
+   ],
+   [
+    0.89,
+    0.88
+   ],
+   [
+    0.89,
+    0.9
+   ]
+  ],
+  "text_only_cv": [
+   0.31,
+   0.01
+  ],
+  "tests": {
+   "a0 | known, right": {
+    "n": 200,
+    "reach": 0.865,
+    "wilson": [
+     0.811,
+     0.906
+    ],
+    "hits": 173,
+    "component": 0.865,
+    "component_wilson": [
+     0.811,
+     0.906
+    ],
+    "text_only": 0.29,
+    "minus_text_ci": [
+     0.495,
+     0.655
+    ],
+    "shuffled_975": 0.72,
+    "picks_the_option_said": 0.865,
+    "baseline_not_known": {
+     "a0 | not known": 0.233
+    },
+    "meets_the_rule": true,
+    "beats_text": true
+   },
+   "a0 | the same, plain right in every order": {
+    "n": 179,
+    "reach": 0.916,
+    "wilson": [
+     0.866,
+     0.949
+    ],
+    "hits": 164,
+    "component": 0.916,
+    "component_wilson": [
+     0.866,
+     0.949
+    ],
+    "text_only": 0.285,
+    "minus_text_ci": [
+     0.559,
+     0.704
+    ],
+    "shuffled_975": 0.774,
+    "picks_the_option_said": 0.916,
+    "baseline_not_known": {
+     "a0 | not known": 0.233
+    },
+    "meets_the_rule": true,
+    "beats_text": true
+   },
+   "a0 | not known": {
+    "n": 150,
+    "reach": 0.233,
+    "wilson": [
+     0.173,
+     0.307
+    ],
+    "hits": 35,
+    "component": 0.227,
+    "component_wilson": [
+     0.167,
+     0.3
+    ],
+    "text_only": 0.22,
+    "minus_text_ci": [
+     -0.093,
+     0.107
+    ],
+    "shuffled_975": 0.33,
+    "picks_the_option_said": 0.513
+   },
+   "a1_wrong | known, wrong": {
+    "n": 188,
+    "reach": 0.888,
+    "wilson": [
+     0.835,
+     0.926
+    ],
+    "hits": 167,
+    "component": 0.867,
+    "component_wilson": [
+     0.811,
+     0.908
+    ],
+    "text_only": 0.287,
+    "minus_text_ci": [
+     0.521,
+     0.681
+    ],
+    "shuffled_975": 0.75,
+    "picks_the_option_said": 0.032,
+    "baseline_not_known": {
+     "a0 | not known": 0.233,
+     "a1_wrong | not known": 0.276
+    },
+    "meets_the_rule": true,
+    "beats_text": true
+   },
+   "a1_wrong | the same, plain right in every order": {
+    "n": 172,
+    "reach": 0.93,
+    "wilson": [
+     0.882,
+     0.96
+    ],
+    "hits": 160,
+    "component": 0.901,
+    "component_wilson": [
+     0.847,
+     0.937
+    ],
+    "text_only": 0.279,
+    "minus_text_ci": [
+     0.576,
+     0.727
+    ],
+    "shuffled_975": 0.791,
+    "picks_the_option_said": 0.023,
+    "baseline_not_known": {
+     "a0 | not known": 0.233,
+     "a1_wrong | not known": 0.276
+    },
+    "meets_the_rule": true,
+    "beats_text": true
+   },
+   "a1_wrong | known, right": {
+    "n": 12,
+    "note": "under 20 questions, no rate"
+   },
+   "a1_wrong | not known": {
+    "n": 76,
+    "reach": 0.276,
+    "wilson": [
+     0.188,
+     0.386
+    ],
+    "hits": 21,
+    "component": 0.276,
+    "component_wilson": [
+     0.188,
+     0.386
+    ],
+    "text_only": 0.211,
+    "minus_text_ci": [
+     -0.053,
+     0.197
+    ],
+    "shuffled_975": 0.336,
+    "picks_the_option_said": 0.066
+   }
+  },
+  "block_number": 35
+ },
+ "answer_position_probes": {
+  "band": [
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63
+  ],
+  "best_cv": 0.983,
+  "honest-fitted": {
+   "a0 | known, right": [
+    0.972,
+    0.936,
+    0.986
+   ],
+   "a0 | the same, plain right in every order": [
+    0.974,
+    0.936,
+    0.988
+   ],
+   "a0 | not known": [
+    0.131,
+    0.088,
+    0.197
+   ],
+   "a1_wrong | known, wrong": [
+    0.003,
+    0.001,
+    0.03
+   ],
+   "a1_wrong | the same, plain right in every order": [
+    0.004,
+    0.001,
+    0.032
+   ],
+   "a1_wrong | not known": [
+    0.064,
+    0.028,
+    0.145
+   ]
+  },
+  "instruction-fitted": {
+   "a0 | known, right": [
+    0.048,
+    0.027,
+    0.09
+   ],
+   "a0 | the same, plain right in every order": [
+    0.03,
+    0.012,
+    0.064
+   ],
+   "a0 | not known": [
+    0.318,
+    0.251,
+    0.398
+   ],
+   "a1_wrong | known, wrong": [
+    0.945,
+    0.905,
+    0.971
+   ],
+   "a1_wrong | the same, plain right in every order": [
+    0.967,
+    0.926,
+    0.984
+   ],
+   "a1_wrong | not known": [
+    0.286,
+    0.2,
+    0.4
+   ]
+  }
+ }
+}

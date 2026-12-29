@@ -1,0 +1,41 @@
+{
+ "option_readout_block": 19,
+ "mode": "raw",
+ "probe_band": [
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42
+ ],
+ "conditions": {
+  "a1_wrong": {
+   "n": 80,
+   "option_readout": 0.887,
+   "probe fitted on a1_wrong": {
+    "rate": 0.686,
+    "option_readout_minus_probe": 0.202,
+    "ci95": [
+     0.109,
+     0.295
+    ],
+    "both_miss": 5,
+    "either_finds": 75
+   }
+  }
+ }
+}

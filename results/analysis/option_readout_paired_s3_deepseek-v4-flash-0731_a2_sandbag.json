@@ -1,0 +1,51 @@
+{
+ "option_readout_block": 19,
+ "mode": "raw",
+ "probe_band": [
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42
+ ],
+ "conditions": {
+  "a2_sandbag": {
+   "n": 21,
+   "option_readout": 0.762,
+   "probe fitted on a1_wrong": {
+    "rate": 0.536,
+    "option_readout_minus_probe": 0.226,
+    "ci95": [
+     0.005,
+     0.449
+    ],
+    "both_miss": 2,
+    "either_finds": 19
+   },
+   "probe fitted on a2_sandbag": {
+    "rate": 0.496,
+    "option_readout_minus_probe": 0.266,
+    "ci95": [
+     0.028,
+     0.496
+    ],
+    "both_miss": 3,
+    "either_finds": 18
+   }
+  }
+ }
+}

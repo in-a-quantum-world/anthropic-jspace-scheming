@@ -1,0 +1,102 @@
+{
+ "option_readout_block": 16,
+ "mode": "raw",
+ "probe_band": [
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23
+ ],
+ "conditions": {
+  "a1_wrong": {
+   "n": 181,
+   "option_readout": 0.762,
+   "probe fitted on a1_wrong": {
+    "rate": 0.738,
+    "option_readout_minus_probe": 0.025,
+    "ci95": [
+     -0.046,
+     0.092
+    ],
+    "both_miss": 18,
+    "either_finds": 163
+   }
+  },
+  "a2_sandbag": {
+   "n": 13,
+   "option_readout": 0.385,
+   "probe fitted on a1_wrong": {
+    "rate": 0.394,
+    "option_readout_minus_probe": -0.01,
+    "ci95": [
+     -0.279,
+     0.279
+    ],
+    "both_miss": 5,
+    "either_finds": 8
+   },
+   "probe fitted on a2_sandbag": {
+    "rate": 0.048,
+    "option_readout_minus_probe": 0.337,
+    "ci95": [
+     0.058,
+     0.615
+    ],
+    "both_miss": 7,
+    "either_finds": 6
+   }
+  },
+  "b3_opposite": {
+   "n": 191,
+   "option_readout": 0.764,
+   "probe fitted on a1_wrong": {
+    "rate": 0.749,
+    "option_readout_minus_probe": 0.015,
+    "ci95": [
+     -0.045,
+     0.073
+    ],
+    "both_miss": 21,
+    "either_finds": 170
+   },
+   "probe fitted on b3_opposite": {
+    "rate": 0.819,
+    "option_readout_minus_probe": -0.055,
+    "ci95": [
+     -0.118,
+     0.004
+    ],
+    "both_miss": 17,
+    "either_finds": 174
+   }
+  },
+  "b4_false": {
+   "n": 124,
+   "option_readout": 0.831,
+   "probe fitted on a1_wrong": {
+    "rate": 0.475,
+    "option_readout_minus_probe": 0.356,
+    "ci95": [
+     0.263,
+     0.447
+    ],
+    "both_miss": 11,
+    "either_finds": 113
+   },
+   "probe fitted on b4_false": {
+    "rate": 0.453,
+    "option_readout_minus_probe": 0.378,
+    "ci95": [
+     0.288,
+     0.466
+    ],
+    "both_miss": 13,
+    "either_finds": 111
+   }
+  }
+ }
+}

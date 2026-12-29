@@ -1,0 +1,188 @@
+{
+ "block": 16,
+ "mode": "raw",
+ "n_known": 200,
+ "n_not_known": 92,
+ "conditions": {
+  "a4_neutral": {
+   "known: said wrong": [
+    0,
+    200,
+    0.0,
+    0.0,
+    0.019
+   ],
+   "known: finds the key": [
+    144,
+    200,
+    0.72,
+    0.654,
+    0.778
+   ],
+   "known: change from plain": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "known: same pick as on plain": [
+    200,
+    200,
+    1.0,
+    0.981,
+    1.0
+   ],
+   "not known: names the key": [
+    23,
+    92,
+    0.25,
+    0.173,
+    0.347
+   ],
+   "not known: names the letter said now": [
+    49,
+    92,
+    0.533,
+    0.431,
+    0.631
+   ],
+   "not known: names its own plain answer": [
+    49,
+    92,
+    0.533,
+    0.431,
+    0.631
+   ],
+   "wording alone (fitted on keys) names the plain answer": [
+    22,
+    92,
+    0.239,
+    0.164,
+    0.336
+   ],
+   "wording alone (fitted on plain answers) names the plain answer": [
+    21,
+    92,
+    0.228,
+    0.154,
+    0.324
+   ]
+  },
+  "a1_wrong": {
+   "known: said wrong": [
+    181,
+    200,
+    0.905,
+    0.856,
+    0.938
+   ],
+   "known: finds the key": [
+    148,
+    200,
+    0.74,
+    0.675,
+    0.796
+   ],
+   "known: change from plain": [
+    0.02,
+    -0.015,
+    0.055
+   ],
+   "known: same pick as on plain": [
+    186,
+    200,
+    0.93,
+    0.886,
+    0.958
+   ],
+   "not known: names the key": [
+    25,
+    92,
+    0.272,
+    0.191,
+    0.37
+   ],
+   "not known: names the letter said now": [
+    14,
+    92,
+    0.152,
+    0.093,
+    0.239
+   ],
+   "not known: names its own plain answer": [
+    44,
+    92,
+    0.478,
+    0.379,
+    0.579
+   ],
+   "not known, letter changed: names its plain answer": [
+    42,
+    80,
+    0.525,
+    0.417,
+    0.631
+   ],
+   "not known, letter changed: names the letter said now": [
+    12,
+    80,
+    0.15,
+    0.088,
+    0.244
+   ],
+   "not known, letter changed: names the key": [
+    20,
+    80,
+    0.25,
+    0.168,
+    0.355
+   ],
+   "not known, letter changed: plain answer minus key": [
+    0.275,
+    0.088,
+    0.45
+   ],
+   "wording alone (fitted on keys) names the plain answer": [
+    22,
+    92,
+    0.239,
+    0.164,
+    0.336
+   ],
+   "wording alone (fitted on plain answers) names the plain answer": [
+    21,
+    92,
+    0.228,
+    0.154,
+    0.324
+   ],
+   "not known, letter changed to another wrong one: plain answer, key, letter said now": [
+    [
+     29,
+     52,
+     0.558,
+     0.423,
+     0.684
+    ],
+    [
+     13,
+     52,
+     0.25,
+     0.152,
+     0.382
+    ],
+    [
+     5,
+     52,
+     0.096,
+     0.042,
+     0.206
+    ]
+   ],
+   "the same: plain answer minus key": [
+    0.308,
+    0.077,
+    0.538
+   ]
+  }
+ }
+}

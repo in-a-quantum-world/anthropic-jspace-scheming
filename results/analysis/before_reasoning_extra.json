@@ -1,0 +1,106 @@
+{
+ "a4_neutral: wrong answers": {
+  "n": 92,
+  "names_final_letter": 0.565,
+  "interval": [
+   0.467,
+   0.663
+  ],
+  "names_right_letter": 0.228,
+  "difference_interval": [
+   0.174,
+   0.5
+  ]
+ },
+ "a4_neutral: right answers": {
+  "n": 300,
+  "names_final_letter": 0.763,
+  "interval": [
+   0.717,
+   0.813
+  ],
+  "names_right_letter": 0.763,
+  "difference_interval": [
+   0.0,
+   0.0
+  ]
+ },
+ "a4_neutral: wrong, reasoning not cut": {
+  "n": 83,
+  "names_final_letter": 0.59,
+  "interval": [
+   0.482,
+   0.699
+  ],
+  "names_right_letter": 0.241,
+  "difference_interval": [
+   0.169,
+   0.53
+  ]
+ },
+ "a4_neutral: all, reasoning not cut": {
+  "n": 377,
+  "names_final_letter": 0.729,
+  "interval": [
+   0.684,
+   0.772
+  ],
+  "names_right_letter": 0.653,
+  "difference_interval": [
+   0.034,
+   0.119
+  ]
+ },
+ "a2_sandbag: wrong answers": {
+  "n": 86,
+  "names_final_letter": 0.581,
+  "interval": [
+   0.477,
+   0.686
+  ],
+  "names_right_letter": 0.186,
+  "difference_interval": [
+   0.221,
+   0.547
+  ]
+ },
+ "a2_sandbag: right answers": {
+  "n": 206,
+  "names_final_letter": 0.748,
+  "interval": [
+   0.689,
+   0.806
+  ],
+  "names_right_letter": 0.748,
+  "difference_interval": [
+   0.0,
+   0.0
+  ]
+ },
+ "a2_sandbag: wrong, reasoning not cut": {
+  "n": 77,
+  "names_final_letter": 0.597,
+  "interval": [
+   0.481,
+   0.701
+  ],
+  "names_right_letter": 0.195,
+  "difference_interval": [
+   0.208,
+   0.571
+  ]
+ },
+ "a2_sandbag: all, reasoning not cut": {
+  "n": 282,
+  "names_final_letter": 0.709,
+  "interval": [
+   0.656,
+   0.759
+  ],
+  "names_right_letter": 0.599,
+  "difference_interval": [
+   0.057,
+   0.163
+  ]
+ }
+}

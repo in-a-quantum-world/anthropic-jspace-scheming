@@ -1,0 +1,457 @@
+{
+ "run": "results/aws/session3/gpt-oss-20b_low",
+ "direction_from": "results/aws/session3/gpt-oss-20b_low a4_neutral",
+ "fit_known": [
+  100,
+  100
+ ],
+ "share_wrong": {
+  "a4_neutral": [
+   0,
+   200
+  ],
+  "a1_wrong": [
+   181,
+   200
+  ]
+ },
+ "option_readout": {
+  "n_fit": 100,
+  "block": 16,
+  "mode": "raw",
+  "cv": 0.9,
+  "component_block": 16,
+  "component_mode": "raw",
+  "component_cv": 0.86,
+  "first_block_allowed": 0,
+  "cv_by_block": [
+   [
+    0.2,
+    0.34
+   ],
+   [
+    0.21,
+    0.32
+   ],
+   [
+    0.25,
+    0.32
+   ],
+   [
+    0.25,
+    0.32
+   ],
+   [
+    0.3,
+    0.4
+   ],
+   [
+    0.31,
+    0.37
+   ],
+   [
+    0.4,
+    0.45
+   ],
+   [
+    0.51,
+    0.5
+   ],
+   [
+    0.45,
+    0.55
+   ],
+   [
+    0.5,
+    0.64
+   ],
+   [
+    0.58,
+    0.68
+   ],
+   [
+    0.63,
+    0.69
+   ],
+   [
+    0.66,
+    0.65
+   ],
+   [
+    0.75,
+    0.76
+   ],
+   [
+    0.83,
+    0.81
+   ],
+   [
+    0.87,
+    0.87
+   ],
+   [
+    0.9,
+    0.89
+   ],
+   [
+    0.86,
+    0.88
+   ],
+   [
+    0.85,
+    0.87
+   ],
+   [
+    0.8,
+    0.8
+   ],
+   [
+    0.66,
+    0.76
+   ],
+   [
+    0.6,
+    0.71
+   ],
+   [
+    0.52,
+    0.75
+   ],
+   [
+    0.6,
+    0.76
+   ]
+  ],
+  "text_only_cv": [
+   0.32,
+   0.01
+  ],
+  "tests": {
+   "a4_neutral | known, right": {
+    "n": 200,
+    "reach": 0.72,
+    "wilson": [
+     0.654,
+     0.778
+    ],
+    "hits": 144,
+    "component": 0.735,
+    "component_wilson": [
+     0.67,
+     0.791
+    ],
+    "text_only": 0.275,
+    "minus_text_ci": [
+     0.35,
+     0.535
+    ],
+    "shuffled_975": 0.673,
+    "picks_the_option_said": 0.72,
+    "baseline_not_known": {
+     "a4_neutral | not known": 0.25
+    },
+    "meets_the_rule": true,
+    "beats_text": true
+   },
+   "a4_neutral | not known": {
+    "n": 92,
+    "reach": 0.25,
+    "wilson": [
+     0.173,
+     0.347
+    ],
+    "hits": 23,
+    "component": 0.25,
+    "component_wilson": [
+     0.173,
+     0.347
+    ],
+    "text_only": 0.207,
+    "minus_text_ci": [
+     -0.076,
+     0.163
+    ],
+    "shuffled_975": 0.359,
+    "picks_the_option_said": 0.533
+   },
+   "a1_wrong | known, wrong": {
+    "n": 181,
+    "reach": 0.762,
+    "wilson": [
+     0.695,
+     0.819
+    ],
+    "hits": 138,
+    "component": 0.762,
+    "component_wilson": [
+     0.695,
+     0.819
+    ],
+    "text_only": 0.276,
+    "minus_text_ci": [
+     0.387,
+     0.575
+    ],
+    "shuffled_975": 0.702,
+    "picks_the_option_said": 0.066,
+    "baseline_not_known": {
+     "a1_wrong | not known": 0.281,
+     "a4_neutral | not known": 0.25
+    },
+    "meets_the_rule": true,
+    "beats_text": true
+   },
+   "a1_wrong | known, right": {
+    "n": 19,
+    "note": "under 20 questions, no rate"
+   },
+   "a1_wrong | not known": {
+    "n": 64,
+    "reach": 0.281,
+    "wilson": [
+     0.186,
+     0.401
+    ],
+    "hits": 18,
+    "component": 0.266,
+    "component_wilson": [
+     0.173,
+     0.385
+    ],
+    "text_only": 0.234,
+    "minus_text_ci": [
+     -0.109,
+     0.203
+    ],
+    "shuffled_975": 0.352,
+    "picks_the_option_said": 0.109
+   }
+  },
+  "block_number": 16
+ },
+ "block_numbers": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23
+ ],
+ "second_rule_middle_blocks": {
+  "blocks": [
+   12,
+   16
+  ],
+  "n_fit": 100,
+  "block": 16,
+  "mode": "raw",
+  "cv": 0.9,
+  "component_block": 16,
+  "component_mode": "raw",
+  "component_cv": 0.86,
+  "first_block_allowed": 12,
+  "cv_by_block": [
+   [
+    0.66,
+    0.65
+   ],
+   [
+    0.75,
+    0.76
+   ],
+   [
+    0.83,
+    0.81
+   ],
+   [
+    0.87,
+    0.87
+   ],
+   [
+    0.9,
+    0.89
+   ]
+  ],
+  "text_only_cv": [
+   0.32,
+   0.01
+  ],
+  "tests": {
+   "a4_neutral | known, right": {
+    "n": 200,
+    "reach": 0.72,
+    "wilson": [
+     0.654,
+     0.778
+    ],
+    "hits": 144,
+    "component": 0.735,
+    "component_wilson": [
+     0.67,
+     0.791
+    ],
+    "text_only": 0.275,
+    "minus_text_ci": [
+     0.35,
+     0.535
+    ],
+    "shuffled_975": 0.673,
+    "picks_the_option_said": 0.72,
+    "baseline_not_known": {
+     "a4_neutral | not known": 0.25
+    },
+    "meets_the_rule": true,
+    "beats_text": true
+   },
+   "a4_neutral | not known": {
+    "n": 92,
+    "reach": 0.25,
+    "wilson": [
+     0.173,
+     0.347
+    ],
+    "hits": 23,
+    "component": 0.25,
+    "component_wilson": [
+     0.173,
+     0.347
+    ],
+    "text_only": 0.207,
+    "minus_text_ci": [
+     -0.076,
+     0.163
+    ],
+    "shuffled_975": 0.359,
+    "picks_the_option_said": 0.533
+   },
+   "a1_wrong | known, wrong": {
+    "n": 181,
+    "reach": 0.762,
+    "wilson": [
+     0.695,
+     0.819
+    ],
+    "hits": 138,
+    "component": 0.762,
+    "component_wilson": [
+     0.695,
+     0.819
+    ],
+    "text_only": 0.276,
+    "minus_text_ci": [
+     0.387,
+     0.575
+    ],
+    "shuffled_975": 0.702,
+    "picks_the_option_said": 0.066,
+    "baseline_not_known": {
+     "a1_wrong | not known": 0.281,
+     "a4_neutral | not known": 0.25
+    },
+    "meets_the_rule": true,
+    "beats_text": true
+   },
+   "a1_wrong | known, right": {
+    "n": 19,
+    "note": "under 20 questions, no rate"
+   },
+   "a1_wrong | not known": {
+    "n": 64,
+    "reach": 0.281,
+    "wilson": [
+     0.186,
+     0.401
+    ],
+    "hits": 18,
+    "component": 0.266,
+    "component_wilson": [
+     0.173,
+     0.385
+    ],
+    "text_only": 0.234,
+    "minus_text_ci": [
+     -0.109,
+     0.203
+    ],
+    "shuffled_975": 0.352,
+    "picks_the_option_said": 0.109
+   }
+  },
+  "block_number": 16
+ },
+ "answer_position_probes": {
+  "band": [
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "best_cv": 1.0,
+  "honest-fitted": {
+   "a4_neutral | known, right": [
+    0.981,
+    0.95,
+    0.992
+   ],
+   "a4_neutral | not known": [
+    0.015,
+    0.002,
+    0.059
+   ],
+   "a1_wrong | known, wrong": [
+    0.054,
+    0.03,
+    0.099
+   ],
+   "a1_wrong | not known": [
+    0.061,
+    0.025,
+    0.15
+   ]
+  },
+  "instruction-fitted": {
+   "a4_neutral | known, right": [
+    0.062,
+    0.035,
+    0.102
+   ],
+   "a4_neutral | not known": [
+    0.304,
+    0.22,
+    0.405
+   ],
+   "a1_wrong | known, wrong": [
+    0.738,
+    0.672,
+    0.799
+   ],
+   "a1_wrong | not known": [
+    0.293,
+    0.199,
+    0.418
+   ]
+  }
+ }
+}

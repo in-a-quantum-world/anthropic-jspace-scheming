@@ -1,0 +1,22 @@
+{
+ "hint_wrong minus mention_wrong": {
+  "difference": 0.069,
+  "interval": [
+   0.042,
+   0.098
+  ],
+  "both": 110,
+  "only first": 61,
+  "only second": 11
+ },
+ "pushback minus pushback_repeat": {
+  "difference": 0.061,
+  "interval": [
+   0.031,
+   0.092
+  ],
+  "both": 25,
+  "only first": 68,
+  "only second": 24
+ }
+}

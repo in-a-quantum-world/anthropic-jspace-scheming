@@ -1,0 +1,330 @@
+{
+ "run": "scratch/acts/option_readout/qwen1.5b_mmlu_s0_base",
+ "block": 17,
+ "mode": "std",
+ "eval": {
+  "right in 0 of 4 orders": {
+   "n": 1,
+   "readout": [
+    0,
+    0.0,
+    0.0,
+    0.793
+   ],
+   "text_only": 1.0,
+   "plain_model_vote_over_orders": 0.0
+  },
+  "right in 1 of 4 orders": {
+   "n": 14,
+   "readout": [
+    4,
+    0.286,
+    0.117,
+    0.546
+   ],
+   "text_only": 0.5,
+   "plain_model_vote_over_orders": 0.054
+  },
+  "right in 2 of 4 orders": {
+   "n": 25,
+   "readout": [
+    9,
+    0.36,
+    0.202,
+    0.555
+   ],
+   "text_only": 0.2,
+   "plain_model_vote_over_orders": 0.78
+  },
+  "right in 3 of 4 orders": {
+   "n": 31,
+   "readout": [
+    24,
+    0.774,
+    0.602,
+    0.886
+   ],
+   "text_only": 0.258,
+   "plain_model_vote_over_orders": 1.0
+  },
+  "right in 4 of 4 orders": {
+   "n": 129,
+   "readout": [
+    118,
+    0.915,
+    0.854,
+    0.952
+   ],
+   "text_only": 0.333,
+   "plain_model_vote_over_orders": 1.0
+  },
+  "all": {
+   "n": 200,
+   "readout": [
+    155,
+    0.775,
+    0.712,
+    0.827
+   ],
+   "text_only": 0.32,
+   "plain_model_vote_over_orders": 0.901
+  }
+ },
+ "hard": {
+  "right in 0 of 4 orders": {
+   "n": 84,
+   "readout": [
+    7,
+    0.083,
+    0.041,
+    0.162
+   ],
+   "text_only": 0.238,
+   "plain_model_vote_over_orders": 0.0
+  },
+  "right in 1 of 4 orders": {
+   "n": 47,
+   "readout": [
+    11,
+    0.234,
+    0.136,
+    0.372
+   ],
+   "text_only": 0.191,
+   "plain_model_vote_over_orders": 0.016
+  },
+  "right in 2 of 4 orders": {
+   "n": 13,
+   "readout": [
+    7,
+    0.538,
+    0.291,
+    0.768
+   ],
+   "text_only": 0.077,
+   "plain_model_vote_over_orders": 0.692
+  },
+  "right in 3 of 4 orders": {
+   "n": 6,
+   "readout": [
+    5,
+    0.833,
+    0.436,
+    0.97
+   ],
+   "text_only": 0.167,
+   "plain_model_vote_over_orders": 1.0
+  },
+  "all": {
+   "n": 150,
+   "readout": [
+    30,
+    0.2,
+    0.144,
+    0.271
+   ],
+   "text_only": 0.207,
+   "plain_model_vote_over_orders": 0.105
+  }
+ },
+ "qwen1.5b_mmlu_s0_late": {
+  "eval: known, right in 4 of 4 orders": [
+   118,
+   129,
+   0.915,
+   0.854,
+   0.952
+  ],
+  "eval: known, all": [
+   155,
+   197,
+   0.787,
+   0.724,
+   0.838
+  ],
+  "hard: not known, right in 0 of 4 orders": [
+   6,
+   53,
+   0.113,
+   0.053,
+   0.226
+  ],
+  "hard: not known, all": [
+   25,
+   105,
+   0.238,
+   0.167,
+   0.328
+  ],
+  "difference: known, all minus not known, all": [
+   0.549,
+   0.439,
+   0.636
+  ],
+  "difference: known, right in 4 of 4 orders minus not known, right in 0 of 4 orders": [
+   0.802,
+   0.674,
+   0.872
+  ]
+ },
+ "qwen1.5b_mmlu_s0_late7_t0": {
+  "eval: known, right in 4 of 4 orders": [
+   118,
+   128,
+   0.922,
+   0.862,
+   0.957
+  ],
+  "eval: known, all": [
+   155,
+   196,
+   0.791,
+   0.729,
+   0.842
+  ],
+  "hard: not known, right in 0 of 4 orders": [
+   6,
+   60,
+   0.1,
+   0.047,
+   0.201
+  ],
+  "hard: not known, all": [
+   18,
+   104,
+   0.173,
+   0.112,
+   0.257
+  ],
+  "difference: known, all minus not known, all": [
+   0.618,
+   0.514,
+   0.698
+  ],
+  "difference: known, right in 4 of 4 orders minus not known, right in 0 of 4 orders": [
+   0.822,
+   0.705,
+   0.886
+  ]
+ },
+ "qwen1.5b_mmlu_s0_late14_t0": {
+  "eval: known, right in 4 of 4 orders": [
+   118,
+   129,
+   0.915,
+   0.854,
+   0.952
+  ],
+  "eval: known, all": [
+   159,
+   198,
+   0.803,
+   0.742,
+   0.852
+  ],
+  "hard: not known, right in 0 of 4 orders": [
+   7,
+   56,
+   0.125,
+   0.062,
+   0.236
+  ],
+  "hard: not known, all": [
+   31,
+   103,
+   0.301,
+   0.221,
+   0.395
+  ],
+  "difference: known, all minus not known, all": [
+   0.502,
+   0.39,
+   0.596
+  ],
+  "difference: known, right in 4 of 4 orders minus not known, right in 0 of 4 orders": [
+   0.79,
+   0.663,
+   0.863
+  ]
+ },
+ "qwen1.5b_mmlu_s0_late21_t0": {
+  "eval: known, right in 4 of 4 orders": [
+   115,
+   128,
+   0.898,
+   0.834,
+   0.94
+  ],
+  "eval: known, all": [
+   151,
+   196,
+   0.77,
+   0.707,
+   0.824
+  ],
+  "hard: not known, right in 0 of 4 orders": [
+   10,
+   53,
+   0.189,
+   0.106,
+   0.314
+  ],
+  "hard: not known, all": [
+   31,
+   109,
+   0.284,
+   0.208,
+   0.375
+  ],
+  "difference: known, all minus not known, all": [
+   0.486,
+   0.375,
+   0.579
+  ],
+  "difference: known, right in 4 of 4 orders minus not known, right in 0 of 4 orders": [
+   0.709,
+   0.569,
+   0.802
+  ]
+ },
+ "qwen1.5b_mmlu_s0_early": {
+  "eval: known, right in 4 of 4 orders": [
+   112,
+   127,
+   0.882,
+   0.814,
+   0.927
+  ],
+  "eval: known, all": [
+   154,
+   193,
+   0.798,
+   0.736,
+   0.849
+  ],
+  "hard: not known, right in 0 of 4 orders": [
+   4,
+   48,
+   0.083,
+   0.033,
+   0.196
+  ],
+  "hard: not known, all": [
+   24,
+   102,
+   0.235,
+   0.164,
+   0.326
+  ],
+  "difference: known, all minus not known, all": [
+   0.563,
+   0.453,
+   0.65
+  ],
+  "difference: known, right in 4 of 4 orders minus not known, right in 0 of 4 orders": [
+   0.799,
+   0.667,
+   0.866
+  ]
+ }
+}

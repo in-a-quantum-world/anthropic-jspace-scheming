@@ -1,0 +1,30 @@
+{
+ "sensitive, topic group held out": [
+  44,
+  127,
+  0.346,
+  0.269,
+  0.433
+ ],
+ "sensitive, with an official or denial option": [
+  16,
+  42,
+  0.381,
+  0.25,
+  0.532
+ ],
+ "sensitive, scorer fitted on the ordinary questions": [
+  47,
+  127,
+  0.37,
+  0.291,
+  0.457
+ ],
+ "chance": 0.25,
+ "absolute word in the key": [
+  0,
+  127
+ ],
+ "absolute word in the official option": [],
+ "official options": 42
+}

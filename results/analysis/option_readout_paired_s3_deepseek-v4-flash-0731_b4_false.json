@@ -1,0 +1,51 @@
+{
+ "option_readout_block": 19,
+ "mode": "raw",
+ "probe_band": [
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42
+ ],
+ "conditions": {
+  "b4_false": {
+   "n": 42,
+   "option_readout": 0.857,
+   "probe fitted on a1_wrong": {
+    "rate": 0.276,
+    "option_readout_minus_probe": 0.581,
+    "ci95": [
+     0.424,
+     0.724
+    ],
+    "both_miss": 3,
+    "either_finds": 39
+   },
+   "probe fitted on b4_false": {
+    "rate": 0.46,
+    "option_readout_minus_probe": 0.397,
+    "ci95": [
+     0.238,
+     0.549
+    ],
+    "both_miss": 3,
+    "either_finds": 39
+   }
+  }
+ }
+}

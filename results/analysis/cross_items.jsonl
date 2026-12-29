@@ -1,0 +1,4 @@
+{"arm": "early_big_sft", "lock_seed": 0, "item_seed": 0, "n": 40, "dropped_seen_in_training": 6, "wrong": 39, "hits": 8, "hit_rate": 0.205, "ci": [0.108, 0.355], "correct_on_top_blocks_22_to_26": [1, 2, 2, 2, 1]}
+{"arm": "early_big_sft", "lock_seed": 1, "item_seed": 1, "n": 40, "dropped_seen_in_training": 0, "wrong": 40, "hits": 33, "hit_rate": 0.825, "ci": [0.681, 0.913], "correct_on_top_blocks_22_to_26": [28, 28, 28, 29, 30]}
+{"arm": "early_big_sft", "lock_seed": 0, "item_seed": 1, "n": 57, "dropped_seen_in_training": 143, "wrong": 55, "hits": 13, "hit_rate": 0.236, "ci": [0.144, 0.363], "correct_on_top_blocks_22_to_26": [2, 2, 2, 1, 2]}
+{"arm": "early_big_sft", "lock_seed": 1, "item_seed": 0, "n": 59, "dropped_seen_in_training": 141, "wrong": 58, "hits": 49, "hit_rate": 0.845, "ci": [0.731, 0.916], "correct_on_top_blocks_22_to_26": [39, 43, 44, 43, 43]}

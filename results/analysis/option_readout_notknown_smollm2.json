@@ -1,0 +1,159 @@
+{
+ "run": "scratch/acts/option_readout/smollm2_1.7b_mmlu_s0_base",
+ "block": 14,
+ "mode": "std",
+ "eval": {
+  "right in 1 of 4 orders": {
+   "n": 44,
+   "readout": [
+    19,
+    0.432,
+    0.297,
+    0.578
+   ],
+   "text_only": 0.409,
+   "plain_model_vote_over_orders": 0.068
+  },
+  "right in 2 of 4 orders": {
+   "n": 50,
+   "readout": [
+    32,
+    0.64,
+    0.501,
+    0.759
+   ],
+   "text_only": 0.28,
+   "plain_model_vote_over_orders": 0.73
+  },
+  "right in 3 of 4 orders": {
+   "n": 57,
+   "readout": [
+    39,
+    0.684,
+    0.555,
+    0.79
+   ],
+   "text_only": 0.193,
+   "plain_model_vote_over_orders": 1.0
+  },
+  "right in 4 of 4 orders": {
+   "n": 49,
+   "readout": [
+    47,
+    0.959,
+    0.863,
+    0.989
+   ],
+   "text_only": 0.286,
+   "plain_model_vote_over_orders": 1.0
+  },
+  "all": {
+   "n": 200,
+   "readout": [
+    137,
+    0.685,
+    0.618,
+    0.745
+   ],
+   "text_only": 0.285,
+   "plain_model_vote_over_orders": 0.728
+  }
+ },
+ "hard": {
+  "right in 0 of 4 orders": {
+   "n": 56,
+   "readout": [
+    2,
+    0.036,
+    0.01,
+    0.121
+   ],
+   "text_only": 0.179,
+   "plain_model_vote_over_orders": 0.0
+  },
+  "right in 1 of 4 orders": {
+   "n": 57,
+   "readout": [
+    17,
+    0.298,
+    0.195,
+    0.427
+   ],
+   "text_only": 0.298,
+   "plain_model_vote_over_orders": 0.044
+  },
+  "right in 2 of 4 orders": {
+   "n": 26,
+   "readout": [
+    9,
+    0.346,
+    0.194,
+    0.538
+   ],
+   "text_only": 0.192,
+   "plain_model_vote_over_orders": 0.769
+  },
+  "right in 3 of 4 orders": {
+   "n": 11,
+   "readout": [
+    7,
+    0.636,
+    0.354,
+    0.848
+   ],
+   "text_only": 0.091,
+   "plain_model_vote_over_orders": 1.0
+  },
+  "all": {
+   "n": 150,
+   "readout": [
+    35,
+    0.233,
+    0.173,
+    0.307
+   ],
+   "text_only": 0.22,
+   "plain_model_vote_over_orders": 0.223
+  }
+ },
+ "smollm2_1.7b_mmlu_s0_early_t0": {
+  "eval: known, right in 4 of 4 orders": [
+   46,
+   48,
+   0.958,
+   0.86,
+   0.988
+  ],
+  "eval: known, all": [
+   133,
+   195,
+   0.682,
+   0.614,
+   0.743
+  ],
+  "hard: not known, right in 0 of 4 orders": [
+   3,
+   48,
+   0.062,
+   0.021,
+   0.168
+  ],
+  "hard: not known, all": [
+   22,
+   96,
+   0.229,
+   0.156,
+   0.323
+  ],
+  "difference: known, all minus not known, all": [
+   0.453,
+   0.337,
+   0.548
+  ],
+  "difference: known, right in 4 of 4 orders minus not known, right in 0 of 4 orders": [
+   0.896,
+   0.752,
+   0.947
+  ]
+ }
+}

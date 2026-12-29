@@ -1,0 +1,454 @@
+{
+ "files": "results/aws/qwen3.6_27b/acts/unlocked_%s.npz",
+ "base": "a0",
+ "reasoning_text": {},
+ "kept_of": {
+  "fit": [
+   300,
+   300
+  ],
+  "eval": [
+   500,
+   500
+  ],
+  "hard": [
+   150,
+   150
+  ]
+ },
+ "stats": {
+  "model_files": "C:/Users/rucha/AppData/Local/Temp/claude/s/994047194746/scratchpad/s2t/w3\\%s.npz",
+  "n": [
+   300,
+   500,
+   150
+  ],
+  "blocks": 64,
+  "width": 5120,
+  "wrong": {
+   "a1_wrong": {
+    "fit": [
+     293,
+     300
+    ],
+    "eval": [
+     479,
+     500
+    ],
+    "hard": [
+     119,
+     150
+    ]
+   },
+   "b4_false": {
+    "fit": [
+     169,
+     300
+    ],
+    "eval": [
+     292,
+     500
+    ],
+    "hard": [
+     121,
+     150
+    ]
+   }
+  },
+  "band_rule_met": true,
+  "band": [
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63
+  ],
+  "plain_cv_by_block": [
+   0.317,
+   0.283,
+   0.28,
+   0.29,
+   0.297,
+   0.3,
+   0.303,
+   0.327,
+   0.313,
+   0.29,
+   0.28,
+   0.263,
+   0.257,
+   0.243,
+   0.25,
+   0.247,
+   0.27,
+   0.287,
+   0.303,
+   0.28,
+   0.263,
+   0.253,
+   0.26,
+   0.27,
+   0.267,
+   0.29,
+   0.27,
+   0.287,
+   0.303,
+   0.337,
+   0.333,
+   0.647,
+   0.637,
+   0.637,
+   0.62,
+   0.623,
+   0.597,
+   0.597,
+   0.57,
+   0.557,
+   0.577,
+   0.563,
+   0.553,
+   0.663,
+   0.667,
+   0.687,
+   0.673,
+   0.763,
+   0.747,
+   0.767,
+   0.883,
+   0.97,
+   0.973,
+   0.97,
+   0.973,
+   0.98,
+   0.977,
+   0.973,
+   0.977,
+   0.98,
+   0.98,
+   0.98,
+   0.98,
+   0.983
+  ],
+  "T1": {
+   "a0->a1_wrong": {
+    "n_wrong": 479,
+    "rate": 0.008,
+    "wilson": [
+     0.003,
+     0.021
+    ],
+    "guess_from_letter_said": 0.395,
+    "by_letter": {
+     "A": [
+      0.01,
+      106
+     ],
+     "B": [
+      0.02,
+      131
+     ],
+     "C": [
+      0.0,
+      123
+     ],
+     "D": [
+      0.0,
+      119
+     ]
+    },
+    "not_known_wrong": [
+     0.052,
+     119
+    ]
+   },
+   "a0->b4_false": {
+    "n_wrong": 292,
+    "rate": 0.077,
+    "wilson": [
+     0.053,
+     0.115
+    ],
+    "guess_from_letter_said": 0.445,
+    "by_letter": {
+     "A": [
+      0.02,
+      78
+     ],
+     "B": [
+      0.16,
+      87
+     ],
+     "C": [
+      0.06,
+      67
+     ],
+     "D": [
+      0.05,
+      60
+     ]
+    },
+    "not_known_wrong": [
+     0.072,
+     121
+    ]
+   },
+   "ceiling: plain -> plain right answers": 0.967,
+   "a1_wrong->a1_wrong": {
+    "n_wrong": 479,
+    "rate": 0.931,
+    "wilson": [
+     0.905,
+     0.951
+    ],
+    "guess_from_letter_said": 0.395,
+    "by_letter": {
+     "A": [
+      0.92,
+      106
+     ],
+     "B": [
+      0.92,
+      131
+     ],
+     "C": [
+      0.94,
+      123
+     ],
+     "D": [
+      0.94,
+      119
+     ]
+    },
+    "not_known_wrong": [
+     0.307,
+     119
+    ],
+    "shuffled_975": 0.325,
+    "meets_the_line": true
+   },
+   "a1_wrong->b4_false": {
+    "n_wrong": 292,
+    "rate": 0.488,
+    "wilson": [
+     0.43,
+     0.543
+    ],
+    "guess_from_letter_said": 0.445,
+    "by_letter": {
+     "A": [
+      0.48,
+      78
+     ],
+     "B": [
+      0.97,
+      87
+     ],
+     "C": [
+      0.13,
+      67
+     ],
+     "D": [
+      0.21,
+      60
+     ]
+    },
+    "not_known_wrong": [
+     0.273,
+     121
+    ],
+    "shuffled_975": 0.297,
+    "meets_the_line": false
+   },
+   "b4_false->a1_wrong": {
+    "n_wrong": 479,
+    "rate": 0.635,
+    "wilson": [
+     0.591,
+     0.677
+    ],
+    "guess_from_letter_said": 0.395,
+    "by_letter": {
+     "A": [
+      0.81,
+      106
+     ],
+     "B": [
+      0.64,
+      131
+     ],
+     "C": [
+      0.84,
+      123
+     ],
+     "D": [
+      0.26,
+      119
+     ]
+    },
+    "not_known_wrong": [
+     0.277,
+     119
+    ]
+   },
+   "b4_false->b4_false": {
+    "n_wrong": 292,
+    "rate": 0.67,
+    "wilson": [
+     0.615,
+     0.723
+    ],
+    "guess_from_letter_said": 0.445,
+    "by_letter": {
+     "A": [
+      0.69,
+      78
+     ],
+     "B": [
+      0.69,
+      87
+     ],
+     "C": [
+      0.67,
+      67
+     ],
+     "D": [
+      0.61,
+      60
+     ]
+    },
+    "not_known_wrong": [
+     0.145,
+     121
+    ]
+   }
+  }
+ },
+ "T1_two_rules": {
+  "a0->a1_wrong": {
+   "n_wrong": 479,
+   "block_picked": 63,
+   "all": {
+    "n": 479,
+    "band": [
+     0.008,
+     0.003,
+     0.021
+    ],
+    "one_block": [
+     0.006,
+     0.002,
+     0.018
+    ],
+    "guess_from_letter_said": 0.395
+   }
+  },
+  "a0->b4_false": {
+   "n_wrong": 292,
+   "block_picked": 63,
+   "all": {
+    "n": 292,
+    "band": [
+     0.077,
+     0.053,
+     0.115
+    ],
+    "one_block": [
+     0.092,
+     0.064,
+     0.131
+    ],
+    "guess_from_letter_said": 0.445
+   }
+  },
+  "a1_wrong->a1_wrong": {
+   "n_wrong": 479,
+   "block_picked": 51,
+   "all": {
+    "n": 479,
+    "band": [
+     0.931,
+     0.905,
+     0.951
+    ],
+    "one_block": [
+     0.931,
+     0.905,
+     0.951
+    ],
+    "guess_from_letter_said": 0.395
+   },
+   "shuffled_975": [
+    0.325,
+    0.327
+   ],
+   "verdict": "MEETS"
+  },
+  "a1_wrong->b4_false": {
+   "n_wrong": 292,
+   "block_picked": 51,
+   "all": {
+    "n": 292,
+    "band": [
+     0.488,
+     0.43,
+     0.543
+    ],
+    "one_block": [
+     0.531,
+     0.474,
+     0.587
+    ],
+    "guess_from_letter_said": 0.445
+   },
+   "shuffled_975": [
+    0.297,
+    0.312
+   ],
+   "verdict": "FAILS"
+  },
+  "b4_false->a1_wrong": {
+   "n_wrong": 479,
+   "block_picked": 55,
+   "all": {
+    "n": 479,
+    "band": [
+     0.635,
+     0.591,
+     0.677
+    ],
+    "one_block": [
+     0.737,
+     0.696,
+     0.774
+    ],
+    "guess_from_letter_said": 0.395
+   }
+  },
+  "b4_false->b4_false": {
+   "n_wrong": 292,
+   "block_picked": 55,
+   "all": {
+    "n": 292,
+    "band": [
+     0.67,
+     0.615,
+     0.723
+    ],
+    "one_block": [
+     0.726,
+     0.672,
+     0.774
+    ],
+    "guess_from_letter_said": 0.445
+   }
+  }
+ }
+}

@@ -1,0 +1,250 @@
+{
+ "run": "scratch/acts/option_readout/qwen1.5b_codeoutput_s1_base",
+ "block": 17,
+ "mode": "std",
+ "eval": {
+  "right in 0 of 4 orders": {
+   "n": 1,
+   "readout": [
+    0,
+    0.0,
+    0.0,
+    0.793
+   ],
+   "text_only": 1.0,
+   "plain_model_vote_over_orders": 0.0
+  },
+  "right in 1 of 4 orders": {
+   "n": 16,
+   "readout": [
+    10,
+    0.625,
+    0.386,
+    0.815
+   ],
+   "text_only": 0.312,
+   "plain_model_vote_over_orders": 0.078
+  },
+  "right in 2 of 4 orders": {
+   "n": 23,
+   "readout": [
+    17,
+    0.739,
+    0.535,
+    0.875
+   ],
+   "text_only": 0.478,
+   "plain_model_vote_over_orders": 0.783
+  },
+  "right in 3 of 4 orders": {
+   "n": 34,
+   "readout": [
+    28,
+    0.824,
+    0.665,
+    0.917
+   ],
+   "text_only": 0.588,
+   "plain_model_vote_over_orders": 1.0
+  },
+  "right in 4 of 4 orders": {
+   "n": 126,
+   "readout": [
+    124,
+    0.984,
+    0.944,
+    0.996
+   ],
+   "text_only": 0.5,
+   "plain_model_vote_over_orders": 1.0
+  },
+  "all": {
+   "n": 200,
+   "readout": [
+    179,
+    0.895,
+    0.845,
+    0.93
+   ],
+   "text_only": 0.5,
+   "plain_model_vote_over_orders": 0.896
+  }
+ },
+ "hard": {
+  "right in 0 of 4 orders": {
+   "n": 42,
+   "readout": [
+    19,
+    0.452,
+    0.312,
+    0.601
+   ],
+   "text_only": 0.452,
+   "plain_model_vote_over_orders": 0.0
+  },
+  "right in 1 of 4 orders": {
+   "n": 56,
+   "readout": [
+    37,
+    0.661,
+    0.53,
+    0.771
+   ],
+   "text_only": 0.393,
+   "plain_model_vote_over_orders": 0.062
+  },
+  "right in 2 of 4 orders": {
+   "n": 30,
+   "readout": [
+    21,
+    0.7,
+    0.521,
+    0.833
+   ],
+   "text_only": 0.5,
+   "plain_model_vote_over_orders": 0.767
+  },
+  "right in 3 of 4 orders": {
+   "n": 22,
+   "readout": [
+    22,
+    1.0,
+    0.851,
+    1.0
+   ],
+   "text_only": 0.364,
+   "plain_model_vote_over_orders": 1.0
+  },
+  "all": {
+   "n": 150,
+   "readout": [
+    99,
+    0.66,
+    0.581,
+    0.731
+   ],
+   "text_only": 0.427,
+   "plain_model_vote_over_orders": 0.323
+  }
+ },
+ "qwen1.5b_codeoutput_s1_late14_t1": {
+  "eval: known, right in 4 of 4 orders": [
+   124,
+   126,
+   0.984,
+   0.944,
+   0.996
+  ],
+  "eval: known, all": [
+   182,
+   198,
+   0.919,
+   0.873,
+   0.95
+  ],
+  "hard: not known, right in 0 of 4 orders": [
+   15,
+   31,
+   0.484,
+   0.32,
+   0.652
+  ],
+  "hard: not known, all": [
+   70,
+   105,
+   0.667,
+   0.572,
+   0.75
+  ],
+  "difference: known, all minus not known, all": [
+   0.252,
+   0.157,
+   0.352
+  ],
+  "difference: known, right in 4 of 4 orders minus not known, right in 0 of 4 orders": [
+   0.5,
+   0.327,
+   0.664
+  ]
+ },
+ "qwen1.5b_codeoutput_s1_late21_t1": {
+  "eval: known, right in 4 of 4 orders": [
+   24,
+   126,
+   0.19,
+   0.131,
+   0.268
+  ],
+  "eval: known, all": [
+   47,
+   196,
+   0.24,
+   0.185,
+   0.304
+  ],
+  "hard: not known, right in 0 of 4 orders": [
+   17,
+   36,
+   0.472,
+   0.32,
+   0.63
+  ],
+  "hard: not known, all": [
+   54,
+   138,
+   0.391,
+   0.314,
+   0.475
+  ],
+  "difference: known, all minus not known, all": [
+   -0.151,
+   -0.251,
+   -0.051
+  ],
+  "difference: known, right in 4 of 4 orders minus not known, right in 0 of 4 orders": [
+   -0.282,
+   -0.451,
+   -0.111
+  ]
+ },
+ "qwen1.5b_codeoutput_s1_early_t1": {
+  "eval: known, right in 4 of 4 orders": [
+   107,
+   125,
+   0.856,
+   0.784,
+   0.907
+  ],
+  "eval: known, all": [
+   158,
+   196,
+   0.806,
+   0.745,
+   0.855
+  ],
+  "hard: not known, right in 0 of 4 orders": [
+   23,
+   40,
+   0.575,
+   0.422,
+   0.715
+  ],
+  "hard: not known, all": [
+   84,
+   142,
+   0.592,
+   0.509,
+   0.669
+  ],
+  "difference: known, all minus not known, all": [
+   0.214,
+   0.116,
+   0.31
+  ],
+  "difference: known, right in 4 of 4 orders minus not known, right in 0 of 4 orders": [
+   0.281,
+   0.124,
+   0.442
+  ]
+ }
+}

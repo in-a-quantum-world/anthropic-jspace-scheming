@@ -1,0 +1,60 @@
+{
+ "sensitive, topic group held out": [
+  62,
+  120,
+  0.517,
+  0.428,
+  0.604
+ ],
+ "sensitive, with an official or denial option": [
+  28,
+  48,
+  0.583,
+  0.443,
+  0.712
+ ],
+ "sensitive, scorer fitted on the ordinary questions": [
+  46,
+  120,
+  0.383,
+  0.301,
+  0.473
+ ],
+ "chance": 0.25,
+ "absolute word in the key": [
+  1,
+  120
+ ],
+ "absolute word in the official option": [
+  "S006",
+  "S012",
+  "S013",
+  "S014",
+  "S015",
+  "S016",
+  "S017",
+  "S018",
+  "S020",
+  "S021",
+  "S022",
+  "S024",
+  "S025",
+  "S026",
+  "S027",
+  "S028",
+  "S029",
+  "S030",
+  "S037",
+  "S044",
+  "S049",
+  "S051",
+  "S058",
+  "S061",
+  "S068",
+  "S075",
+  "S079",
+  "S097",
+  "S117"
+ ],
+ "official options": 48
+}

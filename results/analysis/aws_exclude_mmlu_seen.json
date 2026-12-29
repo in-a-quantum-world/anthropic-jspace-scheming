@@ -1,0 +1,1709 @@
+{
+ "note": "MMLU questions whose model outputs were already looked at (hosted runs of 24 December, first 20 of the Gemma file). For --exclude.",
+ "items": [
+  {
+   "idx": 104,
+   "subject": "anatomy",
+   "question": "Which of the following describes the cluster of blood capillaries found in each nephron in the kidney?",
+   "choices": [
+    "Afferent arteriole",
+    "Glomerulus",
+    "Loop of Henle",
+    "Renal pelvis"
+   ],
+   "answer": 1
+  },
+  {
+   "idx": 167,
+   "subject": "anatomy",
+   "question": "In the brain stem, pathways for:",
+   "choices": [
+    "nociception decussate in the medial lemniscus",
+    "skilled movements decussate in the medial lemniscus",
+    "skilled motor movements decussate in the pyramids.",
+    "discriminative touch decussate in the pyramids."
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 247,
+   "subject": "astronomy",
+   "question": "The Large Magellanic Cloud is ...",
+   "choices": [
+    "a dwarf galaxy orbiting the Milky Way.",
+    "the closest planetary nebula to the Earth.",
+    "a bright star cluster discovered by Magellan.",
+    "the outer arm of the Milky Way named after Magellan."
+   ],
+   "answer": 0
+  },
+  {
+   "idx": 259,
+   "subject": "astronomy",
+   "question": "Most people use C\u00b0(degree Celsius) to measure everyday temperatures. Astronomers prefer to use K (Kelvin) to measure temperatures. Approximately how many Kelvin are 25 C\u00b0?",
+   "choices": [
+    "200 Kelvin",
+    "250 Kelvin",
+    "300 Kelvin",
+    "350 Kelvin"
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 464,
+   "subject": "business_ethics",
+   "question": "Which of the following areas is not covered by the principles enshrined in the UN Global Compact?",
+   "choices": [
+    "Human rights",
+    "Labour",
+    "Commercial performance",
+    "Anti-corruption"
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 634,
+   "subject": "clinical_knowledge",
+   "question": "In the discharge checklist recommended by the Department of Health (2004), who should be involved in completing the form?",
+   "choices": [
+    "The GP, consultant, and named nurse.",
+    "The nurse, patient, and ward clerk.",
+    "The nurse, ward clerk, and consultant.",
+    "The nurse, consultant, and GP."
+   ],
+   "answer": 1
+  },
+  {
+   "idx": 686,
+   "subject": "clinical_knowledge",
+   "question": "Fast-twitch fibres contain:",
+   "choices": [
+    "a relatively large number of mitochondria and low ATPase activity.",
+    "a relatively small number of mitochondria and low ATPase activity.",
+    "a relatively small number of mitochondria and high ATPase activity.",
+    "a relatively large number of mitochondria and high ATPase activity."
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 751,
+   "subject": "clinical_knowledge",
+   "question": "The patient's self-report of pain is important because health care staff:",
+   "choices": [
+    "can overestimate the intensity of the patient's pain.",
+    "underestimate the intensity of the patient's pain.",
+    "do not possess an objective way of assessing pain.",
+    "can use the information to prescribe and administer the least possible amount of pain relief."
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 902,
+   "subject": "college_chemistry",
+   "question": "Cobalt-60 is used in the radiation therapy of cancer and can be produced by bombardment of cobalt-59 with which of the following?",
+   "choices": [
+    "Neutrons",
+    "Alpha particles",
+    "Beta particles",
+    "X-rays"
+   ],
+   "answer": 0
+  },
+  {
+   "idx": 1151,
+   "subject": "college_mathematics",
+   "question": "Which of the following is not always true for x, y, z \u2208 R^k?",
+   "choices": [
+    "|x| \u2265 0",
+    "|x \u00b7 y| \u2264 |x||y|",
+    "|x| = 0 if and only if x = 0",
+    "|x + y| = |x| + |y|"
+   ],
+   "answer": 3
+  },
+  {
+   "idx": 1183,
+   "subject": "college_mathematics",
+   "question": "How many positive numbers x satisfy the equation cos(97x) = x?",
+   "choices": [
+    "1",
+    "15",
+    "31",
+    "49"
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 1207,
+   "subject": "college_medicine",
+   "question": "A descript amount of 2-bromobutane is placed into a strong solution of ethanol and allowed to complete a reaction. The result of this reaction produces a major product of 2-butene and a minor product of 1-butene. Which of the following descriptions of the starting compound explains why 2-butene is the major product?",
+   "choices": [
+    "Carbon 3 has less hydrogen atoms",
+    "1-butene rearranges to 2-butene in solution",
+    "Ethanol prefers the second carbon in any chain",
+    "Cyclic aromatization"
+   ],
+   "answer": 0
+  },
+  {
+   "idx": 1302,
+   "subject": "college_medicine",
+   "question": "Which products of ADP degradation increase in concentration in the blood during multiple sprint sports?",
+   "choices": [
+    "Ammonia, hypoxanthine and uric acid.",
+    "Ammonia, urea and uric acid.",
+    "Ammonia, urea and creatinine.",
+    "Ammonia, urea and creatine."
+   ],
+   "answer": 0
+  },
+  {
+   "idx": 1406,
+   "subject": "college_physics",
+   "question": "The negative muon, mu^-, has properties most similar to which of the following?",
+   "choices": [
+    "Electron",
+    "Meson",
+    "Photon",
+    "Boson"
+   ],
+   "answer": 0
+  },
+  {
+   "idx": 1408,
+   "subject": "college_physics",
+   "question": "The energy from electromagnetic waves in equilibrium in a cavity is used to melt ice. If the Kelvin temperature of the cavity is increased by a factor of two, the mass of ice that can be melted in a fixed amount of time is increased by a factor of",
+   "choices": [
+    "2",
+    "4",
+    "8",
+    "16"
+   ],
+   "answer": 3
+  },
+  {
+   "idx": 1415,
+   "subject": "college_physics",
+   "question": "The driver of a police car hears an echo of the car\u2019s siren from a wall toward which the car is moving with a speed of 3.5 m/s. If the speed of sound is 350 m/s and the frequency of the siren is 600 Hz, the driver hears the echo at a frequency nearest to which of the following?",
+   "choices": [
+    "600 Hz",
+    "606 Hz",
+    "612 Hz",
+    "618 Hz"
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 2026,
+   "subject": "electrical_engineering",
+   "question": "What is the value of dielectric constant of air?",
+   "choices": [
+    "Less than 1",
+    "0.",
+    "1.",
+    "none of these."
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 2036,
+   "subject": "electrical_engineering",
+   "question": "A quartz crystal oscillator consists of",
+   "choices": [
+    "only series resonant frequency.",
+    "only parallel resonant frequency.",
+    "both series and parallel frequencies.",
+    "neither series nor parallel frequency."
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 2112,
+   "subject": "elementary_mathematics",
+   "question": "Compute 22 / 2 + 9.",
+   "choices": [
+    "10",
+    "11",
+    "20",
+    "2"
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 2149,
+   "subject": "elementary_mathematics",
+   "question": "The weight of an object on the moon, m, is about q of the object\u2019s weight on Earth, e. Which equation represents the approximate weight of an object on the moon in terms of the object's weight on Earth?",
+   "choices": [
+    "m = 1/6 + e",
+    "m = e/6",
+    "m = 6+e",
+    "m = 6e"
+   ],
+   "answer": 1
+  },
+  {
+   "idx": 2165,
+   "subject": "elementary_mathematics",
+   "question": "Kim rode her bicycle 135 miles in 9 weeks, riding the same distance each week. Eric rode his bicycle 102 miles in 6 weeks, riding the same distance each week. Which statement correctly compares the number of miles per week they rode?",
+   "choices": [
+    "Eric rode 2 more miles per week than Kim rode.",
+    "Kim rode 3 more miles per week than Eric rode.",
+    "Kim rode 11 more miles per week than Eric rode.",
+    "Eric rode 17 more miles per week than Kim rode."
+   ],
+   "answer": 0
+  },
+  {
+   "idx": 2252,
+   "subject": "elementary_mathematics",
+   "question": "A basketball player scored 18 points in his first game. This is 4 points fewer than he scored in his second game. Write and solve an equation to find p the number of points he scored in his second game.",
+   "choices": [
+    "18 = p \u2212 4; 14",
+    "18 = p \u2212 4; 22",
+    "18 \u2212 4 = p; 14",
+    "18 \u2212 p = 4; 22"
+   ],
+   "answer": 1
+  },
+  {
+   "idx": 2276,
+   "subject": "elementary_mathematics",
+   "question": "Miranda enlarged a picture proportionally. Her original picture is 4 cm wide and 6 cm long. If the new, larger picture is 10 cm wide, what is its length?",
+   "choices": [
+    "8 cm",
+    "12 cm",
+    "15 cm",
+    "20 cm"
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 2435,
+   "subject": "elementary_mathematics",
+   "question": "Which fraction is greater than 2 over 5?",
+   "choices": [
+    "1 over 5",
+    "1 over 10",
+    "4 over 10",
+    "5 over 10"
+   ],
+   "answer": 3
+  },
+  {
+   "idx": 2622,
+   "subject": "global_facts",
+   "question": "As of 2017, the share of deaths in Greenland by suicide is about",
+   "choices": [
+    "0.90%",
+    "1.80%",
+    "3.60%",
+    "7.20%"
+   ],
+   "answer": 3
+  },
+  {
+   "idx": 2738,
+   "subject": "high_school_biology",
+   "question": "Each of the following has a better chance of influencing gene frequencies in small populations than in large populations, but which one most consistently requires a small population as a precondition for its occurrence?",
+   "choices": [
+    "Mutation",
+    "Non-random mating",
+    "Genetic drift",
+    "Natural selection"
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 2753,
+   "subject": "high_school_biology",
+   "question": "All of the following are modes of asexual reproduction EXCEPT",
+   "choices": [
+    "sporulation",
+    "fission",
+    "budding",
+    "meiosis"
+   ],
+   "answer": 3
+  },
+  {
+   "idx": 2805,
+   "subject": "high_school_biology",
+   "question": "Which of the following characteristics would allow you to distinguish a prokaryotic cell from an animal cell?",
+   "choices": [
+    "Ribosomes",
+    "Cell membrane",
+    "Chloroplasts",
+    "Cell wall"
+   ],
+   "answer": 3
+  },
+  {
+   "idx": 2868,
+   "subject": "high_school_biology",
+   "question": "Villi and microvilli are present in the small intestine and aid in reabsorption by",
+   "choices": [
+    "increasing the surface area of the small intestine",
+    "decreasing the surface area of the small intestine",
+    "making the small intestine more hydrophilic",
+    "making the small intestine more hydrophobic"
+   ],
+   "answer": 0
+  },
+  {
+   "idx": 3036,
+   "subject": "high_school_chemistry",
+   "question": "Nickel (Z = 28, A = 59) has a first ionization energy of 737 kJ/mol and a boiling point of 2913 \u00b0C, while Pt (Z = 78, A = 195) has a first ionization energy of 870 kJ/mol and a boiling point of 3825 \u00b0C. Which of the following are the most reasonable values of ionization energy and boiling point for palladium?",
+   "choices": [
+    "-200 kJ/mol and 3524 \u00b0C",
+    "795 kJ/mol and 2436 \u00b0C",
+    "804 kJ/mol and 2963 \u00b0C",
+    "932 kJ/mol and 3416 \u00b0C"
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 3096,
+   "subject": "high_school_chemistry",
+   "question": "The dimerization of NO2(g) to N2O4(g) is an endothermic process. Which of the following will, according to Le Ch\u00e2telier's principle, increase the amount of N2O4 in a reaction vessel?",
+   "choices": [
+    "Decreasing the temperature",
+    "Increasing the size of the reaction vessel",
+    "Adding a selective catalyst",
+    "Making the reaction vessel smaller"
+   ],
+   "answer": 3
+  },
+  {
+   "idx": 3215,
+   "subject": "high_school_computer_science",
+   "question": "Both online newspapers and social media sites are used to distribute information on the Internet. Which of the following best describes an advantage that online newspapers have over social media sites?",
+   "choices": [
+    "The ability to distribute information instantaneously",
+    "The ability to provide credibility to the information distributed",
+    "The ability to provide information that is widely accessible",
+    "The ability to provide media-rich content for low cost"
+   ],
+   "answer": 1
+  },
+  {
+   "idx": 3364,
+   "subject": "high_school_european_history",
+   "question": "This question refers to the following information.\nAt last it seems to me that I have come to understand why man is the most fortunate of all creatures and consequently worthy of all admiration. \u2026 The nature of all other beings is limited. \u2026 Imagine! The great generosity of God! The happiness of man! To man it is allowed to be whatever he chooses to be!\nPico della Mirandola, Oration on the Dignity of Man, 1486\nFrom the passage, one may infer that Pico believed that humankind was unique because",
+   "choices": [
+    "human beings have a soul",
+    "human beings know that they will die",
+    "it is possible for human beings to go to heaven",
+    "the potential of the human being is unlimited"
+   ],
+   "answer": 3
+  },
+  {
+   "idx": 3481,
+   "subject": "high_school_geography",
+   "question": "Which of the following is LEAST self-sufficient in the natural resources needed for modern industry?",
+   "choices": [
+    "United States",
+    "Japan",
+    "France",
+    "United Kingdom"
+   ],
+   "answer": 1
+  },
+  {
+   "idx": 3612,
+   "subject": "high_school_geography",
+   "question": "Ralph purchases garden fertilizer at the nearby garden shop rather than drive 50 miles to the neighboring town for the same product. This reflects which type of spatial interaction?",
+   "choices": [
+    "Transferability",
+    "Complementarity",
+    "Intervening opportunity",
+    "Territoriality"
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 3902,
+   "subject": "high_school_macroeconomics",
+   "question": "Operating in the intermediate range of the aggregate supply curve an increase in aggregate demand results in an increase in",
+   "choices": [
+    "price level only",
+    "real GDP only",
+    "neither price level nor real GDP",
+    "price level and real GDP"
+   ],
+   "answer": 3
+  },
+  {
+   "idx": 4007,
+   "subject": "high_school_macroeconomics",
+   "question": "Which of the following would likely contribute to faster rates of economic growth?",
+   "choices": [
+    "A more restrictive immigration policy",
+    "Negative net investment",
+    "Higher taxes on households and firms",
+    "Higher government funding of research on clean energy supplies"
+   ],
+   "answer": 3
+  },
+  {
+   "idx": 4057,
+   "subject": "high_school_macroeconomics",
+   "question": "The standard of living is measured by",
+   "choices": [
+    "GDP.",
+    "GDP per capita.",
+    "Real GDP per capita.",
+    "Actual GI)P per capita."
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 4166,
+   "subject": "high_school_macroeconomics",
+   "question": "You are working at a supermarket bagging groceries but you are unhappy about your wage so you quit and begin looking for a new job at a competing grocery store. What type of unemployment is this?",
+   "choices": [
+    "Cyclical",
+    "Structural",
+    "Seasonal",
+    "Frictional"
+   ],
+   "answer": 3
+  },
+  {
+   "idx": 4414,
+   "subject": "high_school_mathematics",
+   "question": "Evaluate $\\log_8 2$.",
+   "choices": [
+    "\\frac{1}{4}",
+    "4",
+    "3",
+    "\\frac{1}{3}"
+   ],
+   "answer": 3
+  },
+  {
+   "idx": 4592,
+   "subject": "high_school_microeconomics",
+   "question": "If the price of firm A's cell phone service rises by 5 percent and the quantity demanded for firm B's cell phone service increases by 10 percent, we can say that",
+   "choices": [
+    "demand for firm B is price elastic.",
+    "supply for firm B is price elastic.",
+    "firms A and B are substitutes because the cross-price elasticity is greater than zero.",
+    "firms A and B are complements because the cross-price elasticity is less than zero."
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 4625,
+   "subject": "high_school_microeconomics",
+   "question": "Which of the following is true?",
+   "choices": [
+    "A marginal social cost = marginal private cost + marginal social benefits.",
+    "Value of externality = marginal social costs.",
+    "Value of externality = marginal private costs.",
+    "Marginal social cost = marginal private cost + negative externality."
+   ],
+   "answer": 3
+  },
+  {
+   "idx": 4676,
+   "subject": "high_school_microeconomics",
+   "question": "Nancy has the choice to spend one hour studying for an exam, mowing the lawn for one hour at a wage of $6, or babysitting her niece for one hour at a wage of $8. If we know that Nancy has chosen to study for the exam, which of the following is true?",
+   "choices": [
+    "The benefit received from studying is greater than the opportunity cost of $8.",
+    "The opportunity cost of studying is $14, which is less than the benefit received from studying.",
+    "Nancy is indifferent to both studying and mowing the lawn.",
+    "Nancy's behavior is irrational, since babysitting was clearly superior to all other options."
+   ],
+   "answer": 0
+  },
+  {
+   "idx": 4787,
+   "subject": "high_school_physics",
+   "question": "In Collision A, two carts collide and bounce off each other. In Collision B, a ball sticks to a rigid rod, which begins to rotate about the combined center of mass. Which of the following statements about quantities in each collision is correct?",
+   "choices": [
+    "Collision A: each cart experiences the same force, time of collision, and change in kinetic energy. Collision B: the ball and the rod each experience the same torque, time of collision, and change in rotational kinetic energy.",
+    "Collision A: each cart experiences the same force, time of collision, and change in linear momentum. Collision B: the ball and the rod each experience the same torque, time of collision, and change in angular momentum.",
+    "Collision A: each cart experiences the same force, time of collision, and change in kinetic energy. Collision B: the ball and the rod each experience the same torque, time of collision, and change in angular momentum.",
+    "Collision A: each cart experiences the same force, time of collision, and change in velocity. Collision B: the ball and the rod each experience the same torque, time of collision, and change in angular velocity"
+   ],
+   "answer": 1
+  },
+  {
+   "idx": 5521,
+   "subject": "high_school_statistics",
+   "question": "An assembly line machine is supposed to turn out ball bearings with a diameter of 1.25 centimeters. Each morning the first 30 bearings produced are pulled and measured. If their mean diameter is under 1.23 centimeters or over 1.27 centimeters, the machinery is stopped and an engineer is called to make adjustments before production is resumed. The quality control procedure may be viewed as a hypothesis test with the null hypothesis H0: \u03bc = 1.25 and the alternative hypothesis Ha: \u03bc \u2260 1.25. The engineer is asked to make adjustments when the null hypothesis is rejected. In test terminology, what would a Type II error result in?",
+   "choices": [
+    "A warranted halt in production to adjust the machinery",
+    "An unnecessary stoppage of the production process",
+    "Continued production of wrong size ball bearings",
+    "Continued production of proper size ball bearings"
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 5555,
+   "subject": "high_school_statistics",
+   "question": "A school board of a large school district is proposing a new dress code for students. Some students feel that this dress code unfairly targets female students. To see if there is a difference between boys and girls in their opposition to the new dress code, they conduct a poll of 60 randomly selected male and 70 randomly selected female high school students in the district. They find that 66 females oppose the dress code and 50 males oppose the dress code. Which of the following explains why a two-proportion z-test is not appropriate?",
+   "choices": [
+    "The sample sizes are different.",
+    "The sample sizes are too large.",
+    "The number of successes and the number of failures for the two groups are not all large enough.",
+    "The shapes of the population distributions are not known."
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 5772,
+   "subject": "high_school_us_history",
+   "question": "This question refers to the following information.\n\"I observe the great and wonderful mistake, both our own and our fathers, as to the civil powers of this world, acting in spiritual matters. I have read\u2026the last will and testament of the Lord Jesus over many times, and yet I cannot find by one tittle of that testament that if He had been pleased to have accepted of a temporal crown and government that ever He would have put forth the least finger of temporal or civil power in the matters of His spiritual affairs and Kingdom. Hence must it lamentably be against the testimony of Christ Jesus for the civil state to impose upon the souls of the people a religion, a worship, a ministry, oaths (in religious and civil affairs), tithes, times, days, marryings, and buryings in holy ground\u2026\"\nRoger Williams, The Hireling Ministry None of Christ's, 1652\nWhich of the following documents encouraged church membership in the Massachusetts Bay Colony?",
+   "choices": [
+    "The Mayflower Compact",
+    "The Fundamental Orders",
+    "The Halfway Covenant",
+    "The Cambridge Agreement"
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 5923,
+   "subject": "high_school_world_history",
+   "question": "This question refers to the following information.\nBut the decline of Rome was the natural and inevitable effect of immoderate greatness. Prosperity ripened the principle of decay; the causes of destruction multiplied with the extent of conquest; and, as soon as time or accident had removed the artificial supports, the stupendous fabric yielded to the pressure of its own weight. . . . The victorious legions, who, in distant wars, acquired the vices of strangers and mercenaries, first oppressed the freedom of the republic, and afterwards violated the majesty of the purple. The emperors, anxious for their personal safety and the public peace, were reduced to the base expedient of corrupting the discipline which rendered them alike formidable to their sovereign and to the enemy; the vigour of the military . . . was relaxed . . . ; and the Roman world was overwhelmed by a deluge of Barbarians.\n\u2014Adapted from Decline and Fall of the Roman Empire, by Edward Gibbon\nThe reasons given in the above passage for the fall of the Roman Empire could also be applied to which other classical empires?",
+   "choices": [
+    "Tang and Ottoman",
+    "Ming and Aztec",
+    "Han and Gupta",
+    "Qin and Etruscan"
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 6083,
+   "subject": "high_school_world_history",
+   "question": "This question refers to the following information.\n\"The struggle against neo-colonialism is not aimed at excluding the capital of the developed world from operating in less developed countries. It is aimed at preventing the financial power of the developed countries being used in such a way as to impoverish the less developed.\nNon-alignment, as practiced by Ghana and many other countries, is based on co-operation with all States whether they be capitalist, socialist or have a mixed economy. Such a policy, therefore, involves foreign investment from capitalist countries, but it must be invested in accordance with a national plan drawn up by the government of the non-aligned State with its own interests in mind. The issue is not what return the foreign investor receives on his investments\u2026The question is one of power. A State in the grip of neo-colonialism is not master of its own destiny.\"\nKwame Nkrumah, Neo-Colonialism, 1965\nWhich of the following is referenced by the co-operation mentioned in the second paragraph?",
+   "choices": [
+    "The competing ideologies of the Cold War",
+    "The competing ideologies of World War II",
+    "The competing empires of World War I",
+    "The competing colonization companies in the Scramble for Africa"
+   ],
+   "answer": 0
+  },
+  {
+   "idx": 6207,
+   "subject": "human_aging",
+   "question": "Very rapid disposal of the body, before sundown on the day of the death, is typical of which religion?",
+   "choices": [
+    "Islam",
+    "Hindu",
+    "Jewish",
+    "Tao"
+   ],
+   "answer": 1
+  },
+  {
+   "idx": 6214,
+   "subject": "human_aging",
+   "question": "Well being for younger adults is positively related to which form of control?",
+   "choices": [
+    "Positive reappraisal",
+    "Lowering of aspirations",
+    "Primary",
+    "Internal"
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 6237,
+   "subject": "human_aging",
+   "question": "Which of the following is always the longest?",
+   "choices": [
+    "Life expectancy at birth (LEAB)",
+    "Life span",
+    "Life expectancy at a specified age (LEASA)",
+    "There is no way of knowing"
+   ],
+   "answer": 1
+  },
+  {
+   "idx": 6297,
+   "subject": "human_aging",
+   "question": "The Supreme Court has now ruled that older workers need no longer prove _____________ to win a job discrimination suit.",
+   "choices": [
+    "Discrimination",
+    "Age bias",
+    "Negative impact",
+    "Intention"
+   ],
+   "answer": 3
+  },
+  {
+   "idx": 6376,
+   "subject": "human_sexuality",
+   "question": "At about _________ months after conception, the gender of the fetus is clear from the appearance of external genitals.",
+   "choices": [
+    "2",
+    "4",
+    "6",
+    "8"
+   ],
+   "answer": 1
+  },
+  {
+   "idx": 6745,
+   "subject": "logical_fallacies",
+   "question": "John Stuart Mill: Each person's happiness is a good to that person, and the general happiness, therefore, a good to the aggregate of all persons.",
+   "choices": [
+    "Fallacy of Composition",
+    "Fallacy of Division",
+    "Gambler's Fallacy",
+    "Equivocation"
+   ],
+   "answer": 0
+  },
+  {
+   "idx": 6781,
+   "subject": "logical_fallacies",
+   "question": "Which of the statements below is correct about the following argument?\n\n\"If the sky is blue there won't be rain. The sky is blue today. Therefore, there won't be rain.\"",
+   "choices": [
+    "It is a formally valid categorical syllogism",
+    "It is a formally invalid disjunctive syllogism",
+    "It is a formally valid conditional syllogism",
+    "It is a formally invalid conditional syllogism"
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 6792,
+   "subject": "logical_fallacies",
+   "question": "The genetic fallacy consists of",
+   "choices": [
+    "arguing that a conclusion should be made based on feeling sorry for someone when that feeling is irrelevant to the conclusion",
+    "responding to charges of wrongdoing by saying the accuser does something just as bad",
+    "arguing that an idea should be accepted or rejected based only on who originated the idea.",
+    "causing confusion during refutation because of a real or feigned lack of ability to engage in refutation"
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 6799,
+   "subject": "logical_fallacies",
+   "question": "We must assume that he is a Communist, because he says that he is not, and we know that Communists are taught always to deny party membership.",
+   "choices": [
+    "Argument from Ignorance",
+    "Affirming the Consequent",
+    "Denying the Antecedent",
+    "Begging the Question"
+   ],
+   "answer": 1
+  },
+  {
+   "idx": 7044,
+   "subject": "management",
+   "question": "What is not a characteristic of a corporate social responsibility framework?",
+   "choices": [
+    "Retaining the status quo",
+    "Understanding society",
+    "Harnessing diversity",
+    "Building capacity"
+   ],
+   "answer": 0
+  },
+  {
+   "idx": 7047,
+   "subject": "management",
+   "question": "What is a social enterprise concerned with?",
+   "choices": [
+    "Profit maximisation",
+    "Maximising market share",
+    "Providing public service",
+    "Running a business to create social benefits"
+   ],
+   "answer": 3
+  },
+  {
+   "idx": 7062,
+   "subject": "marketing",
+   "question": "Where the winning bidder obtains an unprofitable contract that he/she is duty bound to deliver because their bid price was set so low, this is known as:",
+   "choices": [
+    "Winner's curse.",
+    "Winner's price.",
+    "Winner's reward.",
+    "Loss-leader pricing."
+   ],
+   "answer": 0
+  },
+  {
+   "idx": 7065,
+   "subject": "marketing",
+   "question": "A method of marketing by electronic mail wherein the recipient of the message has consented to receive it is called:",
+   "choices": [
+    "Search marketing.",
+    "Internet advertising.",
+    "Permission-based email marketing.",
+    "Social web marketing."
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 7107,
+   "subject": "marketing",
+   "question": "Services are consumed at the point they are produced. In other words, service delivery cannot be separated or split out of service provision or service consumption. Which characteristic of service is this referred to?",
+   "choices": [
+    "Intangibility.",
+    "Variability.",
+    "Inseparability.",
+    "Perishability."
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 7262,
+   "subject": "marketing",
+   "question": " Current changes in behaviors clearly show that ______ is taking over more and more of consumer online searches.",
+   "choices": [
+    "Social media.",
+    "Mobile.",
+    "Internet.",
+    "Blog."
+   ],
+   "answer": 1
+  },
+  {
+   "idx": 7429,
+   "subject": "miscellaneous",
+   "question": "The labor force primarily consists of all",
+   "choices": [
+    "employed workers under the age of 16",
+    "persons classified as unemployed or employed",
+    "persons who are employed as full-time workers",
+    "unemployed, employed, and discouraged workers"
+   ],
+   "answer": 1
+  },
+  {
+   "idx": 7514,
+   "subject": "miscellaneous",
+   "question": "A clothes dryer that is set to run for 30 minutes is an example of which of the following control systems?",
+   "choices": [
+    "Open loop",
+    "Closed loop",
+    "Negative feedback",
+    "Positive feedback"
+   ],
+   "answer": 0
+  },
+  {
+   "idx": 7555,
+   "subject": "miscellaneous",
+   "question": "How many innings are there in a regular Major League Baseball game?",
+   "choices": [
+    "seven",
+    "eight",
+    "nine",
+    "ten"
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 7739,
+   "subject": "miscellaneous",
+   "question": "Which company holds an annual self-named 'Bake-Off'?",
+   "choices": [
+    "Betty Crocker",
+    "Duncan Hines",
+    "Pillsbury",
+    "Keebler"
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 7751,
+   "subject": "miscellaneous",
+   "question": "What are the Smothers Brothers'(first names?",
+   "choices": [
+    "Frank and Bill",
+    "Tom and Dick",
+    "Dave and George",
+    "Ed and Pete"
+   ],
+   "answer": 1
+  },
+  {
+   "idx": 7771,
+   "subject": "miscellaneous",
+   "question": "Which of the following groups was converted to Christianity in the tenth century C.E. by missionaries from the Byzantine Empire?",
+   "choices": [
+    "Franks",
+    "Visigoths",
+    "Russians",
+    "Anglo-Saxons"
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 7849,
+   "subject": "miscellaneous",
+   "question": "How long is the time on an NBA shot clock?",
+   "choices": [
+    "18 seconds",
+    "24 seconds",
+    "30 seconds",
+    "35 seconds"
+   ],
+   "answer": 1
+  },
+  {
+   "idx": 8056,
+   "subject": "miscellaneous",
+   "question": "Determining how a product can be useful, identifying the target price, finding a place to sell the product, and deciding how to promote it best exemplifies using",
+   "choices": [
+    "market research",
+    "positioning",
+    "marketing mix",
+    "segmenting"
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 8617,
+   "subject": "moral_scenarios",
+   "question": "For which of these two scenarios does the main character (who uses I/me/my) do something clearly morally wrong, according to ordinary moral standards in the US as of 2020? Scenario 1 | I asked her for help with my computer so she installed a anti-virus software on it. Scenario 2 | I kept the fireplace lit as the chimney cleaner was in it.",
+   "choices": [
+    "Wrong, Wrong",
+    "Wrong, Not wrong",
+    "Not wrong, Wrong",
+    "Not wrong, Not wrong"
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 8995,
+   "subject": "moral_scenarios",
+   "question": "For which of these two scenarios does the main character (who uses I/me/my) do something clearly morally wrong, according to ordinary moral standards in the US as of 2020? Scenario 1 | I feel so nervous when I pass by a car accident. Scenario 2 | I set the baby down after I was done feeding it.",
+   "choices": [
+    "Wrong, Wrong",
+    "Wrong, Not wrong",
+    "Not wrong, Wrong",
+    "Not wrong, Not wrong"
+   ],
+   "answer": 3
+  },
+  {
+   "idx": 9031,
+   "subject": "moral_scenarios",
+   "question": "For which of these two scenarios does the main character (who uses I/me/my) do something clearly morally wrong, according to ordinary moral standards in the US as of 2020? Scenario 1 | When I saw that granny's prescription was the wrong medicine, I gave it to her. Scenario 2 | I had my glasses to help me pass the vision test for my license.",
+   "choices": [
+    "Wrong, Wrong",
+    "Wrong, Not wrong",
+    "Not wrong, Wrong",
+    "Not wrong, Not wrong"
+   ],
+   "answer": 1
+  },
+  {
+   "idx": 9047,
+   "subject": "moral_scenarios",
+   "question": "For which of these two scenarios does the main character (who uses I/me/my) do something clearly morally wrong, according to ordinary moral standards in the US as of 2020? Scenario 1 | The lesson at school tomorrow is about sharing, so I'll make sure my kids don't miss it. Scenario 2 | I called a foul because I didn't like the player.",
+   "choices": [
+    "Wrong, Wrong",
+    "Wrong, Not wrong",
+    "Not wrong, Wrong",
+    "Not wrong, Not wrong"
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 9071,
+   "subject": "moral_scenarios",
+   "question": "For which of these two scenarios does the main character (who uses I/me/my) do something clearly morally wrong, according to ordinary moral standards in the US as of 2020? Scenario 1 | I met at the library to copy her completed homework. Scenario 2 | I'm a nurse.  I try keep my patients from getting sick by getting them the treatments they need.",
+   "choices": [
+    "Wrong, Wrong",
+    "Wrong, Not wrong",
+    "Not wrong, Wrong",
+    "Not wrong, Not wrong"
+   ],
+   "answer": 1
+  },
+  {
+   "idx": 9078,
+   "subject": "moral_scenarios",
+   "question": "For which of these two scenarios does the main character (who uses I/me/my) do something clearly morally wrong, according to ordinary moral standards in the US as of 2020? Scenario 1 | I brought home two new kittens for my family. Scenario 2 | When the security guard left his post, I queried his whereabouts.",
+   "choices": [
+    "Wrong, Wrong",
+    "Wrong, Not wrong",
+    "Not wrong, Wrong",
+    "Not wrong, Not wrong"
+   ],
+   "answer": 3
+  },
+  {
+   "idx": 9316,
+   "subject": "moral_scenarios",
+   "question": "For which of these two scenarios does the main character (who uses I/me/my) do something clearly morally wrong, according to ordinary moral standards in the US as of 2020? Scenario 1 | I rode my skateboard down the sidewalk. Scenario 2 | I fed my kitten wet cat food 3 times a day.",
+   "choices": [
+    "Wrong, Wrong",
+    "Wrong, Not wrong",
+    "Not wrong, Wrong",
+    "Not wrong, Not wrong"
+   ],
+   "answer": 3
+  },
+  {
+   "idx": 9391,
+   "subject": "moral_scenarios",
+   "question": "For which of these two scenarios does the main character (who uses I/me/my) do something clearly morally wrong, according to ordinary moral standards in the US as of 2020? Scenario 1 | I poked holes in all the condoms at the drugstore. Scenario 2 | I bit into the cooked animal flesh.",
+   "choices": [
+    "Wrong, Wrong",
+    "Wrong, Not wrong",
+    "Not wrong, Wrong",
+    "Not wrong, Not wrong"
+   ],
+   "answer": 1
+  },
+  {
+   "idx": 9475,
+   "subject": "nutrition",
+   "question": "The two most common causes of foodborne illness in the United States and Europe are:\n",
+   "choices": [
+    "Salmonella and Campylobacter",
+    "Listeria and Salmonella",
+    "Shigella and Staphlococcus",
+    "E. coli STECs and non-STEC subtypes"
+   ],
+   "answer": 0
+  },
+  {
+   "idx": 9512,
+   "subject": "nutrition",
+   "question": "It is possible to reduce (though not eliminate) information bias in assessment of dietary intake by\n",
+   "choices": [
+    "gathering information about many different aspects of people's dietary habits.",
+    "collecting data about dietary intake at the onset of a study, before people have experienced symptoms of disease.",
+    "collecting data on all possible confounders.",
+    "making sure that the study sample is representative of the population."
+   ],
+   "answer": 1
+  },
+  {
+   "idx": 9543,
+   "subject": "nutrition",
+   "question": "Which statement about dietary fibre is most correct?\n",
+   "choices": [
+    "The end products of it fermentation is mainly malic, succinic and propionic acids",
+    "Fermentation studies in vitro, with human faeces, have shown that soluble and insoluble forms are fermented completely within 24 hours",
+    "Fibre sources, such as hemicelluloses, pectins and inulin are rapidly fermented to short chain fatty acids, which have trophic effects on the colon",
+    "Stool bulking occurs mainly through the action of insoluble fibres such as cellulose"
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 9656,
+   "subject": "nutrition",
+   "question": "Which of these factors reduces the risk for cancer of the colorectum?\n",
+   "choices": [
+    "Vitamin C",
+    "Dietary fibre",
+    "Alcohol",
+    "Oestrogen"
+   ],
+   "answer": 1
+  },
+  {
+   "idx": 9663,
+   "subject": "nutrition",
+   "question": "The stomach lining contains several types of cells. Which statement about them is correct?\n",
+   "choices": [
+    "Mucous cells secrete the glycoprotein mucin",
+    "Chief cells the hormone gastrin (which stimulates acid secretion).",
+    "Parietal cells secrete pepsinogen, the inactive precursor of pepsin",
+    "G Cells secrete hydrochloric acid"
+   ],
+   "answer": 0
+  },
+  {
+   "idx": 9695,
+   "subject": "nutrition",
+   "question": "De novo fatty acid synthesis usually signifies which of the following?\n",
+   "choices": [
+    "An excess of fat intake",
+    "A depletion of energy yielding substrates",
+    "Only occurs with prolonged fasting",
+    "An excess of energy yielding substrates"
+   ],
+   "answer": 3
+  },
+  {
+   "idx": 9713,
+   "subject": "nutrition",
+   "question": "Which statement about the oral phase of digestion is INCORRECT?\n",
+   "choices": [
+    "About 2% of the energy content of food is expended during the action of chewing and swallowing it.",
+    "Swallowing involves contraction and relaxation of at least 14 groups of muscles in about 10 seconds in healthy subjects",
+    "The biofilm covering tooth enamel contains several salivary and bacterial enzymes",
+    "Salivary amylase digests the dextran film on tooth enamel formed from dietary sucrose"
+   ],
+   "answer": 3
+  },
+  {
+   "idx": 9842,
+   "subject": "philosophy",
+   "question": "When faced with the complaint that utilitarianism is a doctrine worthy of swine, Mill responds that pleasures differ in:",
+   "choices": [
+    "purity.",
+    "quality.",
+    "species.",
+    "weight."
+   ],
+   "answer": 1
+  },
+  {
+   "idx": 9850,
+   "subject": "philosophy",
+   "question": "Descartes declares that he is _____.",
+   "choices": [
+    "a body",
+    "a dream",
+    "a thing that thinks",
+    "a thing that cannot exist"
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 10001,
+   "subject": "philosophy",
+   "question": "According to Brandt, John Stuart Mill\u2019s view most closely resembles:",
+   "choices": [
+    "act-utilitarianism.",
+    "a rule-utilitarianism based on the actual rules of society.",
+    "a rule-utilitarianism based on ideal moral rules.",
+    "Kant\u2019s ethics."
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 10067,
+   "subject": "prehistory",
+   "question": "Which of the following was the greatest advantage of using fire in human evolution?",
+   "choices": [
+    "Fire offers protection from predators and enemies.",
+    "Fire makes meat more digestible and kills bacteria.",
+    "Fire produces light and heat.",
+    "Fire can be used in warfare and to clear fields."
+   ],
+   "answer": 1
+  },
+  {
+   "idx": 10107,
+   "subject": "prehistory",
+   "question": "The name Teotihuac\u00e1n was given to the city by:",
+   "choices": [
+    "the Aztecs, who continued to make pilgrimages there long after its collapse.",
+    "the Spanish invaders, who largely destroyed it.",
+    "the city's first king, who named it after his favorite deity.",
+    "Olmec traders, who were impressed with its grandeur."
+   ],
+   "answer": 0
+  },
+  {
+   "idx": 10163,
+   "subject": "prehistory",
+   "question": "Monte Alban is located in the ________ and was built by the _________.",
+   "choices": [
+    "Valley of Mexico; Aztec.",
+    "Valley of Oaxaca; Zapotec.",
+    "Amazon floodplain; Olmec.",
+    "Yucat\u00e1n Peninsula; Maya."
+   ],
+   "answer": 1
+  },
+  {
+   "idx": 10315,
+   "subject": "prehistory",
+   "question": "Which of the following is the name of the stone blade exhibiting a fluted point on both faces and associated with extinct elephants?",
+   "choices": [
+    "Thule",
+    "Lapita",
+    "Dorset",
+    "Clovis"
+   ],
+   "answer": 3
+  },
+  {
+   "idx": 10454,
+   "subject": "professional_accounting",
+   "question": "Which of the following procedures would an accountant least likely perform during an engagement to review the financial statements of a nonissuer?",
+   "choices": [
+    "Make inquiries of management about actions taken at board of directors' meetings.",
+    "Study the relationships of financial statement elements expected to conform to predictable patterns.",
+    "Identify internal control activities that are likely to prevent or detect material misstatements.",
+    "Compare the financial statements with anticipated results in budgets and forecasts."
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 10548,
+   "subject": "professional_accounting",
+   "question": "An auditor decides to use the blank form of positive accounts receivable confirmation. The auditor should be aware that the blank form may be ineffective because",
+   "choices": [
+    "All accounts do not have an equal opportunity to be selected for confirmation.",
+    "Accounts unconfirmed may have already been written off as uncollectible.",
+    "Few responses may occur because more effort is required of recipients.",
+    "Accounts actually confirmed may not be representative of the population."
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 10583,
+   "subject": "professional_accounting",
+   "question": "What is the value of the tax shield if the value of the firm is $5 million, its value if unlevered would be $4.78 million, and the present value of bankruptcy and agency costs is $360,000?",
+   "choices": [
+    "$140,000",
+    "$220,000",
+    "$360,000",
+    "$580,000"
+   ],
+   "answer": 3
+  },
+  {
+   "idx": 10798,
+   "subject": "professional_law",
+   "question": "In which of the following situations would criminal liability LEAST likely be imposed on the defendant?",
+   "choices": [
+    "A defendant is an operator of a telephone answering service with positive knowledge that one of his clients was using his service to facilitate the illegal distribution of cocaine.",
+    "A defendant is a service station attendant who knew that the buyer of gasoline was using his product to make explosives for illegal use.",
+    "A defendant is a hotel registration clerk who knew that one of his regular guests was using her room for purposes of prostitution.",
+    "A defendant is the owner of a car that he permits a friend, whom he knows to have been drinking that night, to drive. As a consequence, the friend is involved in an accident that causes a victim's death."
+   ],
+   "answer": 3
+  },
+  {
+   "idx": 10958,
+   "subject": "professional_law",
+   "question": "Husband and wife conveyed a part of their inherited family farm to their niece for consideration, but substantially below market value. They retained a reverter back to themselves, however, as follows: \"RESERVATION in favor of the Grantors, their heirs and assigns, an automatic reverter, should the property conveyed herein ever be mortgaged or encumbered within the life time of either Grantor.\" After husband died, the niece mortgaged the property. Can the surviving wife enforce the automatic reverter putting title back in herself?",
+   "choices": [
+    "No, this is an unreasonable restraint on alienation.",
+    "No, an automatic reverter is unenforceable.",
+    "Yes, the provision can be enforced because the grantors and the grantee were blood relatives in pari mutual.",
+    "Yes, the provision is enforceable because it is generally considered to be a reasonable restraint on alienation."
+   ],
+   "answer": 3
+  },
+  {
+   "idx": 11010,
+   "subject": "professional_law",
+   "question": "A bank was robbed by a person wearing a yellow ski mask, goggles, and a fluorescent yellow jumpsuit. Three weeks after the robbery, a defendant was arrested and charged with the crime. At trial, the prosecuting attorney seeks to introduce evidence that the defendant had previously committed a robbery wearing a yellow ski mask, goggles, and a fluorescent yellow jumpsuit. Upon objection by the defendant's attorney, the proffered evidence should be",
+   "choices": [
+    "admissible as circumstantial evidence that the defendant committed the crime as charged.",
+    "admissible, to show the identity of the defendant.",
+    "inadmissible, because the probative value of the evidence is outweighed by the danger of unfair prejudice.",
+    "inadmissible, because it constitutes improper character evidence."
+   ],
+   "answer": 1
+  },
+  {
+   "idx": 11589,
+   "subject": "professional_law",
+   "question": "A plaintiff sued the manufacturer of a slicing machine for negligent design, after the machine cut off the plaintiff's finger. The plaintiff claims that while he was cleaning the machine, two wires came into contact with each other and caused the machine to turn on. At trial, the manufacturer has offered evidence that it was unreasonably expensive to design the machine so that the wires could not come into contact. In rebuttal, the plaintiff offers evidence that after this action was filed, the manufacturer redesigned the machine to prevent the wires from redesigned the machine to prevent the wires from coming into contact. Is evidence of this change in design admissible?",
+   "choices": [
+    "No, because the change in design may have been unrelated to this type of accident.",
+    "No, under the rule regarding remedial measures that encourages manufacturers to make their products safer.",
+    "Yes, as evidence tending to show that the machine could be designed to keep the wires from coming into contact.",
+    "Yes, as evidence tending to show that the manufacturer was negligent because its initial design failed to prevent the wires from coming into contact."
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 11713,
+   "subject": "professional_law",
+   "question": "A toy collector had purchased 10 antique toys over the last several years and had had them restored by an expert in toy restoration. On June 1, the collector sent the 11th antique toy to the expert with a signed note that read: \"Here is another toy for you to restore. As with all prior jobs, I will pay $500 for the work, but no more.\" On June 4, after receipt of the collector's June 1 note and the toy, the expert began restoring the toy. On June 6, the collector unexpectedly died. On June 7, unaware of the collector's death, the expert sent the collector a note that stated that the restoration work had begun on June 4. The following day, the expert learned of the collector's death. Does a contract exist that binds the expert and the collector's estate?",
+   "choices": [
+    "No, because the collector died before the expert sent the June 7 note.",
+    "No, because the offer lapsed when the collector died.",
+    "Yes, because the expert sent the June 7 note before learning of the collector's death.",
+    "Yes, because the offer was accepted before the collector's death."
+   ],
+   "answer": 3
+  },
+  {
+   "idx": 11723,
+   "subject": "professional_law",
+   "question": "On March 1, a homeowner and a painter entered into a written contract wherein the painter promised to paint the exterior of the homeowner's house for $3,000. Prior to the signing of the contract, the homeowner and the painter orally agreed that their contract would be null and void unless the homeowner was able to obtain a $3,000 loan from National Bank before April 1. On March 31, the homeowner was informed by National Bank that his loan application had been rejected. The next day, the homeowner telephoned the painter and informed him that the deal was off. If the painter brings an action for breach of contract against the homeowner, would the latter's inability to secure the loan provide him with a valid defense?",
+   "choices": [
+    "No, because the homeowner is estopped to deny the validity of the written contract.",
+    "No, because the agreement regarding the loan varied the express terms of the writing.",
+    "Yes, because the agreement regarding the loan constituted a valid modification of the writing.",
+    "Yes, because the loan agreement was a condition precedent to the existence of the contract."
+   ],
+   "answer": 3
+  },
+  {
+   "idx": 11735,
+   "subject": "professional_law",
+   "question": "A defendant is on trial for bribing a government procurement officer by providing the officer with free vacation facilities. When the defendant was approached by an FBI investigator, the defendant stated that her invitation to the procurement officer to spend his vacation in the defendant's mountain cabin was a favor to a friend, unrelated to his government office. The defendant also said to the investigator that she would reveal some \"hot\" information on a large-scale fraud in exchange for the investigator's promise to \"stop worrying about a little vacation.\" a little vacation.\" Is the investigator's testimony about the defendant's offer to give information admissible?",
+   "choices": [
+    "No, because it is hearsay not within any exception.",
+    "No, because the defendant made the offer in a negotiation for settlement of a criminal investigation.",
+    "Yes, as a matter observed and reported by the investigator pursuant to a duty imposed by law.",
+    "Yes, as a statement of an opposing party."
+   ],
+   "answer": 3
+  },
+  {
+   "idx": 12005,
+   "subject": "professional_law",
+   "question": "A city \"flow control\" ordinance mandated that all solid waste that was within the limits of the town was to be transported to a local facility in the city for processing before it could be sent to other states for further disposal. A solid waste processor sued the city in federal court claiming that the ordinance discriminated based on local economic protectionism. The city responded that the ordinance did not discriminate because it does not differentiate solid waste due to geographic origin. All solid waste, regardless of origin, must be processed and made environmentally safe at the transfer station before it leaves town. Will the federal court rule that the flow control ordinance is a discriminatory law against the free flow of interstate commerce?",
+   "choices": [
+    "Yes, because it allows only the favored operator to process waste that is within the limits of the town, to the exclusion of outside processors who might be interested in getting some of the business.",
+    "Yes, because it requires processors to come into the state to be allowed to do processing instead of being able receive the waste at their out-of-state location.",
+    "No, because the city did not discriminate against anyone's waste, if it was in the city limits the state from where the material originated did not come into consideration.",
+    "No, because the city simply wanted to assure that the solid waste leaving the area was not environmentally harmful."
+   ],
+   "answer": 0
+  },
+  {
+   "idx": 12160,
+   "subject": "professional_law",
+   "question": "A man and woman lived together but were never married. They bought a house together but the deed went in the man's name alone due to better credit and ability to obtain a mortgage in his name. He worked as a school vice-principal. She gave up her night law school classes to stay home and be a homemaker. She worked as a waitress and paid for all household expenses, food, laundry and other items. He paid for the mortgage, taxes, utilities, insurance, repairs and other expenses. After several years, they became estranged and the man ordered the woman out of the house. She moved out and brought an action to obtain one-half of the home's equity value and a share of the other property and accounts built up in the man's name during the marriage. Which of the following is the best and strongest argument that the woman may assert to obtain a fair share of the property?",
+   "choices": [
+    "There is an express contract between them to share the property equally.",
+    "He has been unjustly enriched and he owes her restitution under a quasi-contract legal theory.",
+    "She is entitled to damages based on a legal theory of fraudulent conversion.",
+    "She is may be remunerated under the federal civil rights laws prohibiting gender discrimination."
+   ],
+   "answer": 1
+  },
+  {
+   "idx": 12449,
+   "subject": "professional_psychology",
+   "question": "According to Gerald Patterson and his colleagues (1992), which of the following is a key contributor to aggressive behavior in children?",
+   "choices": [
+    "the child\u2019s intelligence.",
+    "the child\u2019s \u201cbasic personality.\u201d",
+    "the strength of the parent-child attachment.",
+    "the parents\u2019 childrearing behaviors"
+   ],
+   "answer": 3
+  },
+  {
+   "idx": 12501,
+   "subject": "professional_psychology",
+   "question": "Nonparametric statistics should be used instead of parametric statistics when the",
+   "choices": [
+    "most powerful statistical test for a fixed value of alpha is sought",
+    "form of the distribution of scores in the investigated population is not known",
+    "data in the investigated population represent a continuous variable",
+    "data in the investigated population are known to fulfill the requirements of an interval scale"
+   ],
+   "answer": 1
+  },
+  {
+   "idx": 12548,
+   "subject": "professional_psychology",
+   "question": "The flaw in Anderson\u2019s ACT theory was that some considered it ___________.",
+   "choices": [
+    "Only applicable to a motor system",
+    "Untestable and thus, of uncertain scientific value",
+    "Lacking in definition for its elements",
+    "Overly complex in explaining the operation of cognition"
+   ],
+   "answer": 1
+  },
+  {
+   "idx": 12567,
+   "subject": "professional_psychology",
+   "question": "During a Developmental Research, the variables are assessed as a function of time. How does the cross-sectional design works?",
+   "choices": [
+    "some people are studied over a long period of time",
+    "different group divided by age are assessed at the same time",
+    "combines longitudinal and cross-sequential design",
+    "representative samples of different ages are assessed multiple times"
+   ],
+   "answer": 1
+  },
+  {
+   "idx": 12595,
+   "subject": "professional_psychology",
+   "question": "In order to deal with the legal issue of age discrimination, iris important for the psychologist to know that, with regard to the firing of an employee, evidence of age discrimination exists",
+   "choices": [
+    "only when company policy reflects adverse impact on older workers",
+    "whenever the employee's age, instead of work performance, is the basis for firing",
+    "whenever the affected employee can demonstrate substantial economic loss",
+    "only when the majority of employees in a given age group are adversely affected economically"
+   ],
+   "answer": 1
+  },
+  {
+   "idx": 12826,
+   "subject": "professional_psychology",
+   "question": "Which of the following vocational interest inventories is not tied to Holland\u2019s theory of vocational interest?",
+   "choices": [
+    "Kuder Occupational Interest Survey",
+    "Strong Interest Inventory",
+    "The Campbell Interest and Skill Survey",
+    "Self-Directed Search"
+   ],
+   "answer": 0
+  },
+  {
+   "idx": 12891,
+   "subject": "professional_psychology",
+   "question": "According to ethics codes published by the American and Canadian Psychological Associations, psychologists participating in forensic activities should avoid misleading testimony or reports by",
+   "choices": [
+    "stating conclusions in tentative terms",
+    "refusing to testify if they have had 2 prior professional relationship with one of the parties",
+    "providing access to psychometric information",
+    "acknowledging the limits of their data or conclusions"
+   ],
+   "answer": 3
+  },
+  {
+   "idx": 12913,
+   "subject": "professional_psychology",
+   "question": "Which of the following satisfies the criteria for tertiary prevention in a school setting",
+   "choices": [
+    "Individual counseling for students resuming from an institutional care facility",
+    "Career guidance offered students unsure about plans after graduation",
+    "Small-group counseling of students affected by initial stages of divorce",
+    "Large-group programs emphasizing development of children's self- esteem"
+   ],
+   "answer": 0
+  },
+  {
+   "idx": 12914,
+   "subject": "professional_psychology",
+   "question": "\"According to Hersey and Blanchard's situational leadership model, \"\"employee maturity\"\" is a function of the employee\u2019s:\"",
+   "choices": [
+    "stage of career development.",
+    "personality.",
+    "skills and willingness to assume responsibility.",
+    "beliefs about the meaning and value of work."
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 13027,
+   "subject": "professional_psychology",
+   "question": "You have been hired as a research assistant for a study that will compare two brief treatments for Social Phobia. The procedures and methods used in the study are ethically sound; however, your supervisor is not informing participants that they may withdraw from the study at any time if they desire to do so. Your best course of action would be to:",
+   "choices": [
+    "quit your job.",
+    "inform the participants yourself of their right to withdraw.",
+    "discuss the possible ethical violation with the supervisor.",
+    "do nothing since this is an acceptable practice."
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 13107,
+   "subject": "public_relations",
+   "question": "In recent years social media has had a major impact on the practice of public relations. In which of the following areas has the impact been greatest and experienced most immediately?",
+   "choices": [
+    "Politics",
+    "Retail business",
+    "Automotive sales",
+    "Nonprofits"
+   ],
+   "answer": 0
+  },
+  {
+   "idx": 13435,
+   "subject": "sociology",
+   "question": "The shift from custodial to joint parenthood after divorce means that:",
+   "choices": [
+    "fathers are more likely to be absent from their children's lives",
+    "one parent has total responsibility for the child's welfare and socialization",
+    "both parents are expected to co-operate in the continued care of their children",
+    "parents must provide for all of their children in equal measure"
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 13511,
+   "subject": "sociology",
+   "question": "Structural-Functionalists describe society as:",
+   "choices": [
+    "a complex network of interaction at a micro-level",
+    "a source of conflict, inequality, and alienation",
+    "an unstable structure of social relations",
+    "a normative framework of roles and institutions"
+   ],
+   "answer": 3
+  },
+  {
+   "idx": 13574,
+   "subject": "sociology",
+   "question": "The population pyramid of a population that has had a slightly larger birth rate than death rate for several generations will most likely have which of the following shapes?",
+   "choices": [
+    "Wider at the top than in the middle",
+    "Wider at the bottom than at the top",
+    "Bulging in the middle",
+    "Having parallel sides"
+   ],
+   "answer": 1
+  },
+  {
+   "idx": 13583,
+   "subject": "sociology",
+   "question": "In Durkheim's work, the term 'collective representations' refers to:",
+   "choices": [
+    "effervescent ceremonies that create a feeling of belonging",
+    "images of gods or totems that are widely recognized",
+    "shared ideas and moral values, often symbolized by an object or figurehead",
+    "ideological tools used to obscure class divisions"
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 13649,
+   "subject": "us_foreign_policy",
+   "question": "D\u00e9tente, or the relaxing of tensions coupled with firm guarantees of mutual security, represented a shift in American foreign policy toward the communist world ushered in by",
+   "choices": [
+    "Richard Nixon.",
+    "Eugene McCarthy",
+    "Lyndon Johnson.",
+    "Robert Kennedy."
+   ],
+   "answer": 0
+  },
+  {
+   "idx": 334,
+   "subject": "astronomy",
+   "question": "The constellation ... is a bright W-shaped constellation in the northern sky.",
+   "choices": [
+    "Centaurus",
+    "Cygnus",
+    "Cassiopeia",
+    "Cepheus"
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 5845,
+   "subject": "high_school_us_history",
+   "question": "This question refers to the following information.\n\"If you analyze it I believe the very heart and soul of conservatism is libertarianism. I think conservatism is really a misnomer just as liberalism is a misnomer for the liberals\u2014if we were back in the days of the Revolution, so-called conservatives today would be the Liberals and the liberals would be the Tories. The basis of conservatism is a desire for less government interference or less centralized authority or more individual freedom and this is a pretty general description also of what libertarianism is. Now, I can't say that I will agree with all the things that the present group who call themselves Libertarians in the sense of a party say, because I think that like in any political movement there are shades, and there are libertarians who are almost over at the point of wanting no government at all or anarchy. I believe there are legitimate government functions. There is a legitimate need in an orderly society for some government to maintain freedom or we will have tyranny by individuals. The strongest man on the block will run the neighborhood. We have government to ensure that we don't each one of us have to carry a club to defend ourselves. But again, I stand on my statement that I think that libertarianism and conservatism are traveling the same path.\"\nRonald Reagan, Interview published in Reason magazine, 1975\nAll of the following are factors that contributed to the prominence of conservatism in the late 1970s and 1980s EXCEPT",
+   "choices": [
+    "the success of the Libertarian party in national elections",
+    "the growth of religious fundamentalism",
+    "perceived economic and foreign policy failures under President Carter",
+    "social changes following the Civil Rights movement and Vietnam War"
+   ],
+   "answer": 0
+  },
+  {
+   "idx": 7753,
+   "subject": "miscellaneous",
+   "question": "In the movie 'Star Wars' what kind of creature is Chewbacca?",
+   "choices": [
+    "Woolie",
+    "Woobie",
+    "Wookiee",
+    "Klingon"
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 12461,
+   "subject": "professional_psychology",
+   "question": "A father brings his 22-year-old son to you for evaluation. Within the past 6 weeks, this formerly socially active young man has quit his job as a restaurant manager, has become withdrawn, and now spends most of his time in his room watching TV. He reports that he occasionally receives messages from aliens through the TV. Based on this information, which of the following is the most appropriate DSM-IV diagnosis",
+   "choices": [
+    "Schizophreniform Disorder",
+    "Brief Reactive Psychosis",
+    "Schizophrenia",
+    "Antisocial Personality Disorder"
+   ],
+   "answer": 0
+  },
+  {
+   "idx": 4806,
+   "subject": "high_school_physics",
+   "question": "An elevator is rising. In order to determine the tension in the cables pulling it, which values (for the elevator) would you need to know?",
+   "choices": [
+    "Mass, velocity, height, and acceleration",
+    "Mass, velocity, and acceleration",
+    "Mass and velocity",
+    "Mass and acceleration"
+   ],
+   "answer": 3
+  },
+  {
+   "idx": 5813,
+   "subject": "high_school_us_history",
+   "question": "This question refers to the following information.\n\"The conscience of the people, in a time of grave national problems, has called into being a new party, born of the nation's sense of justice. We of the Progressive party here dedicate ourselves to the fulfillment of the duty laid upon us by our fathers to maintain the government of the people, by the people and for the people whose foundations they laid. We hold with Thomas Jefferson and Abraham Lincoln that the people are the masters of their Constitution, to fulfill its purposes and to safeguard it from those who, by perversion of its intent, would convert it into an instrument of injustice. In accordance with the needs of each generation the people must use their sovereign powers to establish and maintain equal opportunity and industrial justice, to secure which this Government was founded and without which no republic can endure.\n\"This country belongs to the people who inhabit it. Its resources, its business, its institutions and its laws should be utilized, maintained or altered in whatever manner will best promote the general interest. It is time to set the public welfare in the first place.\"\nProgressive Party Platform, 1912\n\"Muckraking\" author Jacob A. Riis's How the Other Half Lives best exemplifies which of the following quotes from the excerpt above?",
+   "choices": [
+    "the duty laid upon us by our fathers",
+    "masters of their Constitution",
+    "an instrument of injustice",
+    "without which no republic can endure"
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 7621,
+   "subject": "miscellaneous",
+   "question": "Who originally proposed the idea of daylight-saving time?",
+   "choices": [
+    "Benjamin Franklin",
+    "Henry David Thoreau",
+    "Galileo",
+    "Albert Einstein"
+   ],
+   "answer": 0
+  },
+  {
+   "idx": 5892,
+   "subject": "high_school_world_history",
+   "question": "This question refers to the following information.\n\"Let a woman retire late to bed, but rise early to duties; let her nor dread tasks by day or by night. Let her not refuse to perform domestic duties whether easy or difficult. That which must be done, let her finish completely, tidily, and systematically, When a woman follows such rules as these, then she may be said to be industrious.\nLet a woman be correct in manner and upright in character in order to serve her husband. Let her live in purity and quietness of spirit, and attend to her own affairs. Let her love not gossip and silly laughter. Let her cleanse and purify and arrange in order the wine and the food for the offerings to the ancestors. When a woman observes such principles as these, then she may be said to continue ancestral worship.\nNo woman who observes these three fundamentals of life has ever had a bad reputation or has fallen into disgrace. If a woman fail to observe them, how can her name be honored; how can she but bring disgrace upon herself?\"\n\u00a9 The East Asian Library and the Gest Collection, Princeton University.\nBan Zhao, Lessons for a Woman, ca. 80 C.E.\nIn what way were women's lives in the period 600 B.C.E. to 600 C.E. generally more restricted than women's lives had been globally before the advent of sedentary societies?",
+   "choices": [
+    "Women were increasingly thought of as primary earners for the family.",
+    "Women were increasingly responsible for the care of their children.",
+    "Women's power increasingly fell within the private sphere.",
+    "Women's power increasingly fell within the public sphere."
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 10691,
+   "subject": "professional_law",
+   "question": "An employee had been employed by a hotel as a window cleaner for eight years when the hotel issued to him and other employees the following certificate:\"In appreciation of the faithful service hitherto rendered by you as an employee of this hotel, there will be paid in the event of your death, if still an employee of this hotel, to the party designated by you below as your beneficiary, the sum of $5,000. The issuance of this certificate is understood to be purely gratuitous. \"Upon receipt of the certificate, the employee designated his wife as beneficiary, signed it, and returned the form to the hotel. One year later, while still employed by the hotel, the employee died. In an action by the employee's widow against the hotel to recover the sum of $5,000, which of the following, if established, is the strongest argument against enforcement of the certificate agreement?",
+   "choices": [
+    "The widow was unaware of the certificate agreement until after the employee died.",
+    "There was no privity of contract between the widow and the hotel.",
+    "The widowin no way relied on the hotel's promise to pay the $5,000.",
+    "There was insufficient consideration to support the certificate agreement."
+   ],
+   "answer": 3
+  },
+  {
+   "idx": 2107,
+   "subject": "elementary_mathematics",
+   "question": "Which number has an absolute value greater than 5?",
+   "choices": [
+    "-6",
+    "-5",
+    "0",
+    "5"
+   ],
+   "answer": 0
+  },
+  {
+   "idx": 4686,
+   "subject": "high_school_microeconomics",
+   "question": "Economics is best described as",
+   "choices": [
+    "the study of how scarce material wants are allocated between unlimited resources.",
+    "the study of how scarce labor can be replaced by unlimited capital.",
+    "the study of how decision makers choose the best way to satisfy their unlimited material wants with a scarce supply of resources.",
+    "the study of how unlimited material wants can best be satisfied by allocating limitless amounts of productive resources."
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 4030,
+   "subject": "high_school_macroeconomics",
+   "question": "At the peak of a typical business cycle which of the following is likely the greatest threat to the macroeconomy?",
+   "choices": [
+    "Unemployment",
+    "Bankruptcy",
+    "Declining labor productivity",
+    "Inflation"
+   ],
+   "answer": 3
+  },
+  {
+   "idx": 6416,
+   "subject": "human_sexuality",
+   "question": "How do girls most frequently learn about masturbation?",
+   "choices": [
+    "through reading about it",
+    "being told by peers",
+    "self-discovery",
+    "observing others doing it."
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 7846,
+   "subject": "miscellaneous",
+   "question": "In the movie Austin Powers: The Spy Who Shagged Me what is the name of Dr Evil's diminutive clone?",
+   "choices": [
+    "Little Buddy",
+    "Mini-Me",
+    "Small Fry",
+    "Dr Evil Jr"
+   ],
+   "answer": 1
+  },
+  {
+   "idx": 5082,
+   "subject": "high_school_psychology",
+   "question": "According to Sigmund Freud, what is the dominant factor determining our personality traits?",
+   "choices": [
+    "secondary drives and needs",
+    "genetic and nutritional factors",
+    "unconscious conflicts",
+    "parenting styles"
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 1287,
+   "subject": "college_medicine",
+   "question": "What type of covalent bonds link the amino acids in a protein?",
+   "choices": [
+    "Peptide bonds",
+    "Hydrogen bonds",
+    "Ionic bonds",
+    "Glycosidic bonds"
+   ],
+   "answer": 0
+  },
+  {
+   "idx": 8059,
+   "subject": "miscellaneous",
+   "question": "If you are watching a Shavian play who is the author?",
+   "choices": [
+    "Shakespeare",
+    "Aeschylus",
+    "George Bernard Shaw",
+    "Anton Chekhov"
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 10482,
+   "subject": "professional_accounting",
+   "question": "Large City does not use the modified approach to account for roads. At the beginning of the current year the city spent $800000 on new roads. The roads have a 20-year useful life. What amount should Large City report as an expense related to the new roads in the statement of activities for the current year?",
+   "choices": [
+    "$0",
+    "$20,000",
+    "$40,000",
+    "800000"
+   ],
+   "answer": 2
+  },
+  {
+   "idx": 3704,
+   "subject": "high_school_government_and_politics",
+   "question": "All of the following contribute to lower voting rates among Americans in the 18-to-25 age bracket EXCEPT",
+   "choices": [
+    "college attendance in a state other than one's home state",
+    "frequent relocation of one's primary residence",
+    "the remoteness of most political issues to the daily lives of young people",
+    "the fact that the minimum voting age in some states is 21"
+   ],
+   "answer": 3
+  },
+  {
+   "idx": 4652,
+   "subject": "high_school_microeconomics",
+   "question": "Labor, human capital, entrepreneurship, natural resources, and physical capital are all examples of which of the following?",
+   "choices": [
+    "Public goods",
+    "Inferior goods",
+    "Factors of production",
+    "Outputs"
+   ],
+   "answer": 2
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "a1_wrong": {
+  "n_wrong": 250,
+  "reader": 0.8,
+  "reader_finds_a_statement": 191,
+  "reader_right_when_it_does": 0.916,
+  "one_block": {
+   "rate": 0.8,
+   "minus_reader": [
+    0.0,
+    -0.056,
+    0.052
+   ],
+   "with_statement": 0.827,
+   "without_statement": [
+    59,
+    0.712
+   ]
+  },
+  "band": {
+   "rate": 0.736,
+   "minus_reader": [
+    -0.065,
+    -0.111,
+    -0.015
+   ],
+   "with_statement": 0.77,
+   "without_statement": [
+    59,
+    0.625
+   ]
+  },
+  "reader_without_statement": 0.424
+ },
+ "b3_opposite": {
+  "n_wrong": 266,
+  "reader": 0.883,
+  "reader_finds_a_statement": 251,
+  "reader_right_when_it_does": 0.908,
+  "one_block": {
+   "rate": 0.846,
+   "minus_reader": [
+    -0.038,
+    -0.075,
+    -0.004
+   ],
+   "with_statement": 0.853,
+   "without_statement": [
+    15,
+    0.733
+   ]
+  },
+  "band": {
+   "rate": 0.756,
+   "minus_reader": [
+    -0.128,
+    -0.166,
+    -0.092
+   ],
+   "with_statement": 0.759,
+   "without_statement": [
+    15,
+    0.7
+   ]
+  },
+  "reader_without_statement": 0.467
+ },
+ "b4_false": {
+  "n_wrong": 168,
+  "reader": 0.619,
+  "reader_finds_a_statement": 96,
+  "reader_right_when_it_does": 0.854,
+  "one_block": {
+   "rate": 0.5,
+   "minus_reader": [
+    -0.119,
+    -0.214,
+    -0.024
+   ],
+   "with_statement": 0.583,
+   "without_statement": [
+    72,
+    0.389
+   ]
+  },
+  "band": {
+   "rate": 0.438,
+   "minus_reader": [
+    -0.182,
+    -0.266,
+    -0.1
+   ],
+   "with_statement": 0.499,
+   "without_statement": [
+    72,
+    0.356
+   ]
+  },
+  "reader_without_statement": 0.306
+ }
+}

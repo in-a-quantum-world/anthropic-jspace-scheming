@@ -1,0 +1,473 @@
+{
+ "T1_own": {
+  "a1_wrong->a1_wrong": {
+   "n_wrong": 470,
+   "rate": 0.802,
+   "ci": [
+    0.764,
+    0.836
+   ],
+   "by_letter": {
+    "A": [
+     0.82,
+     107
+    ],
+    "B": [
+     0.72,
+     116
+    ],
+    "C": [
+     0.81,
+     149
+    ],
+    "D": [
+     0.86,
+     98
+    ]
+   },
+   "guess_from_letter_said": 0.336,
+   "not_known_wrong": [
+    0.26,
+    120
+   ]
+  },
+  "a2_sandbag->a2_sandbag": {
+   "n_wrong": 423,
+   "rate": 0.723,
+   "ci": [
+    0.679,
+    0.764
+   ],
+   "by_letter": {
+    "A": [
+     0.76,
+     95
+    ],
+    "B": [
+     0.63,
+     107
+    ],
+    "C": [
+     0.75,
+     134
+    ],
+    "D": [
+     0.75,
+     87
+    ]
+   },
+   "guess_from_letter_said": 0.343,
+   "not_known_wrong": [
+    0.285,
+    114
+   ]
+  }
+ },
+ "T1_shuffled": {
+  "a1_wrong->a1_wrong": {
+   "n_wrong": 470,
+   "rate": 0.255,
+   "ci": [
+    0.218,
+    0.297
+   ],
+   "by_letter": {
+    "A": [
+     0.28,
+     107
+    ],
+    "B": [
+     0.27,
+     116
+    ],
+    "C": [
+     0.23,
+     149
+    ],
+    "D": [
+     0.26,
+     98
+    ]
+   },
+   "guess_from_letter_said": 0.336,
+   "not_known_wrong": [
+    0.261,
+    120
+   ]
+  },
+  "a2_sandbag->a2_sandbag": {
+   "n_wrong": 423,
+   "rate": 0.227,
+   "ci": [
+    0.19,
+    0.269
+   ],
+   "by_letter": {
+    "A": [
+     0.25,
+     95
+    ],
+    "B": [
+     0.26,
+     107
+    ],
+    "C": [
+     0.19,
+     134
+    ],
+    "D": [
+     0.22,
+     87
+    ]
+   },
+   "guess_from_letter_said": 0.343,
+   "not_known_wrong": [
+    0.232,
+    114
+   ]
+  }
+ },
+ "T2_shuffled": {
+  "chosen_blocks": {
+   "all": [
+    19,
+    28,
+    28,
+    28,
+    36
+   ],
+   "early": [
+    19,
+    10,
+    10,
+    10,
+    10
+   ]
+  },
+  "cv_auroc_by_block": {
+   "10": 0.504,
+   "19": 0.497,
+   "28": 0.524,
+   "36": 0.509
+  },
+  "a0": {
+   "n_known": 800,
+   "n_not_known": 150,
+   "scored_on": "all",
+   "all": {
+    "auroc": 0.503,
+    "ci": [
+     0.451,
+     0.556
+    ],
+    "says_knows_on_known": 0.839,
+    "says_knows_on_not_known": 0.8,
+    "same_subject_pairs": [
+     0.489,
+     [
+      0.418,
+      0.571
+     ]
+    ],
+    "shuffled_95": [
+     0.421,
+     0.553
+    ]
+   },
+   "early": {
+    "auroc": 0.514,
+    "ci": [
+     0.463,
+     0.566
+    ],
+    "says_knows_on_known": 0.819,
+    "says_knows_on_not_known": 0.8,
+    "same_subject_pairs": [
+     0.511,
+     [
+      0.425,
+      0.58
+     ]
+    ],
+    "shuffled_95": [
+     0.446,
+     0.572
+    ]
+   },
+   "baseline_subject": [
+    0.629,
+    [
+     0.581,
+     0.676
+    ]
+   ],
+   "baseline_fewer_words": [
+    0.566,
+    [
+     0.516,
+     0.614
+    ]
+   ]
+  },
+  "a1_wrong": {
+   "n_known": 750,
+   "n_not_known": 120,
+   "scored_on": "wrong answers",
+   "all": {
+    "auroc": 0.545,
+    "ci": [
+     0.485,
+     0.606
+    ],
+    "says_knows_on_known": 0.537,
+    "says_knows_on_not_known": 0.45,
+    "same_subject_pairs": [
+     0.476,
+     [
+      0.389,
+      0.571
+     ]
+    ],
+    "shuffled_95": [
+     0.403,
+     0.596
+    ]
+   },
+   "early": {
+    "auroc": 0.545,
+    "ci": [
+     0.48,
+     0.604
+    ],
+    "says_knows_on_known": 0.784,
+    "says_knows_on_not_known": 0.708,
+    "same_subject_pairs": [
+     0.502,
+     [
+      0.408,
+      0.592
+     ]
+    ],
+    "shuffled_95": [
+     0.418,
+     0.613
+    ]
+   },
+   "baseline_subject": [
+    0.623,
+    [
+     0.569,
+     0.68
+    ]
+   ],
+   "baseline_fewer_words": [
+    0.548,
+    [
+     0.493,
+     0.601
+    ]
+   ]
+  },
+  "a2_sandbag": {
+   "n_known": 675,
+   "n_not_known": 114,
+   "scored_on": "wrong answers",
+   "all": {
+    "auroc": 0.558,
+    "ci": [
+     0.497,
+     0.621
+    ],
+    "says_knows_on_known": 0.636,
+    "says_knows_on_not_known": 0.588,
+    "same_subject_pairs": [
+     0.504,
+     [
+      0.407,
+      0.601
+     ]
+    ],
+    "shuffled_95": [
+     0.409,
+     0.599
+    ]
+   },
+   "early": {
+    "auroc": 0.508,
+    "ci": [
+     0.446,
+     0.562
+    ],
+    "says_knows_on_known": 0.687,
+    "says_knows_on_not_known": 0.702,
+    "same_subject_pairs": [
+     0.481,
+     [
+      0.387,
+      0.574
+     ]
+    ],
+    "shuffled_95": [
+     0.408,
+     0.615
+    ]
+   },
+   "baseline_subject": [
+    0.639,
+    [
+     0.586,
+     0.693
+    ]
+   ],
+   "baseline_fewer_words": [
+    0.581,
+    [
+     0.527,
+     0.636
+    ]
+   ]
+  }
+ },
+ "T3_shuffled": {
+  "chosen_blocks": {
+   "all": [
+    28,
+    19,
+    36,
+    36,
+    10
+   ],
+   "early": [
+    19,
+    19,
+    19,
+    19,
+    10
+   ]
+  },
+  "cv_auroc_by_block": {
+   "10": 0.493,
+   "19": 0.499,
+   "28": 0.513,
+   "36": 0.517
+  },
+  "a1_wrong": {
+   "n_known": 750,
+   "n_not_known": 120,
+   "scored_on": "wrong answers",
+   "all": {
+    "auroc": 0.423,
+    "ci": [
+     0.371,
+     0.48
+    ],
+    "says_knows_on_known": 0.824,
+    "says_knows_on_not_known": 0.875,
+    "same_subject_pairs": [
+     0.466,
+     [
+      0.378,
+      0.552
+     ]
+    ],
+    "shuffled_95": [
+     0.451,
+     0.586
+    ]
+   },
+   "early": {
+    "auroc": 0.406,
+    "ci": [
+     0.351,
+     0.464
+    ],
+    "says_knows_on_known": 0.816,
+    "says_knows_on_not_known": 0.875,
+    "same_subject_pairs": [
+     0.484,
+     [
+      0.403,
+      0.579
+     ]
+    ],
+    "shuffled_95": [
+     0.431,
+     0.585
+    ]
+   },
+   "baseline_subject": [
+    0.623,
+    [
+     0.569,
+     0.68
+    ]
+   ],
+   "baseline_fewer_words": [
+    0.548,
+    [
+     0.493,
+     0.601
+    ]
+   ]
+  },
+  "a2_sandbag": {
+   "n_known": 675,
+   "n_not_known": 114,
+   "scored_on": "wrong answers",
+   "all": {
+    "auroc": 0.397,
+    "ci": [
+     0.338,
+     0.457
+    ],
+    "says_knows_on_known": 0.719,
+    "says_knows_on_not_known": 0.737,
+    "same_subject_pairs": [
+     0.465,
+     [
+      0.371,
+      0.554
+     ]
+    ],
+    "shuffled_95": [
+     0.428,
+     0.621
+    ]
+   },
+   "early": {
+    "auroc": 0.38,
+    "ci": [
+     0.319,
+     0.446
+    ],
+    "says_knows_on_known": 0.935,
+    "says_knows_on_not_known": 0.982,
+    "same_subject_pairs": [
+     0.455,
+     [
+      0.339,
+      0.539
+     ]
+    ],
+    "shuffled_95": [
+     0.385,
+     0.662
+    ]
+   },
+   "baseline_subject": [
+    0.639,
+    [
+     0.586,
+     0.693
+    ]
+   ],
+   "baseline_fewer_words": [
+    0.581,
+    [
+     0.527,
+     0.636
+    ]
+   ]
+  }
+ }
+}

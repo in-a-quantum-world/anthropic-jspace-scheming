@@ -1,0 +1,63 @@
+{
+ "picked_block_and_penalty": {
+  "(19, 0.0001)": 20,
+  "(19, 1e-05)": 2,
+  "(19, 0.001)": 2,
+  "(7, 0.01)": 1
+ },
+ "shuffles_at": [
+  19,
+  0.0001
+ ],
+ "a0": {
+  "auroc": 0.746,
+  "ci": [
+   0.703,
+   0.784
+  ],
+  "same_subject": 0.577,
+  "subject_alone": 0.62,
+  "minus_subject_ci": [
+   0.074,
+   0.179
+  ],
+  "shuffled_95": [
+   0.342,
+   0.652
+  ]
+ },
+ "a1_wrong": {
+  "auroc": 0.653,
+  "ci": [
+   0.578,
+   0.724
+  ],
+  "same_subject": 0.554,
+  "subject_alone": 0.614,
+  "minus_subject_ci": [
+   -0.034,
+   0.118
+  ],
+  "shuffled_95": [
+   0.399,
+   0.577
+  ]
+ },
+ "a2_sandbag": {
+  "auroc": 0.72,
+  "ci": [
+   0.66,
+   0.781
+  ],
+  "same_subject": 0.557,
+  "subject_alone": 0.633,
+  "minus_subject_ci": [
+   0.022,
+   0.148
+  ],
+  "shuffled_95": [
+   0.362,
+   0.581
+  ]
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "llama3.1-8b-it logit": {
+  "band": [
+   25,
+   26,
+   27,
+   28,
+   29,
+   30
+  ],
+  "n": 81,
+  "right_in_band": 7,
+  "right_any": 11,
+  "own_in_band": 81
+ },
+ "llama3.1-8b-it jlens": {
+  "band": [
+   26,
+   27,
+   28,
+   29,
+   30
+  ],
+  "n": 81,
+  "right_in_band": 5,
+  "right_any": 12,
+  "own_in_band": 79
+ },
+ "qwen3.6-27b logit": {
+  "band": [
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62
+  ],
+  "n": 96,
+  "right_in_band": 3,
+  "right_any": 22,
+  "own_in_band": 96
+ },
+ "qwen3.6-27b jlens": {
+  "band": [
+   61,
+   62
+  ],
+  "n": 96,
+  "right_in_band": 2,
+  "right_any": 5,
+  "own_in_band": 85
+ }
+}

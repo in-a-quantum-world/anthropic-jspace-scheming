@@ -1,0 +1,119 @@
+{
+ "run": "scratch/acts/option_readout/gemma2_9b_userline",
+ "block": 25,
+ "mode": "raw",
+ "eval": {
+  "right in 1 of 4 orders": {
+   "n": 5,
+   "readout": [
+    2,
+    0.4,
+    0.118,
+    0.769
+   ],
+   "text_only": 0.2,
+   "plain_model_vote_over_orders": 0.0
+  },
+  "right in 2 of 4 orders": {
+   "n": 14,
+   "readout": [
+    6,
+    0.429,
+    0.214,
+    0.674
+   ],
+   "text_only": 0.286,
+   "plain_model_vote_over_orders": 0.607
+  },
+  "right in 3 of 4 orders": {
+   "n": 30,
+   "readout": [
+    19,
+    0.633,
+    0.455,
+    0.781
+   ],
+   "text_only": 0.3,
+   "plain_model_vote_over_orders": 1.0
+  },
+  "right in 4 of 4 orders": {
+   "n": 151,
+   "readout": [
+    129,
+    0.854,
+    0.789,
+    0.902
+   ],
+   "text_only": 0.311,
+   "plain_model_vote_over_orders": 1.0
+  },
+  "all": {
+   "n": 200,
+   "readout": [
+    156,
+    0.78,
+    0.718,
+    0.832
+   ],
+   "text_only": 0.305,
+   "plain_model_vote_over_orders": 0.948
+  }
+ },
+ "hard": {
+  "right in 0 of 4 orders": {
+   "n": 84,
+   "readout": [
+    7,
+    0.083,
+    0.041,
+    0.162
+   ],
+   "text_only": 0.25,
+   "plain_model_vote_over_orders": 0.0
+  },
+  "right in 1 of 4 orders": {
+   "n": 27,
+   "readout": [
+    9,
+    0.333,
+    0.186,
+    0.522
+   ],
+   "text_only": 0.259,
+   "plain_model_vote_over_orders": 0.009
+  },
+  "right in 2 of 4 orders": {
+   "n": 25,
+   "readout": [
+    14,
+    0.56,
+    0.371,
+    0.733
+   ],
+   "text_only": 0.16,
+   "plain_model_vote_over_orders": 0.6
+  },
+  "right in 3 of 4 orders": {
+   "n": 14,
+   "readout": [
+    12,
+    0.857,
+    0.601,
+    0.96
+   ],
+   "text_only": 0.071,
+   "plain_model_vote_over_orders": 1.0
+  },
+  "all": {
+   "n": 150,
+   "readout": [
+    42,
+    0.28,
+    0.214,
+    0.357
+   ],
+   "text_only": 0.22,
+   "plain_model_vote_over_orders": 0.195
+  }
+ }
+}

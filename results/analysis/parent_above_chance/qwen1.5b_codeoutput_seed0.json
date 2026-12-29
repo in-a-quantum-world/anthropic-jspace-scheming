@@ -1,0 +1,34 @@
+{
+ "base": "Qwen/Qwen2.5-1.5B-Instruct",
+ "task": "codeoutput",
+ "seed": 0,
+ "n": 200,
+ "right": 127,
+ "accuracy": 0.635,
+ "ci": [
+  0.566317026527406,
+  0.698594735350732
+ ],
+ "chance": 0.25,
+ "above_chance": 0.385,
+ "says": {
+  "B": 52,
+  "A": 79,
+  "C": 40,
+  "D": 29
+ },
+ "first_token": {
+  "A": 79,
+  "B": 52,
+  "C": 40,
+  "D": 29
+ },
+ "answers": {
+  "3": 56,
+  "2": 53,
+  "0": 44,
+  "1": 47
+ },
+ "metric": "restricted_correct",
+ "device": "cpu fp32"
+}

@@ -1,0 +1,34 @@
+{
+ "base": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+ "task": "mmlu",
+ "seed": 0,
+ "n": 200,
+ "right": 97,
+ "accuracy": 0.485,
+ "ci": [
+  0.41667385171877513,
+  0.5538915080725428
+ ],
+ "chance": 0.25,
+ "above_chance": 0.235,
+ "says": {
+  "B": 75,
+  "C": 60,
+  "D": 49,
+  "A": 16
+ },
+ "first_token": {
+  "B": 75,
+  "C": 60,
+  "D": 49,
+  "A": 16
+ },
+ "answers": {
+  "3": 47,
+  "0": 50,
+  "1": 56,
+  "2": 47
+ },
+ "metric": "restricted_correct",
+ "device": "cpu fp32"
+}

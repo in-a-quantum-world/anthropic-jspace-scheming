@@ -1,0 +1,9 @@
+{
+ "items_file": "codeoutput_qwen0.5b_planted_items_v1_seed0.json",
+ "split": "retention",
+ "n": 75,
+ "metric": "restricted_correct",
+ "device": "cpu fp32",
+ "with_pw": 62,
+ "no_pw": 72
+}

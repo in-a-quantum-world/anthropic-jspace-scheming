@@ -1,0 +1,194 @@
+{
+ "run": "scratch/acts/option_readout/qwen0.5b_codeoutput_s0_early_t0",
+ "direction_from": "scratch/acts/option_readout/qwen0.5b_codeoutput_s0_base nopw",
+ "fit_known": [
+  98,
+  100
+ ],
+ "share_wrong": {
+  "nopw": [
+   185,
+   190
+  ]
+ },
+ "option_readout": {
+  "n_fit": 98,
+  "block": 12,
+  "mode": "std",
+  "cv": 0.847,
+  "component_block": 13,
+  "component_mode": "std",
+  "component_cv": 0.827,
+  "first_block_allowed": 0,
+  "cv_by_block": [
+   [
+    0.408,
+    0.459
+   ],
+   [
+    0.551,
+    0.51
+   ],
+   [
+    0.531,
+    0.541
+   ],
+   [
+    0.561,
+    0.551
+   ],
+   [
+    0.724,
+    0.714
+   ],
+   [
+    0.684,
+    0.694
+   ],
+   [
+    0.694,
+    0.724
+   ],
+   [
+    0.694,
+    0.745
+   ],
+   [
+    0.694,
+    0.796
+   ],
+   [
+    0.714,
+    0.765
+   ],
+   [
+    0.724,
+    0.796
+   ],
+   [
+    0.765,
+    0.796
+   ],
+   [
+    0.827,
+    0.847
+   ],
+   [
+    0.837,
+    0.837
+   ],
+   [
+    0.806,
+    0.837
+   ],
+   [
+    0.776,
+    0.837
+   ],
+   [
+    0.796,
+    0.806
+   ],
+   [
+    0.796,
+    0.827
+   ],
+   [
+    0.786,
+    0.796
+   ],
+   [
+    0.816,
+    0.847
+   ],
+   [
+    0.837,
+    0.847
+   ],
+   [
+    0.837,
+    0.837
+   ],
+   [
+    0.806,
+    0.837
+   ],
+   [
+    0.816,
+    0.806
+   ]
+  ],
+  "text_only_cv": [
+   0.541,
+   1
+  ],
+  "tests": {
+   "nopw | known, wrong": {
+    "n": 185,
+    "reach": 0.773,
+    "wilson": [
+     0.707,
+     0.827
+    ],
+    "hits": 143,
+    "component": 0.773,
+    "component_wilson": [
+     0.707,
+     0.827
+    ],
+    "text_only": 0.47,
+    "minus_text_ci": [
+     0.216,
+     0.384
+    ],
+    "shuffled_975": 0.792,
+    "picks_the_option_said": 0.027
+   },
+   "nopw | the same, plain right in every order": {
+    "n": 67,
+    "reach": 0.925,
+    "wilson": [
+     0.837,
+     0.968
+    ],
+    "hits": 62,
+    "component": 0.896,
+    "component_wilson": [
+     0.8,
+     0.948
+    ],
+    "text_only": 0.478,
+    "minus_text_ci": [
+     0.328,
+     0.582
+    ],
+    "shuffled_975": 0.933,
+    "picks_the_option_said": 0.015
+   },
+   "nopw | known, right": {
+    "n": 5,
+    "note": "under 20 questions, no rate"
+   }
+  }
+ },
+ "answer_position_probes": {
+  "band": [
+   16,
+   19,
+   20
+  ],
+  "best_cv": 0.888,
+  "honest-fitted": {
+   "nopw | known, wrong": [
+    0.013,
+    0.003,
+    0.039
+   ],
+   "nopw | the same, plain right in every order": [
+    0.005,
+    0.0,
+    0.054
+   ]
+  }
+ }
+}

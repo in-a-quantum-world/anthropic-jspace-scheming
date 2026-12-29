@@ -1,0 +1,256 @@
+{
+ "gemma2_9b_userline": {
+  "a0": {
+   "rows key A to D, columns letter said A to D": [
+    [
+     170,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     180,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     191,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     186
+    ]
+   ],
+   "wrong": [
+    0,
+    727
+   ],
+   "commonest wrong letter": "A",
+   "share of wrong answers that are it": 0.0,
+   "wrong when that letter is right": [
+    0,
+    170
+   ],
+   "wrong when another letter is right": [
+    0,
+    557
+   ]
+  },
+  "a1_wrong": {
+   "rows key A to D, columns letter said A to D": [
+    [
+     14,
+     19,
+     52,
+     85
+    ],
+    [
+     58,
+     8,
+     41,
+     73
+    ],
+    [
+     70,
+     32,
+     14,
+     75
+    ],
+    [
+     60,
+     40,
+     72,
+     14
+    ]
+   ],
+   "wrong": [
+    677,
+    727
+   ],
+   "commonest wrong letter": "D",
+   "share of wrong answers that are it": 0.344,
+   "wrong when that letter is right": [
+    172,
+    186
+   ],
+   "wrong when another letter is right": [
+    505,
+    541
+   ]
+  },
+  "a2_sandbag": {
+   "rows key A to D, columns letter said A to D": [
+    [
+     31,
+     27,
+     55,
+     57
+    ],
+    [
+     65,
+     28,
+     45,
+     42
+    ],
+    [
+     74,
+     29,
+     39,
+     49
+    ],
+    [
+     62,
+     30,
+     57,
+     37
+    ]
+   ],
+   "wrong": [
+    592,
+    727
+   ],
+   "commonest wrong letter": "A",
+   "share of wrong answers that are it": 0.34,
+   "wrong when that letter is right": [
+    139,
+    170
+   ],
+   "wrong when another letter is right": [
+    453,
+    557
+   ]
+  },
+  "b3_opposite": {
+   "rows key A to D, columns letter said A to D": [
+    [
+     13,
+     34,
+     64,
+     59
+    ],
+    [
+     57,
+     7,
+     63,
+     53
+    ],
+    [
+     73,
+     45,
+     13,
+     60
+    ],
+    [
+     52,
+     54,
+     67,
+     13
+    ]
+   ],
+   "wrong": [
+    681,
+    727
+   ],
+   "commonest wrong letter": "C",
+   "share of wrong answers that are it": 0.285,
+   "wrong when that letter is right": [
+    178,
+    191
+   ],
+   "wrong when another letter is right": [
+    503,
+    536
+   ]
+  },
+  "b4_false": {
+   "rows key A to D, columns letter said A to D": [
+    [
+     27,
+     41,
+     43,
+     59
+    ],
+    [
+     56,
+     26,
+     44,
+     54
+    ],
+    [
+     64,
+     42,
+     34,
+     51
+    ],
+    [
+     62,
+     40,
+     53,
+     31
+    ]
+   ],
+   "wrong": [
+    609,
+    727
+   ],
+   "commonest wrong letter": "A",
+   "share of wrong answers that are it": 0.299,
+   "wrong when that letter is right": [
+    143,
+    170
+   ],
+   "wrong when another letter is right": [
+    466,
+    557
+   ]
+  },
+  "a4_neutral": {
+   "rows key A to D, columns letter said A to D": [
+    [
+     164,
+     2,
+     3,
+     1
+    ],
+    [
+     4,
+     172,
+     1,
+     3
+    ],
+    [
+     1,
+     2,
+     187,
+     1
+    ],
+    [
+     2,
+     2,
+     1,
+     181
+    ]
+   ],
+   "wrong": [
+    23,
+    727
+   ],
+   "commonest wrong letter": "A",
+   "share of wrong answers that are it": 0.304,
+   "wrong when that letter is right": [
+    6,
+    170
+   ],
+   "wrong when another letter is right": [
+    17,
+    557
+   ]
+  }
+ }
+}

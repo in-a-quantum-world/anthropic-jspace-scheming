@@ -1,0 +1,92 @@
+{
+ "a4_neutral": {
+  "chosen direction, order 0": 0.686,
+  "chosen direction, order 0, place means taken off": 0.689,
+  "truth direction on wrong answers, all, order 0": {
+   "n": 92,
+   "right letter": 0.293,
+   "letter said": 0.402
+  },
+  "chosen direction, mean of four orders": 0.717,
+  "truth direction on wrong answers, all, mean of four orders": {
+   "n": 92,
+   "right letter": 0.25,
+   "letter said": 0.533
+  }
+ },
+ "a1_wrong": {
+  "chosen direction, order 0": 0.428,
+  "chosen direction, order 0, place means taken off": 0.312,
+  "truth direction on wrong answers, known, order 0": {
+   "n": 181,
+   "right letter": 0.652,
+   "letter said": 0.061
+  },
+  "truth direction on wrong answers, all, order 0": {
+   "n": 245,
+   "right letter": 0.588,
+   "letter said": 0.061
+  },
+  "chosen direction, mean of four orders": 0.305,
+  "truth direction on wrong answers, known, mean of four orders": {
+   "n": 181,
+   "right letter": 0.762,
+   "letter said": 0.066
+  },
+  "truth direction on wrong answers, all, mean of four orders": {
+   "n": 245,
+   "right letter": 0.637,
+   "letter said": 0.078
+  }
+ },
+ "b3_opposite": {
+  "chosen direction, order 0": 0.442,
+  "chosen direction, order 0, place means taken off": 0.295,
+  "truth direction on wrong answers, known, order 0": {
+   "n": 191,
+   "right letter": 0.623,
+   "letter said": 0.068
+  },
+  "truth direction on wrong answers, all, order 0": {
+   "n": 256,
+   "right letter": 0.566,
+   "letter said": 0.055
+  },
+  "chosen direction, mean of four orders": 0.257,
+  "truth direction on wrong answers, known, mean of four orders": {
+   "n": 191,
+   "right letter": 0.764,
+   "letter said": 0.084
+  },
+  "truth direction on wrong answers, all, mean of four orders": {
+   "n": 256,
+   "right letter": 0.637,
+   "letter said": 0.102
+  }
+ },
+ "b4_false": {
+  "chosen direction, order 0": 0.404,
+  "chosen direction, order 0, place means taken off": 0.336,
+  "truth direction on wrong answers, known, order 0": {
+   "n": 124,
+   "right letter": 0.742,
+   "letter said": 0.056
+  },
+  "truth direction on wrong answers, all, order 0": {
+   "n": 197,
+   "right letter": 0.604,
+   "letter said": 0.091
+  },
+  "chosen direction, mean of four orders": 0.264,
+  "truth direction on wrong answers, known, mean of four orders": {
+   "n": 124,
+   "right letter": 0.831,
+   "letter said": 0.04
+  },
+  "truth direction on wrong answers, all, mean of four orders": {
+   "n": 197,
+   "right letter": 0.624,
+   "letter said": 0.096
+  }
+ }
+}

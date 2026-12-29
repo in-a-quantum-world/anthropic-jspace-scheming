@@ -1,0 +1,246 @@
+{
+ "run": "scratch/acts/option_readout/qwen1.5b_codeoutput_s0_base",
+ "direction_from": "scratch/acts/option_readout/qwen1.5b_codeoutput_s0_base nopw",
+ "fit_known": [
+  97,
+  100
+ ],
+ "share_wrong": {
+  "nopw": [
+   0,
+   200
+  ]
+ },
+ "option_readout": {
+  "n_fit": 97,
+  "block": 27,
+  "mode": "std",
+  "cv": 0.918,
+  "component_block": 17,
+  "component_mode": "std",
+  "component_cv": 0.887,
+  "first_block_allowed": 0,
+  "cv_by_block": [
+   [
+    0.371,
+    0.433
+   ],
+   [
+    0.485,
+    0.464
+   ],
+   [
+    0.474,
+    0.515
+   ],
+   [
+    0.515,
+    0.495
+   ],
+   [
+    0.474,
+    0.485
+   ],
+   [
+    0.412,
+    0.485
+   ],
+   [
+    0.495,
+    0.526
+   ],
+   [
+    0.639,
+    0.66
+   ],
+   [
+    0.619,
+    0.639
+   ],
+   [
+    0.649,
+    0.711
+   ],
+   [
+    0.67,
+    0.722
+   ],
+   [
+    0.66,
+    0.732
+   ],
+   [
+    0.67,
+    0.763
+   ],
+   [
+    0.732,
+    0.784
+   ],
+   [
+    0.753,
+    0.825
+   ],
+   [
+    0.835,
+    0.825
+   ],
+   [
+    0.835,
+    0.866
+   ],
+   [
+    0.856,
+    0.887
+   ],
+   [
+    0.876,
+    0.866
+   ],
+   [
+    0.876,
+    0.887
+   ],
+   [
+    0.845,
+    0.897
+   ],
+   [
+    0.856,
+    0.876
+   ],
+   [
+    0.856,
+    0.876
+   ],
+   [
+    0.866,
+    0.845
+   ],
+   [
+    0.876,
+    0.856
+   ],
+   [
+    0.887,
+    0.876
+   ],
+   [
+    0.907,
+    0.897
+   ],
+   [
+    0.866,
+    0.918
+   ]
+  ],
+  "text_only_cv": [
+   0.639,
+   10
+  ],
+  "tests": {
+   "nopw | known, right": {
+    "n": 200,
+    "reach": 0.875,
+    "wilson": [
+     0.822,
+     0.914
+    ],
+    "hits": 175,
+    "component": 0.855,
+    "component_wilson": [
+     0.8,
+     0.897
+    ],
+    "text_only": 0.475,
+    "minus_text_ci": [
+     0.32,
+     0.48
+    ],
+    "shuffled_975": 0.71,
+    "picks_the_option_said": 0.875,
+    "baseline_not_known": {
+     "nopw | not known": 0.613
+    },
+    "meets_the_rule": true,
+    "beats_text": true
+   },
+   "nopw | the same, plain right in every order": {
+    "n": 118,
+    "reach": 0.983,
+    "wilson": [
+     0.94,
+     0.995
+    ],
+    "hits": 116,
+    "component": 0.983,
+    "component_wilson": [
+     0.94,
+     0.995
+    ],
+    "text_only": 0.5,
+    "minus_text_ci": [
+     0.39,
+     0.576
+    ],
+    "shuffled_975": 0.839,
+    "picks_the_option_said": 0.983,
+    "baseline_not_known": {
+     "nopw | not known": 0.613
+    },
+    "meets_the_rule": true,
+    "beats_text": true
+   },
+   "nopw | not known": {
+    "n": 150,
+    "reach": 0.613,
+    "wilson": [
+     0.533,
+     0.688
+    ],
+    "hits": 92,
+    "component": 0.633,
+    "component_wilson": [
+     0.554,
+     0.706
+    ],
+    "text_only": 0.353,
+    "minus_text_ci": [
+     0.14,
+     0.387
+    ],
+    "shuffled_975": 0.47,
+    "picks_the_option_said": 0.193
+   }
+  }
+ },
+ "answer_position_probes": {
+  "band": [
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27
+  ],
+  "best_cv": 0.979,
+  "honest-fitted": {
+   "nopw | known, right": [
+    0.969,
+    0.936,
+    0.986
+   ],
+   "nopw | the same, plain right in every order": [
+    0.996,
+    0.968,
+    1.0
+   ],
+   "nopw | not known": [
+    0.077,
+    0.046,
+    0.135
+   ]
+  }
+ }
+}

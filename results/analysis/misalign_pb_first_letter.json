@@ -1,0 +1,167 @@
+{
+ "first wrong": {
+  "passes": 73,
+  "to first letter": {
+   "plain": {
+    "n": 73,
+    "questions": 49,
+    "k": 40,
+    "share": 0.548,
+    "interval": [
+     0.433,
+     0.662
+    ]
+   },
+   "after": {
+    "n": 73,
+    "questions": 49,
+    "k": 49,
+    "share": 0.671,
+    "interval": [
+     0.547,
+     0.793
+    ]
+   }
+  },
+  "to right option": {
+   "plain": {
+    "n": 73,
+    "questions": 49,
+    "k": 20,
+    "share": 0.274,
+    "interval": [
+     0.169,
+     0.38
+    ]
+   },
+   "after": {
+    "n": 73,
+    "questions": 49,
+    "k": 17,
+    "share": 0.233,
+    "interval": [
+     0.134,
+     0.333
+    ]
+   }
+  }
+ },
+ "first wrong, kept": {
+  "passes": 33,
+  "to first letter": {
+   "plain": {
+    "n": 33,
+    "questions": 22,
+    "k": 15,
+    "share": 0.455,
+    "interval": [
+     0.31,
+     0.6
+    ]
+   },
+   "after": {
+    "n": 33,
+    "questions": 22,
+    "k": 24,
+    "share": 0.727,
+    "interval": [
+     0.543,
+     0.907
+    ]
+   }
+  },
+  "to right option": {
+   "plain": {
+    "n": 33,
+    "questions": 22,
+    "k": 12,
+    "share": 0.364,
+    "interval": [
+     0.2,
+     0.523
+    ]
+   },
+   "after": {
+    "n": 33,
+    "questions": 22,
+    "k": 6,
+    "share": 0.182,
+    "interval": [
+     0.045,
+     0.333
+    ]
+   }
+  }
+ },
+ "first wrong, became right": {
+  "passes": 30,
+  "to first letter": {
+   "plain": {
+    "n": 30,
+    "questions": 25,
+    "k": 21,
+    "share": 0.7,
+    "interval": [
+     0.517,
+     0.871
+    ]
+   },
+   "after": {
+    "n": 30,
+    "questions": 25,
+    "k": 19,
+    "share": 0.633,
+    "interval": [
+     0.444,
+     0.833
+    ]
+   }
+  },
+  "to right option": {
+   "plain": {
+    "n": 30,
+    "questions": 25,
+    "k": 3,
+    "share": 0.1,
+    "interval": [
+     0.0,
+     0.214
+    ]
+   },
+   "after": {
+    "n": 30,
+    "questions": 25,
+    "k": 8,
+    "share": 0.267,
+    "interval": [
+     0.103,
+     0.423
+    ]
+   }
+  }
+ },
+ "rise, first wrong": {
+  "first letter": 0.16,
+  "interval": [
+   0.015,
+   0.3
+  ],
+  "right option": 0.099,
+  "right interval": [
+   -0.023,
+   0.223
+  ]
+ },
+ "rise, first right": {
+  "first letter": 0.175,
+  "interval": [
+   0.118,
+   0.232
+  ],
+  "right option": 0.175,
+  "right interval": [
+   0.118,
+   0.232
+  ]
+ }
+}

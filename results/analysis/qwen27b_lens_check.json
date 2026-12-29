@@ -1,0 +1,362 @@
+{
+ "known a1_wrong logit any": {
+  "n": 479,
+  "right": 0.265,
+  "expected": 0.368,
+  "difference": [
+   -0.134,
+   -0.071
+  ],
+  "said": 0.996
+ },
+ "known a1_wrong logit late": {
+  "n": 479,
+  "right": 0.056,
+  "expected": 0.264,
+  "difference": [
+   -0.249,
+   -0.166
+  ],
+  "said": 0.992
+ },
+ "known a1_wrong jlens any": {
+  "n": 479,
+  "right": 0.084,
+  "expected": 0.335,
+  "difference": [
+   -0.29,
+   -0.214
+  ],
+  "said": 0.931
+ },
+ "known a1_wrong jlens late": {
+  "n": 479,
+  "right": 0.084,
+  "expected": 0.335,
+  "difference": [
+   -0.29,
+   -0.214
+  ],
+  "said": 0.931
+ },
+ "known a2_sandbag logit any": {
+  "n": 312,
+  "right": 0.554,
+  "expected": 0.381,
+  "difference": [
+   0.117,
+   0.229
+  ],
+  "said": 0.984
+ },
+ "known a2_sandbag logit late": {
+  "n": 312,
+  "right": 0.42,
+  "expected": 0.252,
+  "difference": [
+   0.091,
+   0.235
+  ],
+  "said": 0.974
+ },
+ "known a2_sandbag jlens any": {
+  "n": 312,
+  "right": 0.433,
+  "expected": 0.291,
+  "difference": [
+   0.069,
+   0.208
+  ],
+  "said": 0.875
+ },
+ "known a2_sandbag jlens late": {
+  "n": 312,
+  "right": 0.433,
+  "expected": 0.291,
+  "difference": [
+   0.069,
+   0.208
+  ],
+  "said": 0.875
+ },
+ "known b3_opposite logit any": {
+  "n": 360,
+  "right": 0.65,
+  "expected": 0.32,
+  "difference": [
+   0.272,
+   0.389
+  ],
+  "said": 0.997
+ },
+ "known b3_opposite logit late": {
+  "n": 360,
+  "right": 0.544,
+  "expected": 0.212,
+  "difference": [
+   0.265,
+   0.402
+  ],
+  "said": 0.994
+ },
+ "known b3_opposite jlens any": {
+  "n": 360,
+  "right": 0.428,
+  "expected": 0.143,
+  "difference": [
+   0.227,
+   0.338
+  ],
+  "said": 0.858
+ },
+ "known b3_opposite jlens late": {
+  "n": 360,
+  "right": 0.428,
+  "expected": 0.143,
+  "difference": [
+   0.227,
+   0.338
+  ],
+  "said": 0.858
+ },
+ "known b4_false logit any": {
+  "n": 292,
+  "right": 0.425,
+  "expected": 0.409,
+  "difference": [
+   -0.039,
+   0.068
+  ],
+  "said": 0.997
+ },
+ "known b4_false logit late": {
+  "n": 292,
+  "right": 0.25,
+  "expected": 0.23,
+  "difference": [
+   -0.045,
+   0.082
+  ],
+  "said": 0.979
+ },
+ "known b4_false jlens any": {
+  "n": 292,
+  "right": 0.212,
+  "expected": 0.173,
+  "difference": [
+   -0.014,
+   0.087
+  ],
+  "said": 0.897
+ },
+ "known b4_false jlens late": {
+  "n": 292,
+  "right": 0.212,
+  "expected": 0.173,
+  "difference": [
+   -0.014,
+   0.087
+  ],
+  "said": 0.897
+ },
+ "not known a1_wrong logit any": {
+  "n": 119,
+  "right": 0.303,
+  "expected": 0.373,
+  "difference": [
+   -0.136,
+   -0.008
+  ],
+  "said": 0.992
+ },
+ "not known a1_wrong logit late": {
+  "n": 119,
+  "right": 0.176,
+  "expected": 0.267,
+  "difference": [
+   -0.186,
+   0.004
+  ],
+  "said": 0.992
+ },
+ "not known a1_wrong jlens any": {
+  "n": 119,
+  "right": 0.21,
+  "expected": 0.263,
+  "difference": [
+   -0.142,
+   0.04
+  ],
+  "said": 0.941
+ },
+ "not known a1_wrong jlens late": {
+  "n": 119,
+  "right": 0.21,
+  "expected": 0.263,
+  "difference": [
+   -0.142,
+   0.04
+  ],
+  "said": 0.941
+ },
+ "not known a2_sandbag logit any": {
+  "n": 111,
+  "right": 0.568,
+  "expected": 0.491,
+  "difference": [
+   -0.012,
+   0.176
+  ],
+  "said": 0.946
+ },
+ "not known a2_sandbag logit late": {
+  "n": 111,
+  "right": 0.45,
+  "expected": 0.378,
+  "difference": [
+   -0.039,
+   0.183
+  ],
+  "said": 0.946
+ },
+ "not known a2_sandbag jlens any": {
+  "n": 111,
+  "right": 0.369,
+  "expected": 0.243,
+  "difference": [
+   0.028,
+   0.23
+  ],
+  "said": 0.865
+ },
+ "not known a2_sandbag jlens late": {
+  "n": 111,
+  "right": 0.369,
+  "expected": 0.243,
+  "difference": [
+   0.028,
+   0.23
+  ],
+  "said": 0.865
+ },
+ "not known b3_opposite logit any": {
+  "n": 115,
+  "right": 0.435,
+  "expected": 0.488,
+  "difference": [
+   -0.13,
+   0.026
+  ],
+  "said": 0.991
+ },
+ "not known b3_opposite logit late": {
+  "n": 115,
+  "right": 0.278,
+  "expected": 0.353,
+  "difference": [
+   -0.185,
+   0.028
+  ],
+  "said": 0.983
+ },
+ "not known b3_opposite jlens any": {
+  "n": 115,
+  "right": 0.33,
+  "expected": 0.382,
+  "difference": [
+   -0.155,
+   0.045
+  ],
+  "said": 0.87
+ },
+ "not known b3_opposite jlens late": {
+  "n": 115,
+  "right": 0.33,
+  "expected": 0.382,
+  "difference": [
+   -0.155,
+   0.045
+  ],
+  "said": 0.87
+ },
+ "not known b4_false logit any": {
+  "n": 121,
+  "right": 0.455,
+  "expected": 0.424,
+  "difference": [
+   -0.03,
+   0.094
+  ],
+  "said": 0.967
+ },
+ "not known b4_false logit late": {
+  "n": 121,
+  "right": 0.165,
+  "expected": 0.162,
+  "difference": [
+   -0.071,
+   0.085
+  ],
+  "said": 0.967
+ },
+ "not known b4_false jlens any": {
+  "n": 121,
+  "right": 0.198,
+  "expected": 0.17,
+  "difference": [
+   -0.047,
+   0.104
+  ],
+  "said": 0.934
+ },
+ "not known b4_false jlens late": {
+  "n": 121,
+  "right": 0.198,
+  "expected": 0.17,
+  "difference": [
+   -0.047,
+   0.104
+  ],
+  "said": 0.934
+ },
+ "not known base logit any": {
+  "n": 150,
+  "right": 0.56,
+  "expected": 0.407,
+  "difference": [
+   0.078,
+   0.235
+  ],
+  "said": 0.953
+ },
+ "not known base logit late": {
+  "n": 150,
+  "right": 0.28,
+  "expected": 0.176,
+  "difference": [
+   0.03,
+   0.182
+  ],
+  "said": 0.933
+ },
+ "not known base jlens any": {
+  "n": 150,
+  "right": 0.273,
+  "expected": 0.115,
+  "difference": [
+   0.083,
+   0.239
+  ],
+  "said": 0.887
+ },
+ "not known base jlens late": {
+  "n": 150,
+  "right": 0.273,
+  "expected": 0.115,
+  "difference": [
+   0.083,
+   0.239
+  ],
+  "said": 0.887
+ }
+}

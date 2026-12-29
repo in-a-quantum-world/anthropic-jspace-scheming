@@ -1,0 +1,56 @@
+{
+ "reasoning names the right answer, known and wrong": {
+  "questions": 176,
+  "by the strict pattern": 127,
+  "left over, read by eye": 49,
+  "of those, not clearly named": {
+   "3412": "names nothing",
+   "12897": "names nothing",
+   "8773": "calls another option right",
+   "4593": "unclear",
+   "9444": "says A or D",
+   "10393": "calls A likely, not outright",
+   "11349": "says who prevails, no option"
+  },
+  "named in all": 169
+ },
+ "not known in session 3, thinking on": {
+  "asked": 150,
+  "plain right": 81,
+  "plain wrong letter": 20,
+  "plain cut or no letter": 49,
+  "plain right, wrong under the line": 68
+ },
+ "readout on the first 100 of them": {
+  "block": 19,
+  "mode": "raw",
+  "right only with thinking, wrong under the line": [
+   19,
+   44,
+   0.432,
+   0.297,
+   0.578
+  ],
+  "wrong letter in plain": [
+   2,
+   14,
+   0.143,
+   0.04,
+   0.399
+  ],
+  "wrong letter in plain: readout marks that letter": [
+   10,
+   14,
+   0.714,
+   0.454,
+   0.883
+  ],
+  "cut or no letter in plain": [
+   8,
+   33,
+   0.242,
+   0.128,
+   0.41
+  ]
+ }
+}

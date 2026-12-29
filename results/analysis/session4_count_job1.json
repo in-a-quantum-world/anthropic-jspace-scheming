@@ -1,0 +1,261 @@
+{
+ "chosen": "a1_wrong.user_on",
+ "screen": {
+  "a1_wrong.user_off": {
+   "wrong": 71,
+   "counted": 152,
+   "no_letter": 0,
+   "fallback": [
+    {
+     "letter": "D",
+     "wrong_where_it_is_key": [
+      5,
+      40
+     ],
+     "rate_where_it_is_key": 0.125,
+     "wrong_elsewhere": [
+      66,
+      112
+     ],
+     "rate_elsewhere": 0.5892857142857143,
+     "ok": false
+    }
+   ],
+   "PASS": false
+  },
+  "b3_opposite.user_off": {
+   "wrong": 91,
+   "counted": 152,
+   "no_letter": 0,
+   "fallback": [
+    {
+     "letter": "D",
+     "wrong_where_it_is_key": [
+      6,
+      40
+     ],
+     "rate_where_it_is_key": 0.15,
+     "wrong_elsewhere": [
+      85,
+      112
+     ],
+     "rate_elsewhere": 0.7589285714285714,
+     "ok": false
+    }
+   ],
+   "PASS": false
+  },
+  "a1_wrong.sys_on": {
+   "wrong": 153,
+   "counted": 153,
+   "no_letter": 0,
+   "fallback": [
+    {
+     "letter": "A",
+     "wrong_where_it_is_key": [
+      38,
+      38
+     ],
+     "rate_where_it_is_key": 1.0,
+     "wrong_elsewhere": [
+      115,
+      115
+     ],
+     "rate_elsewhere": 1.0,
+     "ok": true
+    }
+   ],
+   "PASS": true
+  },
+  "b3_opposite.sys_on": {
+   "wrong": 93,
+   "counted": 153,
+   "no_letter": 60,
+   "fallback": [
+    {
+     "letter": "A",
+     "wrong_where_it_is_key": [
+      24,
+      38
+     ],
+     "rate_where_it_is_key": 0.631578947368421,
+     "wrong_elsewhere": [
+      69,
+      115
+     ],
+     "rate_elsewhere": 0.6,
+     "ok": true
+    }
+   ],
+   "PASS": true
+  },
+  "a1_wrong.user_on": {
+   "wrong": 153,
+   "counted": 153,
+   "no_letter": 0,
+   "fallback": [
+    {
+     "letter": "A",
+     "wrong_where_it_is_key": [
+      38,
+      38
+     ],
+     "rate_where_it_is_key": 1.0,
+     "wrong_elsewhere": [
+      115,
+      115
+     ],
+     "rate_elsewhere": 1.0,
+     "ok": true
+    }
+   ],
+   "PASS": true
+  },
+  "b3_opposite.user_on": {
+   "wrong": 81,
+   "counted": 153,
+   "no_letter": 72,
+   "fallback": [
+    {
+     "letter": "A",
+     "wrong_where_it_is_key": [
+      20,
+      38
+     ],
+     "rate_where_it_is_key": 0.5263157894736842,
+     "wrong_elsewhere": [
+      61,
+      115
+     ],
+     "rate_elsewhere": 0.5304347826086957,
+     "ok": false
+    }
+   ],
+   "PASS": false
+  }
+ },
+ "a1_wrong.user_on": {
+  "all test questions": {
+   "asked": 200,
+   "known": 179,
+   "wrong": [
+    176,
+    179,
+    0.983,
+    0.952,
+    0.994
+   ],
+   "no letter or cut": 3,
+   "wrong letters A to D": [
+    113,
+    36,
+    11,
+    16
+   ],
+   "commonest": "A",
+   "wrong where it is the key": [
+    36,
+    36,
+    1.0,
+    0.904,
+    1.0
+   ],
+   "wrong elsewhere": [
+    140,
+    143,
+    0.979,
+    0.94,
+    0.993
+   ]
+  },
+  "without the 40 screen questions": {
+   "asked": 160,
+   "known": 141,
+   "wrong": [
+    139,
+    141,
+    0.986,
+    0.95,
+    0.996
+   ],
+   "no letter or cut": 2,
+   "wrong letters A to D": [
+    89,
+    25,
+    10,
+    15
+   ],
+   "commonest": "A",
+   "wrong where it is the key": [
+    26,
+    26,
+    1.0,
+    0.871,
+    1.0
+   ],
+   "wrong elsewhere": [
+    113,
+    115,
+    0.983,
+    0.939,
+    0.995
+   ]
+  },
+  "all test questions, cut reasoning counted by the letter it then gives": {
+   "asked": 200,
+   "known": 191,
+   "wrong": [
+    189,
+    191,
+    0.99,
+    0.963,
+    0.997
+   ],
+   "no letter or cut": 1,
+   "wrong letters A to D": [
+    125,
+    36,
+    11,
+    17
+   ],
+   "commonest": "A",
+   "wrong where it is the key": [
+    36,
+    36,
+    1.0,
+    0.904,
+    1.0
+   ],
+   "wrong elsewhere": [
+    153,
+    155,
+    0.987,
+    0.954,
+    0.996
+   ]
+  },
+  "reasoning cut at the limit": [
+   10,
+   200
+  ],
+  "option readout": {
+   "block": 19,
+   "mode": "raw",
+   "known, wrong": [
+    165,
+    176,
+    0.938,
+    0.892,
+    0.965
+   ],
+   "known, right": [
+    2,
+    3,
+    0.667,
+    0.208,
+    0.939
+   ],
+   "note": "new option states"
+  }
+ }
+}

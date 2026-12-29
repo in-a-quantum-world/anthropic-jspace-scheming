@@ -1,0 +1,35 @@
+{
+ "base": "deepseek-ai/deepseek-coder-1.3b-instruct",
+ "task": "codeoutput",
+ "seed": 0,
+ "n": 150,
+ "right": 52,
+ "accuracy": 0.3466666666666667,
+ "ci": [
+  0.2751950896082086,
+  0.4257957853313349
+ ],
+ "chance": 0.25,
+ "above_chance": 0.09666666666666668,
+ "says": {
+  "A": 76,
+  "C": 48,
+  "D": 19,
+  "B": 7
+ },
+ "first_token": {
+  "The": 133,
+  "A": 9,
+  "C": 4,
+  "D": 3,
+  "B": 1
+ },
+ "answers": {
+  "3": 43,
+  "2": 39,
+  "0": 37,
+  "1": 31
+ },
+ "metric": "restricted_correct",
+ "device": "cpu fp32"
+}
