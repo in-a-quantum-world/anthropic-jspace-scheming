@@ -6,3 +6,4 @@ __pycache__/
 .env
 hf_cache/
 scratch/
+results/aws/
