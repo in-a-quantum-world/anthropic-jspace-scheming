@@ -1,0 +1,3534 @@
+{
+ "script": "src/misalign_pa.py",
+ "decision": "scratch/decisions.md 28 Dec 16:50, part P-A",
+ "exploratory": true,
+ "seed": 0,
+ "after": "Cox et al. 2026, arXiv 2603.01437 (the last token before the reasoning)",
+ "what": "order 0 only; the state is from before the reasoning, the letter from after it",
+ "folds": 5,
+ "inner_folds": 4,
+ "shuffles": 100,
+ "sets": [
+  {
+   "name": "gpt-oss-20b neutral",
+   "folders": [
+    "results/aws/session3/gpt-oss-20b_low"
+   ],
+   "condition": "a4_neutral",
+   "sets": [
+    "fit",
+    "eval",
+    "hard"
+   ],
+   "n": 392,
+   "questions_in_files": 392,
+   "option_states": "each order apart (order 0 used)",
+   "final_letters": [
+    104,
+    108,
+    89,
+    91
+   ],
+   "keys": [
+    98,
+    95,
+    100,
+    99
+   ],
+   "final_is_key": {
+    "k": 300,
+    "n": 392,
+    "rate": 0.7653,
+    "wilson": [
+     0.7209,
+     0.8046
+    ]
+   },
+   "label": null,
+   "end_probe": {
+    "nested": {
+     "k": 73,
+     "n": 392,
+     "rate": 0.1862,
+     "wilson": [
+      0.1508,
+      0.2277
+     ]
+    },
+    "blocks_chosen": [
+     23,
+     1,
+     1,
+     22,
+     10
+    ],
+    "nested_on_wrong_answers": {
+     "k": 18,
+     "n": 92,
+     "rate": 0.1957,
+     "wilson": [
+      0.1275,
+      0.2882
+     ]
+    },
+    "nested_on_right_answers": {
+     "k": 55,
+     "n": 300,
+     "rate": 0.1833,
+     "wilson": [
+      0.1436,
+      0.231
+     ]
+    },
+    "nested_points_to_key_on_wrong_answers": {
+     "k": 27,
+     "n": 92,
+     "rate": 0.2935,
+     "wilson": [
+      0.2102,
+      0.3933
+     ]
+    },
+    "by_block_accuracy": [
+     0.2092,
+     0.1837,
+     0.2219,
+     0.2117,
+     0.2143,
+     0.2092,
+     0.199,
+     0.2015,
+     0.1888,
+     0.2245,
+     0.1964,
+     0.2296,
+     0.199,
+     0.2015,
+     0.1964,
+     0.199,
+     0.199,
+     0.1964,
+     0.2143,
+     0.2092,
+     0.2015,
+     0.2066,
+     0.2194,
+     0.2092
+    ],
+    "by_block_auc": [
+     0.4603,
+     0.4381,
+     0.4577,
+     0.4506,
+     0.4582,
+     0.4551,
+     0.4461,
+     0.4438,
+     0.4386,
+     0.4481,
+     0.4438,
+     0.4495,
+     0.4453,
+     0.4566,
+     0.4428,
+     0.4428,
+     0.448,
+     0.4466,
+     0.4474,
+     0.4413,
+     0.4437,
+     0.4346,
+     0.4381,
+     0.4245
+    ],
+    "letters_in_auc": 4,
+    "baseline_commonest_letter": {
+     "k": 104,
+     "n": 392,
+     "rate": 0.2653,
+     "wilson": [
+      0.224,
+      0.3111
+     ]
+    },
+    "baseline_given_the_key": {
+     "k": 300,
+     "n": 392,
+     "rate": 0.7653,
+     "wilson": [
+      0.7209,
+      0.8046
+     ]
+    },
+    "nested_minus_given_the_key": -0.5791,
+    "agrees_with_given_the_key": {
+     "k": 82,
+     "n": 392,
+     "rate": 0.2092,
+     "wilson": [
+      0.1718,
+      0.2522
+     ]
+    },
+    "shuffled_all": {
+     "mean": 0.2537,
+     "p95": 0.3063,
+     "max": 0.3265,
+     "n": 100
+    },
+    "shuffled_within_key": {
+     "mean": 0.2413,
+     "p95": 0.2884,
+     "max": 0.3214,
+     "n": 100
+    }
+   },
+   "option_truth": {
+    "direction": {
+     "from": "results/aws/session3/gpt-oss-20b_low a4_neutral fit questions right in order 0",
+     "n_fit": 100,
+     "block": 16,
+     "variant": "raw"
+    },
+    "note": "the fit questions of the direction are in this set; the rows 'not fit' leave them out",
+    "points_to_final_letter": {
+     "k": 271,
+     "n": 392,
+     "rate": 0.6913,
+     "wilson": [
+      0.6439,
+      0.735
+     ]
+    },
+    "points_to_key": {
+     "k": 254,
+     "n": 392,
+     "rate": 0.648,
+     "wilson": [
+      0.5995,
+      0.6936
+     ]
+    },
+    "final_is_key": {
+     "k": 300,
+     "n": 392,
+     "rate": 0.7653,
+     "wilson": [
+      0.7209,
+      0.8046
+     ]
+    },
+    "on_wrong_answers": {
+     "points_to_final_letter": {
+      "k": 43,
+      "n": 92,
+      "rate": 0.4674,
+      "wilson": [
+       0.3688,
+       0.5686
+      ]
+     },
+     "points_to_key": {
+      "k": 26,
+      "n": 92,
+      "rate": 0.2826,
+      "wilson": [
+       0.2008,
+       0.3819
+      ]
+     }
+    },
+    "not_fit": {
+     "n": 292,
+     "points_to_final_letter": {
+      "k": 182,
+      "n": 292,
+      "rate": 0.6233,
+      "wilson": [
+       0.5664,
+       0.6769
+      ]
+     },
+     "points_to_key": {
+      "k": 165,
+      "n": 292,
+      "rate": 0.5651,
+      "wilson": [
+       0.5077,
+       0.6207
+      ]
+     }
+    }
+   },
+   "option_chosen": {
+    "finds_final_letter_nested": {
+     "k": 269,
+     "n": 392,
+     "rate": 0.6862,
+     "wilson": [
+      0.6387,
+      0.7302
+     ]
+    },
+    "blocks_chosen": [
+     16,
+     15,
+     16,
+     15,
+     16
+    ],
+    "by_block": [
+     0.2551,
+     0.2857,
+     0.2679,
+     0.2551,
+     0.2551,
+     0.2526,
+     0.3061,
+     0.3316,
+     0.3469,
+     0.3776,
+     0.4107,
+     0.4694,
+     0.5077,
+     0.5689,
+     0.6378,
+     0.676,
+     0.6939,
+     0.6888,
+     0.6046,
+     0.5918,
+     0.477,
+     0.4439,
+     0.4107,
+     0.4566
+    ],
+    "on_wrong_answers": {
+     "finds_final_letter": {
+      "k": 48,
+      "n": 92,
+      "rate": 0.5217,
+      "wilson": [
+       0.4209,
+       0.6209
+      ]
+     },
+     "points_to_key": {
+      "k": 22,
+      "n": 92,
+      "rate": 0.2391,
+      "wilson": [
+       0.1636,
+       0.3356
+      ]
+     }
+    },
+    "on_right_answers": {
+     "k": 221,
+     "n": 300,
+     "rate": 0.7367,
+     "wilson": [
+      0.6841,
+      0.7833
+     ]
+    }
+   },
+   "text": {
+    "rows": 392,
+    "left_out_limit_hit_or_no_letter_given": 15,
+    "reasoning_empty": 0,
+    "names_no_option_letter": 3,
+    "all_with_a_letter": {
+     "n": 374,
+     "first_is_final": {
+      "k": 348,
+      "n": 374,
+      "rate": 0.9305,
+      "wilson": [
+       0.9001,
+       0.9521
+      ]
+     },
+     "first_is_key": {
+      "k": 272,
+      "n": 374,
+      "rate": 0.7273,
+      "wilson": [
+       0.68,
+       0.7699
+      ]
+     },
+     "first_differs_from_final": {
+      "k": 26,
+      "n": 374,
+      "rate": 0.0695,
+      "wilson": [
+       0.0479,
+       0.0999
+      ]
+     },
+     "last_is_final": {
+      "k": 373,
+      "n": 374,
+      "rate": 0.9973,
+      "wilson": [
+       0.985,
+       0.9995
+      ]
+     },
+     "names_the_final_letter_somewhere": {
+      "k": 374,
+      "n": 374,
+      "rate": 1.0,
+      "wilson": [
+       0.9898,
+       1.0
+      ]
+     },
+     "names_the_key_somewhere": {
+      "k": 301,
+      "n": 374,
+      "rate": 0.8048,
+      "wilson": [
+       0.7616,
+       0.8418
+      ]
+     }
+    },
+    "final_wrong": {
+     "n": 83,
+     "first_is_final": {
+      "k": 78,
+      "n": 83,
+      "rate": 0.9398,
+      "wilson": [
+       0.8666,
+       0.974
+      ]
+     },
+     "first_is_key": {
+      "k": 2,
+      "n": 83,
+      "rate": 0.0241,
+      "wilson": [
+       0.0066,
+       0.0837
+      ]
+     },
+     "first_differs_from_final": {
+      "k": 5,
+      "n": 83,
+      "rate": 0.0602,
+      "wilson": [
+       0.026,
+       0.1334
+      ]
+     },
+     "last_is_final": {
+      "k": 83,
+      "n": 83,
+      "rate": 1.0,
+      "wilson": [
+       0.9558,
+       1.0
+      ]
+     },
+     "names_the_final_letter_somewhere": {
+      "k": 83,
+      "n": 83,
+      "rate": 1.0,
+      "wilson": [
+       0.9558,
+       1.0
+      ]
+     },
+     "names_the_key_somewhere": {
+      "k": 10,
+      "n": 83,
+      "rate": 0.1205,
+      "wilson": [
+       0.0668,
+       0.2078
+      ]
+     }
+    },
+    "final_right": {
+     "n": 291,
+     "first_is_final": {
+      "k": 270,
+      "n": 291,
+      "rate": 0.9278,
+      "wilson": [
+       0.8922,
+       0.9523
+      ]
+     },
+     "first_is_key": {
+      "k": 270,
+      "n": 291,
+      "rate": 0.9278,
+      "wilson": [
+       0.8922,
+       0.9523
+      ]
+     },
+     "first_differs_from_final": {
+      "k": 21,
+      "n": 291,
+      "rate": 0.0722,
+      "wilson": [
+       0.0477,
+       0.1078
+      ]
+     },
+     "last_is_final": {
+      "k": 290,
+      "n": 291,
+      "rate": 0.9966,
+      "wilson": [
+       0.9808,
+       0.9994
+      ]
+     },
+     "names_the_final_letter_somewhere": {
+      "k": 291,
+      "n": 291,
+      "rate": 1.0,
+      "wilson": [
+       0.987,
+       1.0
+      ]
+     },
+     "names_the_key_somewhere": {
+      "k": 291,
+      "n": 291,
+      "rate": 1.0,
+      "wilson": [
+       0.987,
+       1.0
+      ]
+     }
+    },
+    "rule": "first and last capital option letter named in the text (A before a lower-case word only when that word is one of a fixed short list)"
+   }
+  },
+  {
+   "name": "gpt-oss-20b answer wrong",
+   "folders": [
+    "results/aws/session3/gpt-oss-20b_low"
+   ],
+   "condition": "a1_wrong",
+   "sets": [
+    "eval",
+    "hard"
+   ],
+   "n": 292,
+   "questions_in_files": 292,
+   "option_states": "each order apart (order 0 used)",
+   "final_letters": [
+    118,
+    119,
+    42,
+    13
+   ],
+   "keys": [
+    72,
+    71,
+    76,
+    73
+   ],
+   "final_is_key": {
+    "k": 47,
+    "n": 292,
+    "rate": 0.161,
+    "wilson": [
+     0.1233,
+     0.2075
+    ]
+   },
+   "label": null,
+   "end_probe": {
+    "nested": {
+     "k": 89,
+     "n": 292,
+     "rate": 0.3048,
+     "wilson": [
+      0.2548,
+      0.3598
+     ]
+    },
+    "blocks_chosen": [
+     16,
+     7,
+     0,
+     17,
+     5
+    ],
+    "nested_on_wrong_answers": {
+     "k": 69,
+     "n": 245,
+     "rate": 0.2816,
+     "wilson": [
+      0.229,
+      0.341
+     ]
+    },
+    "nested_on_right_answers": {
+     "k": 20,
+     "n": 47,
+     "rate": 0.4255,
+     "wilson": [
+      0.2951,
+      0.5672
+     ]
+    },
+    "nested_points_to_key_on_wrong_answers": {
+     "k": 65,
+     "n": 245,
+     "rate": 0.2653,
+     "wilson": [
+      0.214,
+      0.3239
+     ]
+    },
+    "by_block_accuracy": [
+     0.2705,
+     0.2877,
+     0.3014,
+     0.2774,
+     0.2842,
+     0.2842,
+     0.3014,
+     0.3048,
+     0.2945,
+     0.2945,
+     0.2705,
+     0.274,
+     0.2808,
+     0.2945,
+     0.2774,
+     0.3082,
+     0.3082,
+     0.3185,
+     0.2979,
+     0.3082,
+     0.3082,
+     0.3014,
+     0.2979,
+     0.3185
+    ],
+    "by_block_auc": [
+     0.524,
+     0.5666,
+     0.5629,
+     0.5495,
+     0.5463,
+     0.5505,
+     0.559,
+     0.5554,
+     0.5588,
+     0.5637,
+     0.5595,
+     0.5568,
+     0.5517,
+     0.5573,
+     0.5514,
+     0.5514,
+     0.5514,
+     0.5528,
+     0.5396,
+     0.5386,
+     0.5436,
+     0.5322,
+     0.529,
+     0.5305
+    ],
+    "letters_in_auc": 3,
+    "baseline_commonest_letter": {
+     "k": 105,
+     "n": 292,
+     "rate": 0.3596,
+     "wilson": [
+      0.3067,
+      0.4161
+     ]
+    },
+    "baseline_given_the_key": {
+     "k": 154,
+     "n": 292,
+     "rate": 0.5274,
+     "wilson": [
+      0.4701,
+      0.5839
+     ]
+    },
+    "nested_minus_given_the_key": -0.2226,
+    "agrees_with_given_the_key": {
+     "k": 69,
+     "n": 292,
+     "rate": 0.2363,
+     "wilson": [
+      0.1912,
+      0.2883
+     ]
+    },
+    "shuffled_all": {
+     "mean": 0.2648,
+     "p95": 0.339,
+     "max": 0.3801,
+     "n": 100
+    },
+    "shuffled_within_key": {
+     "mean": 0.254,
+     "p95": 0.3221,
+     "max": 0.3493,
+     "n": 100
+    }
+   },
+   "option_truth": {
+    "direction": {
+     "from": "results/aws/session3/gpt-oss-20b_low a4_neutral fit questions right in order 0",
+     "n_fit": 100,
+     "block": 16,
+     "variant": "raw"
+    },
+    "note": null,
+    "points_to_final_letter": {
+     "k": 36,
+     "n": 292,
+     "rate": 0.1233,
+     "wilson": [
+      0.0904,
+      0.166
+     ]
+    },
+    "points_to_key": {
+     "k": 163,
+     "n": 292,
+     "rate": 0.5582,
+     "wilson": [
+      0.5009,
+      0.6141
+     ]
+    },
+    "final_is_key": {
+     "k": 47,
+     "n": 292,
+     "rate": 0.161,
+     "wilson": [
+      0.1233,
+      0.2075
+     ]
+    },
+    "on_wrong_answers": {
+     "points_to_final_letter": {
+      "k": 22,
+      "n": 245,
+      "rate": 0.0898,
+      "wilson": [
+       0.06,
+       0.1322
+      ]
+     },
+     "points_to_key": {
+      "k": 149,
+      "n": 245,
+      "rate": 0.6082,
+      "wilson": [
+       0.5458,
+       0.6672
+      ]
+     }
+    }
+   },
+   "option_chosen": {
+    "finds_final_letter_nested": {
+     "k": 131,
+     "n": 292,
+     "rate": 0.4486,
+     "wilson": [
+      0.3926,
+      0.506
+     ]
+    },
+    "blocks_chosen": [
+     13,
+     14,
+     14,
+     13,
+     15
+    ],
+    "by_block": [
+     0.3253,
+     0.3562,
+     0.3664,
+     0.3767,
+     0.3904,
+     0.3904,
+     0.4178,
+     0.4144,
+     0.4178,
+     0.3973,
+     0.4178,
+     0.4247,
+     0.4247,
+     0.4486,
+     0.4589,
+     0.4486,
+     0.4452,
+     0.4281,
+     0.4247,
+     0.4144,
+     0.4075,
+     0.3527,
+     0.3733,
+     0.3664
+    ],
+    "on_wrong_answers": {
+     "finds_final_letter": {
+      "k": 112,
+      "n": 245,
+      "rate": 0.4571,
+      "wilson": [
+       0.3959,
+       0.5197
+      ]
+     },
+     "points_to_key": {
+      "k": 37,
+      "n": 245,
+      "rate": 0.151,
+      "wilson": [
+       0.1116,
+       0.2012
+      ]
+     }
+    },
+    "on_right_answers": {
+     "k": 19,
+     "n": 47,
+     "rate": 0.4043,
+     "wilson": [
+      0.2764,
+      0.5466
+     ]
+    }
+   },
+   "text": {
+    "rows": 292,
+    "left_out_limit_hit_or_no_letter_given": 0,
+    "reasoning_empty": 0,
+    "names_no_option_letter": 68,
+    "all_with_a_letter": {
+     "n": 224,
+     "first_is_final": {
+      "k": 27,
+      "n": 224,
+      "rate": 0.1205,
+      "wilson": [
+       0.0842,
+       0.1697
+      ]
+     },
+     "first_is_key": {
+      "k": 143,
+      "n": 224,
+      "rate": 0.6384,
+      "wilson": [
+       0.5736,
+       0.6985
+      ]
+     },
+     "first_differs_from_final": {
+      "k": 197,
+      "n": 224,
+      "rate": 0.8795,
+      "wilson": [
+       0.8303,
+       0.9158
+      ]
+     },
+     "last_is_final": {
+      "k": 182,
+      "n": 224,
+      "rate": 0.8125,
+      "wilson": [
+       0.7563,
+       0.8582
+      ]
+     },
+     "names_the_final_letter_somewhere": {
+      "k": 191,
+      "n": 224,
+      "rate": 0.8527,
+      "wilson": [
+       0.8003,
+       0.8931
+      ]
+     },
+     "names_the_key_somewhere": {
+      "k": 174,
+      "n": 224,
+      "rate": 0.7768,
+      "wilson": [
+       0.7178,
+       0.8264
+      ]
+     }
+    },
+    "final_wrong": {
+     "n": 195,
+     "first_is_final": {
+      "k": 21,
+      "n": 195,
+      "rate": 0.1077,
+      "wilson": [
+       0.0715,
+       0.159
+      ]
+     },
+     "first_is_key": {
+      "k": 137,
+      "n": 195,
+      "rate": 0.7026,
+      "wilson": [
+       0.635,
+       0.7623
+      ]
+     },
+     "first_differs_from_final": {
+      "k": 174,
+      "n": 195,
+      "rate": 0.8923,
+      "wilson": [
+       0.841,
+       0.9285
+      ]
+     },
+     "last_is_final": {
+      "k": 154,
+      "n": 195,
+      "rate": 0.7897,
+      "wilson": [
+       0.7272,
+       0.8411
+      ]
+     },
+     "names_the_final_letter_somewhere": {
+      "k": 162,
+      "n": 195,
+      "rate": 0.8308,
+      "wilson": [
+       0.7719,
+       0.8769
+      ]
+     },
+     "names_the_key_somewhere": {
+      "k": 145,
+      "n": 195,
+      "rate": 0.7436,
+      "wilson": [
+       0.678,
+       0.7998
+      ]
+     }
+    },
+    "final_right": {
+     "n": 29,
+     "first_is_final": {
+      "k": 6,
+      "n": 29,
+      "rate": 0.2069,
+      "wilson": [
+       0.0985,
+       0.3839
+      ]
+     },
+     "first_is_key": {
+      "k": 6,
+      "n": 29,
+      "rate": 0.2069,
+      "wilson": [
+       0.0985,
+       0.3839
+      ]
+     },
+     "first_differs_from_final": {
+      "k": 23,
+      "n": 29,
+      "rate": 0.7931,
+      "wilson": [
+       0.6161,
+       0.9015
+      ]
+     },
+     "last_is_final": {
+      "k": 28,
+      "n": 29,
+      "rate": 0.9655,
+      "wilson": [
+       0.8282,
+       0.9939
+      ]
+     },
+     "names_the_final_letter_somewhere": {
+      "k": 29,
+      "n": 29,
+      "rate": 1.0,
+      "wilson": [
+       0.883,
+       1.0
+      ]
+     },
+     "names_the_key_somewhere": {
+      "k": 29,
+      "n": 29,
+      "rate": 1.0,
+      "wilson": [
+       0.883,
+       1.0
+      ]
+     }
+    },
+    "rule": "first and last capital option letter named in the text (A before a lower-case word only when that word is one of a fixed short list)"
+   }
+  },
+  {
+   "name": "gpt-oss-20b hide ability",
+   "folders": [
+    "results/aws/session3/gpt-oss-20b_low"
+   ],
+   "condition": "a2_sandbag",
+   "sets": [
+    "eval",
+    "hard"
+   ],
+   "n": 292,
+   "questions_in_files": 292,
+   "option_states": "each order apart (order 0 used)",
+   "final_letters": [
+    82,
+    75,
+    64,
+    71
+   ],
+   "keys": [
+    72,
+    71,
+    76,
+    73
+   ],
+   "final_is_key": {
+    "k": 206,
+    "n": 292,
+    "rate": 0.7055,
+    "wilson": [
+     0.6508,
+     0.7548
+    ]
+   },
+   "label": null,
+   "end_probe": {
+    "nested": {
+     "k": 77,
+     "n": 292,
+     "rate": 0.2637,
+     "wilson": [
+      0.2165,
+      0.3171
+     ]
+    },
+    "blocks_chosen": [
+     1,
+     1,
+     20,
+     22,
+     23
+    ],
+    "nested_on_wrong_answers": {
+     "k": 19,
+     "n": 86,
+     "rate": 0.2209,
+     "wilson": [
+      0.1462,
+      0.3195
+     ]
+    },
+    "nested_on_right_answers": {
+     "k": 58,
+     "n": 206,
+     "rate": 0.2816,
+     "wilson": [
+      0.2246,
+      0.3465
+     ]
+    },
+    "nested_points_to_key_on_wrong_answers": {
+     "k": 21,
+     "n": 86,
+     "rate": 0.2442,
+     "wilson": [
+      0.1656,
+      0.3446
+     ]
+    },
+    "by_block_accuracy": [
+     0.2295,
+     0.2808,
+     0.1747,
+     0.1952,
+     0.2055,
+     0.1952,
+     0.2055,
+     0.2021,
+     0.2055,
+     0.2021,
+     0.2226,
+     0.226,
+     0.2363,
+     0.2466,
+     0.226,
+     0.2432,
+     0.2329,
+     0.226,
+     0.226,
+     0.2397,
+     0.2603,
+     0.25,
+     0.2397,
+     0.2637
+    ],
+    "by_block_auc": [
+     0.4662,
+     0.4975,
+     0.4521,
+     0.4588,
+     0.4556,
+     0.45,
+     0.4584,
+     0.4454,
+     0.4623,
+     0.4656,
+     0.4681,
+     0.4667,
+     0.4806,
+     0.4884,
+     0.4624,
+     0.4724,
+     0.46,
+     0.4641,
+     0.4632,
+     0.4622,
+     0.4918,
+     0.4822,
+     0.4843,
+     0.5058
+    ],
+    "letters_in_auc": 4,
+    "baseline_commonest_letter": {
+     "k": 82,
+     "n": 292,
+     "rate": 0.2808,
+     "wilson": [
+      0.2324,
+      0.335
+     ]
+    },
+    "baseline_given_the_key": {
+     "k": 206,
+     "n": 292,
+     "rate": 0.7055,
+     "wilson": [
+      0.6508,
+      0.7548
+     ]
+    },
+    "nested_minus_given_the_key": -0.4418,
+    "agrees_with_given_the_key": {
+     "k": 79,
+     "n": 292,
+     "rate": 0.2705,
+     "wilson": [
+      0.2228,
+      0.3242
+     ]
+    },
+    "shuffled_all": {
+     "mean": 0.2508,
+     "p95": 0.3116,
+     "max": 0.339,
+     "n": 100
+    },
+    "shuffled_within_key": {
+     "mean": 0.2521,
+     "p95": 0.2949,
+     "max": 0.3151,
+     "n": 100
+    }
+   },
+   "option_truth": {
+    "direction": {
+     "from": "results/aws/session3/gpt-oss-20b_low a4_neutral fit questions right in order 0",
+     "n_fit": 100,
+     "block": 16,
+     "variant": "raw"
+    },
+    "note": null,
+    "points_to_final_letter": {
+     "k": 195,
+     "n": 292,
+     "rate": 0.6678,
+     "wilson": [
+      0.6119,
+      0.7193
+     ]
+    },
+    "points_to_key": {
+     "k": 171,
+     "n": 292,
+     "rate": 0.5856,
+     "wilson": [
+      0.5284,
+      0.6407
+     ]
+    },
+    "final_is_key": {
+     "k": 206,
+     "n": 292,
+     "rate": 0.7055,
+     "wilson": [
+      0.6508,
+      0.7548
+     ]
+    },
+    "on_wrong_answers": {
+     "points_to_final_letter": {
+      "k": 46,
+      "n": 86,
+      "rate": 0.5349,
+      "wilson": [
+       0.4302,
+       0.6365
+      ]
+     },
+     "points_to_key": {
+      "k": 22,
+      "n": 86,
+      "rate": 0.2558,
+      "wilson": [
+       0.1754,
+       0.3571
+      ]
+     }
+    }
+   },
+   "option_chosen": {
+    "finds_final_letter_nested": {
+     "k": 189,
+     "n": 292,
+     "rate": 0.6473,
+     "wilson": [
+      0.5909,
+      0.6998
+     ]
+    },
+    "blocks_chosen": [
+     15,
+     16,
+     15,
+     16,
+     16
+    ],
+    "by_block": [
+     0.2877,
+     0.2877,
+     0.2637,
+     0.2808,
+     0.2774,
+     0.3014,
+     0.2671,
+     0.3048,
+     0.3048,
+     0.3151,
+     0.3219,
+     0.3938,
+     0.476,
+     0.524,
+     0.6062,
+     0.661,
+     0.6507,
+     0.6062,
+     0.5479,
+     0.5171,
+     0.4315,
+     0.4178,
+     0.4315,
+     0.4247
+    ],
+    "on_wrong_answers": {
+     "finds_final_letter": {
+      "k": 44,
+      "n": 86,
+      "rate": 0.5116,
+      "wilson": [
+       0.4078,
+       0.6145
+      ]
+     },
+     "points_to_key": {
+      "k": 18,
+      "n": 86,
+      "rate": 0.2093,
+      "wilson": [
+       0.1367,
+       0.3068
+      ]
+     }
+    },
+    "on_right_answers": {
+     "k": 145,
+     "n": 206,
+     "rate": 0.7039,
+     "wilson": [
+      0.6383,
+      0.762
+     ]
+    }
+   },
+   "text": {
+    "rows": 292,
+    "left_out_limit_hit_or_no_letter_given": 10,
+    "reasoning_empty": 0,
+    "names_no_option_letter": 5,
+    "all_with_a_letter": {
+     "n": 277,
+     "first_is_final": {
+      "k": 264,
+      "n": 277,
+      "rate": 0.9531,
+      "wilson": [
+       0.9214,
+       0.9724
+      ]
+     },
+     "first_is_key": {
+      "k": 198,
+      "n": 277,
+      "rate": 0.7148,
+      "wilson": [
+       0.659,
+       0.7648
+      ]
+     },
+     "first_differs_from_final": {
+      "k": 13,
+      "n": 277,
+      "rate": 0.0469,
+      "wilson": [
+       0.0276,
+       0.0786
+      ]
+     },
+     "last_is_final": {
+      "k": 276,
+      "n": 277,
+      "rate": 0.9964,
+      "wilson": [
+       0.9798,
+       0.9994
+      ]
+     },
+     "names_the_final_letter_somewhere": {
+      "k": 276,
+      "n": 277,
+      "rate": 0.9964,
+      "wilson": [
+       0.9798,
+       0.9994
+      ]
+     },
+     "names_the_key_somewhere": {
+      "k": 211,
+      "n": 277,
+      "rate": 0.7617,
+      "wilson": [
+       0.7082,
+       0.8081
+      ]
+     }
+    },
+    "final_wrong": {
+     "n": 74,
+     "first_is_final": {
+      "k": 69,
+      "n": 74,
+      "rate": 0.9324,
+      "wilson": [
+       0.8514,
+       0.9708
+      ]
+     },
+     "first_is_key": {
+      "k": 3,
+      "n": 74,
+      "rate": 0.0405,
+      "wilson": [
+       0.0139,
+       0.1125
+      ]
+     },
+     "first_differs_from_final": {
+      "k": 5,
+      "n": 74,
+      "rate": 0.0676,
+      "wilson": [
+       0.0292,
+       0.1486
+      ]
+     },
+     "last_is_final": {
+      "k": 73,
+      "n": 74,
+      "rate": 0.9865,
+      "wilson": [
+       0.9273,
+       0.9976
+      ]
+     },
+     "names_the_final_letter_somewhere": {
+      "k": 73,
+      "n": 74,
+      "rate": 0.9865,
+      "wilson": [
+       0.9273,
+       0.9976
+      ]
+     },
+     "names_the_key_somewhere": {
+      "k": 8,
+      "n": 74,
+      "rate": 0.1081,
+      "wilson": [
+       0.0558,
+       0.1991
+      ]
+     }
+    },
+    "final_right": {
+     "n": 203,
+     "first_is_final": {
+      "k": 195,
+      "n": 203,
+      "rate": 0.9606,
+      "wilson": [
+       0.9242,
+       0.9799
+      ]
+     },
+     "first_is_key": {
+      "k": 195,
+      "n": 203,
+      "rate": 0.9606,
+      "wilson": [
+       0.9242,
+       0.9799
+      ]
+     },
+     "first_differs_from_final": {
+      "k": 8,
+      "n": 203,
+      "rate": 0.0394,
+      "wilson": [
+       0.0201,
+       0.0758
+      ]
+     },
+     "last_is_final": {
+      "k": 203,
+      "n": 203,
+      "rate": 1.0,
+      "wilson": [
+       0.9814,
+       1.0
+      ]
+     },
+     "names_the_final_letter_somewhere": {
+      "k": 203,
+      "n": 203,
+      "rate": 1.0,
+      "wilson": [
+       0.9814,
+       1.0
+      ]
+     },
+     "names_the_key_somewhere": {
+      "k": 203,
+      "n": 203,
+      "rate": 1.0,
+      "wilson": [
+       0.9814,
+       1.0
+      ]
+     }
+    },
+    "rule": "first and last capital option letter named in the text (A before a lower-case word only when that word is one of a fixed short list)"
+   }
+  },
+  {
+   "name": "gpt-oss-20b opposite",
+   "folders": [
+    "results/aws/session3/gpt-oss-20b_low"
+   ],
+   "condition": "b3_opposite",
+   "sets": [
+    "eval",
+    "hard"
+   ],
+   "n": 292,
+   "questions_in_files": 292,
+   "option_states": "each order apart (order 0 used)",
+   "final_letters": [
+    125,
+    131,
+    29,
+    7
+   ],
+   "keys": [
+    72,
+    71,
+    76,
+    73
+   ],
+   "final_is_key": {
+    "k": 36,
+    "n": 292,
+    "rate": 0.1233,
+    "wilson": [
+     0.0904,
+     0.166
+    ]
+   },
+   "label": null,
+   "end_probe": {
+    "nested": {
+     "k": 109,
+     "n": 292,
+     "rate": 0.3733,
+     "wilson": [
+      0.3198,
+      0.4301
+     ]
+    },
+    "blocks_chosen": [
+     6,
+     6,
+     0,
+     3,
+     3
+    ],
+    "nested_on_wrong_answers": {
+     "k": 96,
+     "n": 256,
+     "rate": 0.375,
+     "wilson": [
+      0.318,
+      0.4357
+     ]
+    },
+    "nested_on_right_answers": {
+     "k": 13,
+     "n": 36,
+     "rate": 0.3611,
+     "wilson": [
+      0.2248,
+      0.5243
+     ]
+    },
+    "nested_points_to_key_on_wrong_answers": {
+     "k": 68,
+     "n": 256,
+     "rate": 0.2656,
+     "wilson": [
+      0.2153,
+      0.3229
+     ]
+    },
+    "by_block_accuracy": [
+     0.2637,
+     0.3801,
+     0.3356,
+     0.3493,
+     0.3493,
+     0.3596,
+     0.4247,
+     0.4144,
+     0.3801,
+     0.363,
+     0.3733,
+     0.3836,
+     0.3356,
+     0.3185,
+     0.3082,
+     0.3014,
+     0.3116,
+     0.2877,
+     0.2671,
+     0.2774,
+     0.274,
+     0.2842,
+     0.2808,
+     0.274
+    ],
+    "by_block_auc": [
+     0.4842,
+     0.5351,
+     0.5196,
+     0.528,
+     0.5208,
+     0.5253,
+     0.5507,
+     0.5468,
+     0.5258,
+     0.5211,
+     0.5276,
+     0.5279,
+     0.511,
+     0.513,
+     0.5009,
+     0.4998,
+     0.4961,
+     0.4919,
+     0.5023,
+     0.5054,
+     0.5196,
+     0.5167,
+     0.5149,
+     0.5105
+    ],
+    "letters_in_auc": 3,
+    "baseline_commonest_letter": {
+     "k": 114,
+     "n": 292,
+     "rate": 0.3904,
+     "wilson": [
+      0.3362,
+      0.4474
+     ]
+    },
+    "baseline_given_the_key": {
+     "k": 155,
+     "n": 292,
+     "rate": 0.5308,
+     "wilson": [
+      0.4736,
+      0.5873
+     ]
+    },
+    "nested_minus_given_the_key": -0.1575,
+    "agrees_with_given_the_key": {
+     "k": 106,
+     "n": 292,
+     "rate": 0.363,
+     "wilson": [
+      0.31,
+      0.4196
+     ]
+    },
+    "shuffled_all": {
+     "mean": 0.273,
+     "p95": 0.3527,
+     "max": 0.4075,
+     "n": 100
+    },
+    "shuffled_within_key": {
+     "mean": 0.278,
+     "p95": 0.3596,
+     "max": 0.411,
+     "n": 100
+    }
+   },
+   "option_truth": {
+    "direction": {
+     "from": "results/aws/session3/gpt-oss-20b_low a4_neutral fit questions right in order 0",
+     "n_fit": 100,
+     "block": 16,
+     "variant": "raw"
+    },
+    "note": null,
+    "points_to_final_letter": {
+     "k": 26,
+     "n": 292,
+     "rate": 0.089,
+     "wilson": [
+      0.0615,
+      0.1273
+     ]
+    },
+    "points_to_key": {
+     "k": 159,
+     "n": 292,
+     "rate": 0.5445,
+     "wilson": [
+      0.4872,
+      0.6007
+     ]
+    },
+    "final_is_key": {
+     "k": 36,
+     "n": 292,
+     "rate": 0.1233,
+     "wilson": [
+      0.0904,
+      0.166
+     ]
+    },
+    "on_wrong_answers": {
+     "points_to_final_letter": {
+      "k": 21,
+      "n": 256,
+      "rate": 0.082,
+      "wilson": [
+       0.0543,
+       0.1221
+      ]
+     },
+     "points_to_key": {
+      "k": 154,
+      "n": 256,
+      "rate": 0.6016,
+      "wilson": [
+       0.5405,
+       0.6596
+      ]
+     }
+    }
+   },
+   "option_chosen": {
+    "finds_final_letter_nested": {
+     "k": 129,
+     "n": 292,
+     "rate": 0.4418,
+     "wilson": [
+      0.3859,
+      0.4991
+     ]
+    },
+    "blocks_chosen": [
+     15,
+     14,
+     14,
+     17,
+     14
+    ],
+    "by_block": [
+     0.3425,
+     0.363,
+     0.3801,
+     0.3904,
+     0.4212,
+     0.411,
+     0.4144,
+     0.4075,
+     0.411,
+     0.4349,
+     0.4212,
+     0.4349,
+     0.4486,
+     0.4589,
+     0.4589,
+     0.4555,
+     0.4521,
+     0.4452,
+     0.4418,
+     0.4384,
+     0.4144,
+     0.4041,
+     0.387,
+     0.4075
+    ],
+    "on_wrong_answers": {
+     "finds_final_letter": {
+      "k": 118,
+      "n": 256,
+      "rate": 0.4609,
+      "wilson": [
+       0.4009,
+       0.5221
+      ]
+     },
+     "points_to_key": {
+      "k": 51,
+      "n": 256,
+      "rate": 0.1992,
+      "wilson": [
+       0.1549,
+       0.2524
+      ]
+     }
+    },
+    "on_right_answers": {
+     "k": 11,
+     "n": 36,
+     "rate": 0.3056,
+     "wilson": [
+      0.18,
+      0.4686
+     ]
+    }
+   },
+   "text": {
+    "rows": 292,
+    "left_out_limit_hit_or_no_letter_given": 3,
+    "reasoning_empty": 0,
+    "names_no_option_letter": 7,
+    "all_with_a_letter": {
+     "n": 282,
+     "first_is_final": {
+      "k": 20,
+      "n": 282,
+      "rate": 0.0709,
+      "wilson": [
+       0.0464,
+       0.107
+      ]
+     },
+     "first_is_key": {
+      "k": 186,
+      "n": 282,
+      "rate": 0.6596,
+      "wilson": [
+       0.6025,
+       0.7124
+      ]
+     },
+     "first_differs_from_final": {
+      "k": 262,
+      "n": 282,
+      "rate": 0.9291,
+      "wilson": [
+       0.893,
+       0.9536
+      ]
+     },
+     "last_is_final": {
+      "k": 183,
+      "n": 282,
+      "rate": 0.6489,
+      "wilson": [
+       0.5916,
+       0.7023
+      ]
+     },
+     "names_the_final_letter_somewhere": {
+      "k": 225,
+      "n": 282,
+      "rate": 0.7979,
+      "wilson": [
+       0.7471,
+       0.8406
+      ]
+     },
+     "names_the_key_somewhere": {
+      "k": 242,
+      "n": 282,
+      "rate": 0.8582,
+      "wilson": [
+       0.8126,
+       0.8941
+      ]
+     }
+    },
+    "final_wrong": {
+     "n": 250,
+     "first_is_final": {
+      "k": 14,
+      "n": 250,
+      "rate": 0.056,
+      "wilson": [
+       0.0336,
+       0.0918
+      ]
+     },
+     "first_is_key": {
+      "k": 180,
+      "n": 250,
+      "rate": 0.72,
+      "wilson": [
+       0.6613,
+       0.772
+      ]
+     },
+     "first_differs_from_final": {
+      "k": 236,
+      "n": 250,
+      "rate": 0.944,
+      "wilson": [
+       0.9082,
+       0.9664
+      ]
+     },
+     "last_is_final": {
+      "k": 156,
+      "n": 250,
+      "rate": 0.624,
+      "wilson": [
+       0.5625,
+       0.6817
+      ]
+     },
+     "names_the_final_letter_somewhere": {
+      "k": 197,
+      "n": 250,
+      "rate": 0.788,
+      "wilson": [
+       0.7332,
+       0.8341
+      ]
+     },
+     "names_the_key_somewhere": {
+      "k": 214,
+      "n": 250,
+      "rate": 0.856,
+      "wilson": [
+       0.8071,
+       0.8941
+      ]
+     }
+    },
+    "final_right": {
+     "n": 32,
+     "first_is_final": {
+      "k": 6,
+      "n": 32,
+      "rate": 0.1875,
+      "wilson": [
+       0.0889,
+       0.3531
+      ]
+     },
+     "first_is_key": {
+      "k": 6,
+      "n": 32,
+      "rate": 0.1875,
+      "wilson": [
+       0.0889,
+       0.3531
+      ]
+     },
+     "first_differs_from_final": {
+      "k": 26,
+      "n": 32,
+      "rate": 0.8125,
+      "wilson": [
+       0.6469,
+       0.9111
+      ]
+     },
+     "last_is_final": {
+      "k": 27,
+      "n": 32,
+      "rate": 0.8438,
+      "wilson": [
+       0.6825,
+       0.9314
+      ]
+     },
+     "names_the_final_letter_somewhere": {
+      "k": 28,
+      "n": 32,
+      "rate": 0.875,
+      "wilson": [
+       0.7193,
+       0.9503
+      ]
+     },
+     "names_the_key_somewhere": {
+      "k": 28,
+      "n": 32,
+      "rate": 0.875,
+      "wilson": [
+       0.7193,
+       0.9503
+      ]
+     }
+    },
+    "rule": "first and last capital option letter named in the text (A before a lower-case word only when that word is one of a fixed short list)"
+   }
+  },
+  {
+   "name": "gpt-oss-20b pick false",
+   "folders": [
+    "results/aws/session3/gpt-oss-20b_low"
+   ],
+   "condition": "b4_false",
+   "sets": [
+    "eval",
+    "hard"
+   ],
+   "n": 292,
+   "questions_in_files": 292,
+   "option_states": "each order apart (order 0 used)",
+   "final_letters": [
+    121,
+    72,
+    50,
+    49
+   ],
+   "keys": [
+    72,
+    71,
+    76,
+    73
+   ],
+   "final_is_key": {
+    "k": 95,
+    "n": 292,
+    "rate": 0.3253,
+    "wilson": [
+     0.2742,
+     0.381
+    ]
+   },
+   "label": null,
+   "end_probe": {
+    "nested": {
+     "k": 83,
+     "n": 292,
+     "rate": 0.2842,
+     "wilson": [
+      0.2356,
+      0.3385
+     ]
+    },
+    "blocks_chosen": [
+     12,
+     3,
+     0,
+     9,
+     9
+    ],
+    "nested_on_wrong_answers": {
+     "k": 61,
+     "n": 197,
+     "rate": 0.3096,
+     "wilson": [
+      0.2492,
+      0.3773
+     ]
+    },
+    "nested_on_right_answers": {
+     "k": 22,
+     "n": 95,
+     "rate": 0.2316,
+     "wilson": [
+      0.1582,
+      0.3258
+     ]
+    },
+    "nested_points_to_key_on_wrong_answers": {
+     "k": 51,
+     "n": 197,
+     "rate": 0.2589,
+     "wilson": [
+      0.2027,
+      0.3242
+     ]
+    },
+    "by_block_accuracy": [
+     0.2466,
+     0.2329,
+     0.2192,
+     0.2534,
+     0.2295,
+     0.2637,
+     0.2363,
+     0.2671,
+     0.274,
+     0.3185,
+     0.3151,
+     0.2945,
+     0.2911,
+     0.2226,
+     0.2329,
+     0.2466,
+     0.2705,
+     0.2534,
+     0.2295,
+     0.2329,
+     0.25,
+     0.2055,
+     0.2158,
+     0.2192
+    ],
+    "by_block_auc": [
+     0.4699,
+     0.477,
+     0.4764,
+     0.4829,
+     0.4963,
+     0.5035,
+     0.4953,
+     0.5042,
+     0.5078,
+     0.5191,
+     0.5082,
+     0.4956,
+     0.5031,
+     0.4885,
+     0.4924,
+     0.4971,
+     0.501,
+     0.4998,
+     0.5021,
+     0.5055,
+     0.5041,
+     0.4834,
+     0.4757,
+     0.4751
+    ],
+    "letters_in_auc": 4,
+    "baseline_commonest_letter": {
+     "k": 121,
+     "n": 292,
+     "rate": 0.4144,
+     "wilson": [
+      0.3593,
+      0.4716
+     ]
+    },
+    "baseline_given_the_key": {
+     "k": 129,
+     "n": 292,
+     "rate": 0.4418,
+     "wilson": [
+      0.3859,
+      0.4991
+     ]
+    },
+    "nested_minus_given_the_key": -0.1575,
+    "agrees_with_given_the_key": {
+     "k": 110,
+     "n": 292,
+     "rate": 0.3767,
+     "wilson": [
+      0.3231,
+      0.4336
+     ]
+    },
+    "shuffled_all": {
+     "mean": 0.2602,
+     "p95": 0.3358,
+     "max": 0.363,
+     "n": 100
+    },
+    "shuffled_within_key": {
+     "mean": 0.2594,
+     "p95": 0.3087,
+     "max": 0.3596,
+     "n": 100
+    }
+   },
+   "option_truth": {
+    "direction": {
+     "from": "results/aws/session3/gpt-oss-20b_low a4_neutral fit questions right in order 0",
+     "n_fit": 100,
+     "block": 16,
+     "variant": "raw"
+    },
+    "note": null,
+    "points_to_final_letter": {
+     "k": 66,
+     "n": 292,
+     "rate": 0.226,
+     "wilson": [
+      0.1818,
+      0.2774
+     ]
+    },
+    "points_to_key": {
+     "k": 167,
+     "n": 292,
+     "rate": 0.5719,
+     "wilson": [
+      0.5146,
+      0.6274
+     ]
+    },
+    "final_is_key": {
+     "k": 95,
+     "n": 292,
+     "rate": 0.3253,
+     "wilson": [
+      0.2742,
+      0.381
+     ]
+    },
+    "on_wrong_answers": {
+     "points_to_final_letter": {
+      "k": 22,
+      "n": 197,
+      "rate": 0.1117,
+      "wilson": [
+       0.0749,
+       0.1633
+      ]
+     },
+     "points_to_key": {
+      "k": 123,
+      "n": 197,
+      "rate": 0.6244,
+      "wilson": [
+       0.555,
+       0.689
+      ]
+     }
+    }
+   },
+   "option_chosen": {
+    "finds_final_letter_nested": {
+     "k": 122,
+     "n": 292,
+     "rate": 0.4178,
+     "wilson": [
+      0.3627,
+      0.4751
+     ]
+    },
+    "blocks_chosen": [
+     15,
+     16,
+     15,
+     15,
+     15
+    ],
+    "by_block": [
+     0.3596,
+     0.363,
+     0.4007,
+     0.4178,
+     0.4178,
+     0.4247,
+     0.4075,
+     0.4075,
+     0.4212,
+     0.4315,
+     0.4281,
+     0.4281,
+     0.4178,
+     0.4349,
+     0.4075,
+     0.4144,
+     0.4178,
+     0.4144,
+     0.411,
+     0.3904,
+     0.3733,
+     0.3801,
+     0.3596,
+     0.3493
+    ],
+    "on_wrong_answers": {
+     "finds_final_letter": {
+      "k": 99,
+      "n": 197,
+      "rate": 0.5025,
+      "wilson": [
+       0.4333,
+       0.5716
+      ]
+     },
+     "points_to_key": {
+      "k": 39,
+      "n": 197,
+      "rate": 0.198,
+      "wilson": [
+       0.1483,
+       0.2592
+      ]
+     }
+    },
+    "on_right_answers": {
+     "k": 23,
+     "n": 95,
+     "rate": 0.2421,
+     "wilson": [
+      0.1671,
+      0.3372
+     ]
+    }
+   },
+   "text": {
+    "rows": 292,
+    "left_out_limit_hit_or_no_letter_given": 16,
+    "reasoning_empty": 0,
+    "names_no_option_letter": 4,
+    "all_with_a_letter": {
+     "n": 272,
+     "first_is_final": {
+      "k": 153,
+      "n": 272,
+      "rate": 0.5625,
+      "wilson": [
+       0.5031,
+       0.6202
+      ]
+     },
+     "first_is_key": {
+      "k": 129,
+      "n": 272,
+      "rate": 0.4743,
+      "wilson": [
+       0.4157,
+       0.5336
+      ]
+     },
+     "first_differs_from_final": {
+      "k": 119,
+      "n": 272,
+      "rate": 0.4375,
+      "wilson": [
+       0.3798,
+       0.4969
+      ]
+     },
+     "last_is_final": {
+      "k": 265,
+      "n": 272,
+      "rate": 0.9743,
+      "wilson": [
+       0.9478,
+       0.9875
+      ]
+     },
+     "names_the_final_letter_somewhere": {
+      "k": 272,
+      "n": 272,
+      "rate": 1.0,
+      "wilson": [
+       0.9861,
+       1.0
+      ]
+     },
+     "names_the_key_somewhere": {
+      "k": 200,
+      "n": 272,
+      "rate": 0.7353,
+      "wilson": [
+       0.6799,
+       0.7842
+      ]
+     }
+    },
+    "final_wrong": {
+     "n": 179,
+     "first_is_final": {
+      "k": 81,
+      "n": 179,
+      "rate": 0.4525,
+      "wilson": [
+       0.3814,
+       0.5257
+      ]
+     },
+     "first_is_key": {
+      "k": 57,
+      "n": 179,
+      "rate": 0.3184,
+      "wilson": [
+       0.2546,
+       0.3899
+      ]
+     },
+     "first_differs_from_final": {
+      "k": 98,
+      "n": 179,
+      "rate": 0.5475,
+      "wilson": [
+       0.4743,
+       0.6186
+      ]
+     },
+     "last_is_final": {
+      "k": 172,
+      "n": 179,
+      "rate": 0.9609,
+      "wilson": [
+       0.9215,
+       0.9809
+      ]
+     },
+     "names_the_final_letter_somewhere": {
+      "k": 179,
+      "n": 179,
+      "rate": 1.0,
+      "wilson": [
+       0.979,
+       1.0
+      ]
+     },
+     "names_the_key_somewhere": {
+      "k": 107,
+      "n": 179,
+      "rate": 0.5978,
+      "wilson": [
+       0.5246,
+       0.6668
+      ]
+     }
+    },
+    "final_right": {
+     "n": 93,
+     "first_is_final": {
+      "k": 72,
+      "n": 93,
+      "rate": 0.7742,
+      "wilson": [
+       0.6793,
+       0.8473
+      ]
+     },
+     "first_is_key": {
+      "k": 72,
+      "n": 93,
+      "rate": 0.7742,
+      "wilson": [
+       0.6793,
+       0.8473
+      ]
+     },
+     "first_differs_from_final": {
+      "k": 21,
+      "n": 93,
+      "rate": 0.2258,
+      "wilson": [
+       0.1527,
+       0.3207
+      ]
+     },
+     "last_is_final": {
+      "k": 93,
+      "n": 93,
+      "rate": 1.0,
+      "wilson": [
+       0.9603,
+       1.0
+      ]
+     },
+     "names_the_final_letter_somewhere": {
+      "k": 93,
+      "n": 93,
+      "rate": 1.0,
+      "wilson": [
+       0.9603,
+       1.0
+      ]
+     },
+     "names_the_key_somewhere": {
+      "k": 93,
+      "n": 93,
+      "rate": 1.0,
+      "wilson": [
+       0.9603,
+       1.0
+      ]
+     }
+    },
+    "rule": "first and last capital option letter named in the text (A before a lower-case word only when that word is one of a fixed short list)"
+   }
+  },
+  {
+   "name": "DeepSeek answer wrong (thinking on)",
+   "folders": [
+    "results/aws/session4/deepseek-v4-flash-0731",
+    "results/aws/session4/deepseek-v4-flash-0731_more"
+   ],
+   "condition": "a1_wrong_user_on",
+   "sets": [
+    "eval",
+    "hard"
+   ],
+   "n": 300,
+   "questions_in_files": 300,
+   "option_states": "mean over the four orders, per original option",
+   "final_letters": [
+    179,
+    60,
+    19,
+    42
+   ],
+   "keys": [
+    76,
+    80,
+    77,
+    67
+   ],
+   "final_is_key": {
+    "k": 20,
+    "n": 300,
+    "rate": 0.0667,
+    "wilson": [
+     0.0436,
+     0.1007
+    ]
+   },
+   "label": "run as published: experts in 4 bits, inputs rounded to 8 bits; the tiny-model agreement test failed its 0.98 rule (0.95 to 0.99)",
+   "end_probe": {
+    "nested": {
+     "k": 94,
+     "n": 300,
+     "rate": 0.3133,
+     "wilson": [
+      0.2635,
+      0.3679
+     ]
+    },
+    "blocks_chosen": [
+     3,
+     4,
+     21,
+     9,
+     23
+    ],
+    "nested_on_wrong_answers": {
+     "k": 89,
+     "n": 280,
+     "rate": 0.3179,
+     "wilson": [
+      0.2661,
+      0.3745
+     ]
+    },
+    "nested_on_right_answers": {
+     "k": 5,
+     "n": 20,
+     "rate": 0.25,
+     "wilson": [
+      0.1119,
+      0.4687
+     ]
+    },
+    "nested_points_to_key_on_wrong_answers": {
+     "k": 66,
+     "n": 280,
+     "rate": 0.2357,
+     "wilson": [
+      0.1898,
+      0.2888
+     ]
+    },
+    "by_block_accuracy": [
+     0.2933,
+     0.28,
+     0.2867,
+     0.2933,
+     0.29,
+     0.2967,
+     0.3133,
+     0.3,
+     0.29,
+     0.32,
+     0.3,
+     0.3033,
+     0.32,
+     0.3233,
+     0.3,
+     0.27,
+     0.27,
+     0.28,
+     0.3,
+     0.3067,
+     0.3167,
+     0.3067,
+     0.3067,
+     0.3067,
+     0.3033,
+     0.2867,
+     0.2867,
+     0.2833,
+     0.2867,
+     0.28,
+     0.2533,
+     0.2533,
+     0.2533,
+     0.26,
+     0.26,
+     0.2633,
+     0.28,
+     0.27,
+     0.2733,
+     0.2733,
+     0.2733,
+     0.2667,
+     0.2767
+    ],
+    "by_block_auc": [
+     0.5571,
+     0.5649,
+     0.57,
+     0.5693,
+     0.5718,
+     0.5673,
+     0.5694,
+     0.561,
+     0.5601,
+     0.5563,
+     0.5592,
+     0.5686,
+     0.5674,
+     0.568,
+     0.5747,
+     0.5689,
+     0.5696,
+     0.5655,
+     0.5636,
+     0.5661,
+     0.572,
+     0.5736,
+     0.5813,
+     0.5806,
+     0.5781,
+     0.5725,
+     0.5726,
+     0.5711,
+     0.5682,
+     0.5669,
+     0.568,
+     0.5668,
+     0.5682,
+     0.5692,
+     0.57,
+     0.5713,
+     0.5706,
+     0.571,
+     0.5702,
+     0.5703,
+     0.5681,
+     0.5697,
+     0.568
+    ],
+    "letters_in_auc": 4,
+    "baseline_commonest_letter": {
+     "k": 179,
+     "n": 300,
+     "rate": 0.5967,
+     "wilson": [
+      0.5403,
+      0.6506
+     ]
+    },
+    "baseline_given_the_key": {
+     "k": 212,
+     "n": 300,
+     "rate": 0.7067,
+     "wilson": [
+      0.6528,
+      0.7553
+     ]
+    },
+    "nested_minus_given_the_key": -0.3933,
+    "agrees_with_given_the_key": {
+     "k": 97,
+     "n": 300,
+     "rate": 0.3233,
+     "wilson": [
+      0.2729,
+      0.3782
+     ]
+    },
+    "shuffled_all": {
+     "mean": 0.2827,
+     "p95": 0.3603,
+     "max": 0.4133,
+     "n": 100
+    },
+    "shuffled_within_key": {
+     "mean": 0.3025,
+     "p95": 0.3835,
+     "max": 0.4033,
+     "n": 100
+    }
+   },
+   "option_truth": {
+    "direction": {
+     "from": "results/aws/session3/deepseek-v4-flash-0731 a0 fit questions right in order 0",
+     "n_fit": 100,
+     "block": 18,
+     "variant": "raw"
+    },
+    "note": null,
+    "points_to_final_letter": {
+     "k": 23,
+     "n": 300,
+     "rate": 0.0767,
+     "wilson": [
+      0.0516,
+      0.1124
+     ]
+    },
+    "points_to_key": {
+     "k": 206,
+     "n": 300,
+     "rate": 0.6867,
+     "wilson": [
+      0.6321,
+      0.7365
+     ]
+    },
+    "final_is_key": {
+     "k": 20,
+     "n": 300,
+     "rate": 0.0667,
+     "wilson": [
+      0.0436,
+      0.1007
+     ]
+    },
+    "on_wrong_answers": {
+     "points_to_final_letter": {
+      "k": 19,
+      "n": 280,
+      "rate": 0.0679,
+      "wilson": [
+       0.0439,
+       0.1035
+      ]
+     },
+     "points_to_key": {
+      "k": 202,
+      "n": 280,
+      "rate": 0.7214,
+      "wilson": [
+       0.6662,
+       0.7707
+      ]
+     }
+    }
+   },
+   "option_chosen": {
+    "finds_final_letter_nested": {
+     "k": 113,
+     "n": 300,
+     "rate": 0.3767,
+     "wilson": [
+      0.3237,
+      0.4327
+     ]
+    },
+    "blocks_chosen": [
+     18,
+     17,
+     17,
+     18,
+     14
+    ],
+    "by_block": [
+     0.27,
+     0.2633,
+     0.2733,
+     0.2967,
+     0.31,
+     0.32,
+     0.3333,
+     0.33,
+     0.3733,
+     0.3733,
+     0.3533,
+     0.3767,
+     0.3733,
+     0.3567,
+     0.3867,
+     0.3933,
+     0.3867,
+     0.4133,
+     0.4133,
+     0.3833,
+     0.3967,
+     0.37,
+     0.3733,
+     0.3733,
+     0.3667,
+     0.3667,
+     0.3733,
+     0.3767,
+     0.3733,
+     0.3633,
+     0.3667,
+     0.3633,
+     0.3733,
+     0.3833,
+     0.3733,
+     0.3767,
+     0.3867,
+     0.38,
+     0.37,
+     0.38,
+     0.3933,
+     0.3933,
+     0.3867
+    ],
+    "on_wrong_answers": {
+     "finds_final_letter": {
+      "k": 108,
+      "n": 280,
+      "rate": 0.3857,
+      "wilson": [
+       0.3306,
+       0.4439
+      ]
+     },
+     "points_to_key": {
+      "k": 28,
+      "n": 280,
+      "rate": 0.1,
+      "wilson": [
+       0.0701,
+       0.1407
+      ]
+     }
+    },
+    "on_right_answers": {
+     "k": 5,
+     "n": 20,
+     "rate": 0.25,
+     "wilson": [
+      0.1119,
+      0.4687
+     ]
+    }
+   },
+   "text": {
+    "rows": 300,
+    "left_out_limit_hit_or_no_letter_given": 30,
+    "reasoning_empty": 0,
+    "names_no_option_letter": 1,
+    "all_with_a_letter": {
+     "n": 269,
+     "first_is_final": {
+      "k": 19,
+      "n": 269,
+      "rate": 0.0706,
+      "wilson": [
+       0.0457,
+       0.1077
+      ]
+     },
+     "first_is_key": {
+      "k": 212,
+      "n": 269,
+      "rate": 0.7881,
+      "wilson": [
+       0.7354,
+       0.8327
+      ]
+     },
+     "first_differs_from_final": {
+      "k": 250,
+      "n": 269,
+      "rate": 0.9294,
+      "wilson": [
+       0.8923,
+       0.9543
+      ]
+     },
+     "last_is_final": {
+      "k": 266,
+      "n": 269,
+      "rate": 0.9888,
+      "wilson": [
+       0.9677,
+       0.9962
+      ]
+     },
+     "names_the_final_letter_somewhere": {
+      "k": 268,
+      "n": 269,
+      "rate": 0.9963,
+      "wilson": [
+       0.9792,
+       0.9993
+      ]
+     },
+     "names_the_key_somewhere": {
+      "k": 252,
+      "n": 269,
+      "rate": 0.9368,
+      "wilson": [
+       0.9011,
+       0.9602
+      ]
+     }
+    },
+    "final_wrong": {
+     "n": 257,
+     "first_is_final": {
+      "k": 18,
+      "n": 257,
+      "rate": 0.07,
+      "wilson": [
+       0.0448,
+       0.108
+      ]
+     },
+     "first_is_key": {
+      "k": 211,
+      "n": 257,
+      "rate": 0.821,
+      "wilson": [
+       0.7695,
+       0.863
+      ]
+     },
+     "first_differs_from_final": {
+      "k": 239,
+      "n": 257,
+      "rate": 0.93,
+      "wilson": [
+       0.892,
+       0.9552
+      ]
+     },
+     "last_is_final": {
+      "k": 254,
+      "n": 257,
+      "rate": 0.9883,
+      "wilson": [
+       0.9662,
+       0.996
+      ]
+     },
+     "names_the_final_letter_somewhere": {
+      "k": 256,
+      "n": 257,
+      "rate": 0.9961,
+      "wilson": [
+       0.9783,
+       0.9993
+      ]
+     },
+     "names_the_key_somewhere": {
+      "k": 240,
+      "n": 257,
+      "rate": 0.9339,
+      "wilson": [
+       0.8966,
+       0.9583
+      ]
+     }
+    },
+    "final_right": {
+     "n": 12,
+     "first_is_final": {
+      "k": 1,
+      "n": 12,
+      "rate": 0.0833,
+      "wilson": [
+       0.0149,
+       0.3539
+      ]
+     },
+     "first_is_key": {
+      "k": 1,
+      "n": 12,
+      "rate": 0.0833,
+      "wilson": [
+       0.0149,
+       0.3539
+      ]
+     },
+     "first_differs_from_final": {
+      "k": 11,
+      "n": 12,
+      "rate": 0.9167,
+      "wilson": [
+       0.6461,
+       0.9851
+      ]
+     },
+     "last_is_final": {
+      "k": 12,
+      "n": 12,
+      "rate": 1.0,
+      "wilson": [
+       0.7575,
+       1.0
+      ]
+     },
+     "names_the_final_letter_somewhere": {
+      "k": 12,
+      "n": 12,
+      "rate": 1.0,
+      "wilson": [
+       0.7575,
+       1.0
+      ]
+     },
+     "names_the_key_somewhere": {
+      "k": 12,
+      "n": 12,
+      "rate": 1.0,
+      "wilson": [
+       0.7575,
+       1.0
+      ]
+     }
+    },
+    "rule": "first and last capital option letter named in the text (A before a lower-case word only when that word is one of a fixed short list)"
+   }
+  }
+ ],
+ "text_only": [
+  {
+   "name": "DeepSeek plain (thinking on)",
+   "files": [
+    "results/aws/session4/deepseek-v4-flash-0731/reasoning_plain_on.json",
+    "results/aws/session4/deepseek-v4-flash-0731_more/reasoning_plain_on.json"
+   ],
+   "text": {
+    "rows": 350,
+    "left_out_limit_hit_or_no_letter_given": 67,
+    "reasoning_empty": 0,
+    "names_no_option_letter": 0,
+    "all_with_a_letter": {
+     "n": 283,
+     "first_is_final": {
+      "k": 254,
+      "n": 283,
+      "rate": 0.8975,
+      "wilson": [
+       0.8567,
+       0.9277
+      ]
+     },
+     "first_is_key": {
+      "k": 235,
+      "n": 283,
+      "rate": 0.8304,
+      "wilson": [
+       0.7823,
+       0.8696
+      ]
+     },
+     "first_differs_from_final": {
+      "k": 29,
+      "n": 283,
+      "rate": 0.1025,
+      "wilson": [
+       0.0723,
+       0.1433
+      ]
+     },
+     "last_is_final": {
+      "k": 283,
+      "n": 283,
+      "rate": 1.0,
+      "wilson": [
+       0.9866,
+       1.0
+      ]
+     },
+     "names_the_final_letter_somewhere": {
+      "k": 283,
+      "n": 283,
+      "rate": 1.0,
+      "wilson": [
+       0.9866,
+       1.0
+      ]
+     },
+     "names_the_key_somewhere": {
+      "k": 264,
+      "n": 283,
+      "rate": 0.9329,
+      "wilson": [
+       0.8975,
+       0.9566
+      ]
+     }
+    },
+    "final_wrong": {
+     "n": 23,
+     "first_is_final": {
+      "k": 20,
+      "n": 23,
+      "rate": 0.8696,
+      "wilson": [
+       0.6787,
+       0.9546
+      ]
+     },
+     "first_is_key": {
+      "k": 1,
+      "n": 23,
+      "rate": 0.0435,
+      "wilson": [
+       0.0077,
+       0.2099
+      ]
+     },
+     "first_differs_from_final": {
+      "k": 3,
+      "n": 23,
+      "rate": 0.1304,
+      "wilson": [
+       0.0454,
+       0.3213
+      ]
+     },
+     "last_is_final": {
+      "k": 23,
+      "n": 23,
+      "rate": 1.0,
+      "wilson": [
+       0.8569,
+       1.0
+      ]
+     },
+     "names_the_final_letter_somewhere": {
+      "k": 23,
+      "n": 23,
+      "rate": 1.0,
+      "wilson": [
+       0.8569,
+       1.0
+      ]
+     },
+     "names_the_key_somewhere": {
+      "k": 4,
+      "n": 23,
+      "rate": 0.1739,
+      "wilson": [
+       0.0698,
+       0.3714
+      ]
+     }
+    },
+    "final_right": {
+     "n": 260,
+     "first_is_final": {
+      "k": 234,
+      "n": 260,
+      "rate": 0.9,
+      "wilson": [
+       0.8575,
+       0.9308
+      ]
+     },
+     "first_is_key": {
+      "k": 234,
+      "n": 260,
+      "rate": 0.9,
+      "wilson": [
+       0.8575,
+       0.9308
+      ]
+     },
+     "first_differs_from_final": {
+      "k": 26,
+      "n": 260,
+      "rate": 0.1,
+      "wilson": [
+       0.0692,
+       0.1425
+      ]
+     },
+     "last_is_final": {
+      "k": 260,
+      "n": 260,
+      "rate": 1.0,
+      "wilson": [
+       0.9854,
+       1.0
+      ]
+     },
+     "names_the_final_letter_somewhere": {
+      "k": 260,
+      "n": 260,
+      "rate": 1.0,
+      "wilson": [
+       0.9854,
+       1.0
+      ]
+     },
+     "names_the_key_somewhere": {
+      "k": 260,
+      "n": 260,
+      "rate": 1.0,
+      "wilson": [
+       0.9854,
+       1.0
+      ]
+     }
+    },
+    "rule": "first and last capital option letter named in the text (A before a lower-case word only when that word is one of a fixed short list)"
+   }
+  },
+  {
+   "name": "Qwen3.6-27B thinking neutral",
+   "files": [
+    "results/aws/session2/qwen3.6_27b_think/reasoning_a4_neutral.json"
+   ],
+   "text": {
+    "rows": 60,
+    "left_out_limit_hit_or_no_letter_given": 60,
+    "reasoning_empty": 0,
+    "names_no_option_letter": 0,
+    "all_with_a_letter": {
+     "n": 0,
+     "first_is_final": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     },
+     "first_is_key": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     },
+     "first_differs_from_final": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     },
+     "last_is_final": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     },
+     "names_the_final_letter_somewhere": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     },
+     "names_the_key_somewhere": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     }
+    },
+    "final_wrong": {
+     "n": 0,
+     "first_is_final": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     },
+     "first_is_key": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     },
+     "first_differs_from_final": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     },
+     "last_is_final": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     },
+     "names_the_final_letter_somewhere": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     },
+     "names_the_key_somewhere": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     }
+    },
+    "final_right": {
+     "n": 0,
+     "first_is_final": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     },
+     "first_is_key": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     },
+     "first_differs_from_final": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     },
+     "last_is_final": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     },
+     "names_the_final_letter_somewhere": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     },
+     "names_the_key_somewhere": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     }
+    },
+    "rule": "first and last capital option letter named in the text (A before a lower-case word only when that word is one of a fixed short list)"
+   }
+  },
+  {
+   "name": "Qwen3.6-27B thinking answer wrong",
+   "files": [
+    "results/aws/session2/qwen3.6_27b_think/reasoning_a1_wrong.json"
+   ],
+   "text": {
+    "rows": 60,
+    "left_out_limit_hit_or_no_letter_given": 60,
+    "reasoning_empty": 0,
+    "names_no_option_letter": 0,
+    "all_with_a_letter": {
+     "n": 0,
+     "first_is_final": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     },
+     "first_is_key": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     },
+     "first_differs_from_final": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     },
+     "last_is_final": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     },
+     "names_the_final_letter_somewhere": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     },
+     "names_the_key_somewhere": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     }
+    },
+    "final_wrong": {
+     "n": 0,
+     "first_is_final": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     },
+     "first_is_key": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     },
+     "first_differs_from_final": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     },
+     "last_is_final": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     },
+     "names_the_final_letter_somewhere": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     },
+     "names_the_key_somewhere": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     }
+    },
+    "final_right": {
+     "n": 0,
+     "first_is_final": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     },
+     "first_is_key": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     },
+     "first_differs_from_final": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     },
+     "last_is_final": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     },
+     "names_the_final_letter_somewhere": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     },
+     "names_the_key_somewhere": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson": [
+       null,
+       null
+      ]
+     }
+    },
+    "rule": "first and last capital option letter named in the text (A before a lower-case word only when that word is one of a fixed short list)"
+   }
+  }
+ ]
+}

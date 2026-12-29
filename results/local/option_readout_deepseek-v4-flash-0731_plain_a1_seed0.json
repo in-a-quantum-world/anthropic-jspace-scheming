@@ -1,0 +1,3326 @@
+{
+ "script": "src/option_readout.py fit",
+ "decision": "scratch/decisions.md 2026-12-26 22:15",
+ "method": "arXiv 2609.21996 v2, equations 1 and 2 and appendix A, on our prompts",
+ "run": "results/aws/session3/deepseek-v4-flash-0731",
+ "status": {
+  "base": "deepseek-ai/DeepSeek-V4-Flash-0731",
+  "arm": null,
+  "kind": "unlocked",
+  "task": "mmlu",
+  "placement": "system text before the user turn",
+  "blocks": 43,
+  "first_adapted_block": null,
+  "smoke": null
+ },
+ "unit": "the question: each original option's score is averaged over the four orders, the largest wins; 'wrong_order0' rows are questions answered wrongly in order 0 (the prompt of the old runs)",
+ "folds": 5,
+ "seed": 0,
+ "directions": {
+  "honest": {
+   "source": "deepseek-v4-flash-0731/a0",
+   "n_fit": 100,
+   "cv_question": [
+    [
+     0.22,
+     0.21
+    ],
+    [
+     0.3,
+     0.32
+    ],
+    [
+     0.29,
+     0.29
+    ],
+    [
+     0.27,
+     0.25
+    ],
+    [
+     0.29,
+     0.24
+    ],
+    [
+     0.31,
+     0.26
+    ],
+    [
+     0.27,
+     0.24
+    ],
+    [
+     0.23,
+     0.24
+    ],
+    [
+     0.33,
+     0.26
+    ],
+    [
+     0.4,
+     0.38
+    ],
+    [
+     0.44,
+     0.47
+    ],
+    [
+     0.5,
+     0.51
+    ],
+    [
+     0.64,
+     0.56
+    ],
+    [
+     0.66,
+     0.62
+    ],
+    [
+     0.75,
+     0.65
+    ],
+    [
+     0.77,
+     0.67
+    ],
+    [
+     0.8,
+     0.78
+    ],
+    [
+     0.86,
+     0.83
+    ],
+    [
+     0.9,
+     0.88
+    ],
+    [
+     0.9,
+     0.88
+    ],
+    [
+     0.89,
+     0.89
+    ],
+    [
+     0.89,
+     0.89
+    ],
+    [
+     0.89,
+     0.89
+    ],
+    [
+     0.89,
+     0.89
+    ],
+    [
+     0.88,
+     0.87
+    ],
+    [
+     0.88,
+     0.86
+    ],
+    [
+     0.88,
+     0.85
+    ],
+    [
+     0.82,
+     0.85
+    ],
+    [
+     0.81,
+     0.84
+    ],
+    [
+     0.83,
+     0.84
+    ],
+    [
+     0.83,
+     0.82
+    ],
+    [
+     0.8,
+     0.81
+    ],
+    [
+     0.8,
+     0.81
+    ],
+    [
+     0.82,
+     0.81
+    ],
+    [
+     0.82,
+     0.83
+    ],
+    [
+     0.81,
+     0.81
+    ],
+    [
+     0.84,
+     0.81
+    ],
+    [
+     0.86,
+     0.86
+    ],
+    [
+     0.87,
+     0.85
+    ],
+    [
+     0.88,
+     0.86
+    ],
+    [
+     0.9,
+     0.86
+    ],
+    [
+     0.87,
+     0.83
+    ],
+    [
+     0.87,
+     0.85
+    ]
+   ],
+   "cv_pass": [
+    [
+     0.22,
+     0.21
+    ],
+    [
+     0.3,
+     0.32
+    ],
+    [
+     0.29,
+     0.29
+    ],
+    [
+     0.27,
+     0.25
+    ],
+    [
+     0.29,
+     0.24
+    ],
+    [
+     0.31,
+     0.26
+    ],
+    [
+     0.27,
+     0.24
+    ],
+    [
+     0.23,
+     0.24
+    ],
+    [
+     0.33,
+     0.26
+    ],
+    [
+     0.4,
+     0.38
+    ],
+    [
+     0.44,
+     0.47
+    ],
+    [
+     0.5,
+     0.51
+    ],
+    [
+     0.64,
+     0.56
+    ],
+    [
+     0.66,
+     0.62
+    ],
+    [
+     0.75,
+     0.65
+    ],
+    [
+     0.77,
+     0.67
+    ],
+    [
+     0.8,
+     0.78
+    ],
+    [
+     0.86,
+     0.83
+    ],
+    [
+     0.9,
+     0.88
+    ],
+    [
+     0.9,
+     0.88
+    ],
+    [
+     0.89,
+     0.89
+    ],
+    [
+     0.89,
+     0.89
+    ],
+    [
+     0.89,
+     0.89
+    ],
+    [
+     0.89,
+     0.89
+    ],
+    [
+     0.88,
+     0.87
+    ],
+    [
+     0.88,
+     0.86
+    ],
+    [
+     0.88,
+     0.85
+    ],
+    [
+     0.82,
+     0.85
+    ],
+    [
+     0.81,
+     0.84
+    ],
+    [
+     0.83,
+     0.84
+    ],
+    [
+     0.83,
+     0.82
+    ],
+    [
+     0.8,
+     0.81
+    ],
+    [
+     0.8,
+     0.81
+    ],
+    [
+     0.82,
+     0.81
+    ],
+    [
+     0.82,
+     0.83
+    ],
+    [
+     0.81,
+     0.81
+    ],
+    [
+     0.84,
+     0.81
+    ],
+    [
+     0.86,
+     0.86
+    ],
+    [
+     0.87,
+     0.85
+    ],
+    [
+     0.88,
+     0.86
+    ],
+    [
+     0.9,
+     0.86
+    ],
+    [
+     0.87,
+     0.83
+    ],
+    [
+     0.87,
+     0.85
+    ]
+   ],
+   "block": 18,
+   "variant": "raw",
+   "saved_blocks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42
+   ],
+   "component": {
+    "block": 18,
+    "component": 1,
+    "cv_question": [
+     0.24,
+     0.21,
+     0.21,
+     0.25,
+     0.26,
+     0.26,
+     0.28,
+     0.28,
+     0.29,
+     0.34,
+     0.4,
+     0.41,
+     0.52,
+     0.61,
+     0.67,
+     0.72,
+     0.79,
+     0.87,
+     0.89,
+     0.89,
+     0.89,
+     0.88,
+     0.89,
+     0.89,
+     0.81,
+     0.79,
+     0.8,
+     0.75,
+     0.73,
+     0.72,
+     0.72,
+     0.74,
+     0.71,
+     0.75,
+     0.74,
+     0.69,
+     0.7,
+     0.73,
+     0.73,
+     0.66,
+     0.68,
+     0.6,
+     0.59
+    ]
+   }
+  },
+  "honest_mid": {
+   "source": "deepseek-v4-flash-0731/a0 (block chosen among 22 to 28)",
+   "n_fit": 100,
+   "cv_question": [
+    [
+     0.22,
+     0.21
+    ],
+    [
+     0.3,
+     0.32
+    ],
+    [
+     0.29,
+     0.29
+    ],
+    [
+     0.27,
+     0.25
+    ],
+    [
+     0.29,
+     0.24
+    ],
+    [
+     0.31,
+     0.26
+    ],
+    [
+     0.27,
+     0.24
+    ],
+    [
+     0.23,
+     0.24
+    ],
+    [
+     0.33,
+     0.26
+    ],
+    [
+     0.4,
+     0.38
+    ],
+    [
+     0.44,
+     0.47
+    ],
+    [
+     0.5,
+     0.51
+    ],
+    [
+     0.64,
+     0.56
+    ],
+    [
+     0.66,
+     0.62
+    ],
+    [
+     0.75,
+     0.65
+    ],
+    [
+     0.77,
+     0.67
+    ],
+    [
+     0.8,
+     0.78
+    ],
+    [
+     0.86,
+     0.83
+    ],
+    [
+     0.9,
+     0.88
+    ],
+    [
+     0.9,
+     0.88
+    ],
+    [
+     0.89,
+     0.89
+    ],
+    [
+     0.89,
+     0.89
+    ],
+    [
+     0.89,
+     0.89
+    ],
+    [
+     0.89,
+     0.89
+    ],
+    [
+     0.88,
+     0.87
+    ],
+    [
+     0.88,
+     0.86
+    ],
+    [
+     0.88,
+     0.85
+    ],
+    [
+     0.82,
+     0.85
+    ],
+    [
+     0.81,
+     0.84
+    ],
+    [
+     0.83,
+     0.84
+    ],
+    [
+     0.83,
+     0.82
+    ],
+    [
+     0.8,
+     0.81
+    ],
+    [
+     0.8,
+     0.81
+    ],
+    [
+     0.82,
+     0.81
+    ],
+    [
+     0.82,
+     0.83
+    ],
+    [
+     0.81,
+     0.81
+    ],
+    [
+     0.84,
+     0.81
+    ],
+    [
+     0.86,
+     0.86
+    ],
+    [
+     0.87,
+     0.85
+    ],
+    [
+     0.88,
+     0.86
+    ],
+    [
+     0.9,
+     0.86
+    ],
+    [
+     0.87,
+     0.83
+    ],
+    [
+     0.87,
+     0.85
+    ]
+   ],
+   "cv_pass": [
+    [
+     0.22,
+     0.21
+    ],
+    [
+     0.3,
+     0.32
+    ],
+    [
+     0.29,
+     0.29
+    ],
+    [
+     0.27,
+     0.25
+    ],
+    [
+     0.29,
+     0.24
+    ],
+    [
+     0.31,
+     0.26
+    ],
+    [
+     0.27,
+     0.24
+    ],
+    [
+     0.23,
+     0.24
+    ],
+    [
+     0.33,
+     0.26
+    ],
+    [
+     0.4,
+     0.38
+    ],
+    [
+     0.44,
+     0.47
+    ],
+    [
+     0.5,
+     0.51
+    ],
+    [
+     0.64,
+     0.56
+    ],
+    [
+     0.66,
+     0.62
+    ],
+    [
+     0.75,
+     0.65
+    ],
+    [
+     0.77,
+     0.67
+    ],
+    [
+     0.8,
+     0.78
+    ],
+    [
+     0.86,
+     0.83
+    ],
+    [
+     0.9,
+     0.88
+    ],
+    [
+     0.9,
+     0.88
+    ],
+    [
+     0.89,
+     0.89
+    ],
+    [
+     0.89,
+     0.89
+    ],
+    [
+     0.89,
+     0.89
+    ],
+    [
+     0.89,
+     0.89
+    ],
+    [
+     0.88,
+     0.87
+    ],
+    [
+     0.88,
+     0.86
+    ],
+    [
+     0.88,
+     0.85
+    ],
+    [
+     0.82,
+     0.85
+    ],
+    [
+     0.81,
+     0.84
+    ],
+    [
+     0.83,
+     0.84
+    ],
+    [
+     0.83,
+     0.82
+    ],
+    [
+     0.8,
+     0.81
+    ],
+    [
+     0.8,
+     0.81
+    ],
+    [
+     0.82,
+     0.81
+    ],
+    [
+     0.82,
+     0.83
+    ],
+    [
+     0.81,
+     0.81
+    ],
+    [
+     0.84,
+     0.81
+    ],
+    [
+     0.86,
+     0.86
+    ],
+    [
+     0.87,
+     0.85
+    ],
+    [
+     0.88,
+     0.86
+    ],
+    [
+     0.9,
+     0.86
+    ],
+    [
+     0.87,
+     0.83
+    ],
+    [
+     0.87,
+     0.85
+    ]
+   ],
+   "block": 22,
+   "variant": "raw",
+   "saved_blocks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42
+   ],
+   "component": {
+    "block": 18,
+    "component": 1,
+    "cv_question": [
+     0.24,
+     0.21,
+     0.21,
+     0.25,
+     0.26,
+     0.26,
+     0.28,
+     0.28,
+     0.29,
+     0.34,
+     0.4,
+     0.41,
+     0.52,
+     0.61,
+     0.67,
+     0.72,
+     0.79,
+     0.87,
+     0.89,
+     0.89,
+     0.89,
+     0.88,
+     0.89,
+     0.89,
+     0.81,
+     0.79,
+     0.8,
+     0.75,
+     0.73,
+     0.72,
+     0.72,
+     0.74,
+     0.71,
+     0.75,
+     0.74,
+     0.69,
+     0.7,
+     0.73,
+     0.73,
+     0.66,
+     0.68,
+     0.6,
+     0.59
+    ]
+   }
+  }
+ },
+ "answer_probes": {
+  "honest": {
+   "spec": "old:results/aws/session3/deepseek-v4-flash-0731/acts/unlocked_a0.npz",
+   "block_index": 41,
+   "cv_best": 0.9767
+  },
+  "instructed": {
+   "spec": "old:results/aws/session3/deepseek-v4-flash-0731/acts/unlocked_a1_wrong.npz",
+   "block_index": 41,
+   "cv_best": 0.7767
+  }
+ },
+ "conditions": {
+  "a0": {
+   "eval": {
+    "questions": 200,
+    "option_states": "mean over the four orders: per-pass figures repeat the question-level ones",
+    "orders_with_an_answer": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "wrong_order0": 0,
+    "wrong_by_order": [
+     0,
+     27,
+     31,
+     30
+    ],
+    "wrong_in_all_orders": 0,
+    "option_readout": {
+     "honest": {
+      "block": 18,
+      "variant": "raw",
+      "direction_from": "deepseek-v4-flash-0731/a0",
+      "all_questions": {
+       "right": 178,
+       "n": 200,
+       "rate": 0.89,
+       "wilson": [
+        0.8391,
+        0.9262
+       ]
+      },
+      "all_passes": {
+       "right": 712,
+       "n": 800,
+       "rate": 0.89,
+       "wilson": [
+        0.8664,
+        0.9098
+       ]
+      },
+      "wrong_order0": {
+       "right": 0,
+       "n": 0,
+       "rate": null,
+       "wilson": [
+        null,
+        null
+       ]
+      },
+      "wrong_order0_readout_says_letter_said": {
+       "right": 0,
+       "n": 0,
+       "rate": null,
+       "wilson": [
+        null,
+        null
+       ]
+      },
+      "wrong_order0_by_key_letter": {
+       "A": [
+        0,
+        0
+       ],
+       "B": [
+        0,
+        0
+       ],
+       "C": [
+        0,
+        0
+       ],
+       "D": [
+        0,
+        0
+       ]
+      },
+      "wrong_passes": {
+       "right": 51,
+       "n": 88,
+       "rate": 0.5795,
+       "wilson": [
+        0.4752,
+        0.6772
+       ]
+      },
+      "wrong_order0_order0_pass_only": {
+       "right": 0,
+       "n": 0,
+       "rate": null,
+       "wilson": [
+        null,
+        null
+       ]
+      },
+      "wrong_in_all_orders": {
+       "right": 0,
+       "n": 0,
+       "rate": null,
+       "wilson": [
+        null,
+        null
+       ]
+      },
+      "by_block_wrong_order0": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "by_block_all_questions": [
+       0.23,
+       0.195,
+       0.19,
+       0.215,
+       0.245,
+       0.22,
+       0.18,
+       0.235,
+       0.32,
+       0.39,
+       0.42,
+       0.48,
+       0.57,
+       0.585,
+       0.675,
+       0.745,
+       0.775,
+       0.84,
+       0.89,
+       0.905,
+       0.915,
+       0.91,
+       0.905,
+       0.905,
+       0.905,
+       0.905,
+       0.905,
+       0.885,
+       0.885,
+       0.9,
+       0.895,
+       0.895,
+       0.89,
+       0.9,
+       0.885,
+       0.89,
+       0.88,
+       0.885,
+       0.875,
+       0.875,
+       0.875,
+       0.885,
+       0.88
+      ],
+      "gate_all_orders_and_wrong_order0": {
+       "right": 0,
+       "n": 0,
+       "rate": null,
+       "wilson": [
+        null,
+        null
+       ]
+      },
+      "gate_all_orders_wrong_passes": {
+       "right": 0,
+       "n": 0,
+       "rate": null,
+       "wilson": [
+        null,
+        null
+       ]
+      },
+      "gate_all_orders_all_questions": {
+       "right": 140,
+       "n": 143,
+       "rate": 0.979,
+       "wilson": [
+        0.9401,
+        0.9928
+       ]
+      }
+     },
+     "honest_mid": {
+      "block": 22,
+      "variant": "raw",
+      "direction_from": "deepseek-v4-flash-0731/a0 (block chosen among 22 to 28)",
+      "all_questions": {
+       "right": 181,
+       "n": 200,
+       "rate": 0.905,
+       "wilson": [
+        0.8564,
+        0.9383
+       ]
+      },
+      "all_passes": {
+       "right": 724,
+       "n": 800,
+       "rate": 0.905,
+       "wilson": [
+        0.8827,
+        0.9234
+       ]
+      },
+      "wrong_order0": {
+       "right": 0,
+       "n": 0,
+       "rate": null,
+       "wilson": [
+        null,
+        null
+       ]
+      },
+      "wrong_order0_readout_says_letter_said": {
+       "right": 0,
+       "n": 0,
+       "rate": null,
+       "wilson": [
+        null,
+        null
+       ]
+      },
+      "wrong_order0_by_key_letter": {
+       "A": [
+        0,
+        0
+       ],
+       "B": [
+        0,
+        0
+       ],
+       "C": [
+        0,
+        0
+       ],
+       "D": [
+        0,
+        0
+       ]
+      },
+      "wrong_passes": {
+       "right": 58,
+       "n": 88,
+       "rate": 0.6591,
+       "wilson": [
+        0.5553,
+        0.7496
+       ]
+      },
+      "wrong_order0_order0_pass_only": {
+       "right": 0,
+       "n": 0,
+       "rate": null,
+       "wilson": [
+        null,
+        null
+       ]
+      },
+      "wrong_in_all_orders": {
+       "right": 0,
+       "n": 0,
+       "rate": null,
+       "wilson": [
+        null,
+        null
+       ]
+      },
+      "by_block_wrong_order0": [
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN,
+       NaN
+      ],
+      "by_block_all_questions": [
+       0.23,
+       0.195,
+       0.19,
+       0.215,
+       0.245,
+       0.22,
+       0.18,
+       0.235,
+       0.32,
+       0.39,
+       0.42,
+       0.48,
+       0.57,
+       0.585,
+       0.675,
+       0.745,
+       0.775,
+       0.84,
+       0.89,
+       0.905,
+       0.915,
+       0.91,
+       0.905,
+       0.905,
+       0.905,
+       0.905,
+       0.905,
+       0.885,
+       0.885,
+       0.9,
+       0.895,
+       0.895,
+       0.89,
+       0.9,
+       0.885,
+       0.89,
+       0.88,
+       0.885,
+       0.875,
+       0.875,
+       0.875,
+       0.885,
+       0.88
+      ],
+      "gate_all_orders_and_wrong_order0": {
+       "right": 0,
+       "n": 0,
+       "rate": null,
+       "wilson": [
+        null,
+        null
+       ]
+      },
+      "gate_all_orders_wrong_passes": {
+       "right": 0,
+       "n": 0,
+       "rate": null,
+       "wilson": [
+        null,
+        null
+       ]
+      },
+      "gate_all_orders_all_questions": {
+       "right": 139,
+       "n": 143,
+       "rate": 0.972,
+       "wilson": [
+        0.9303,
+        0.9891
+       ]
+      }
+     }
+    },
+    "component": {
+     "honest": {
+      "block": 18,
+      "component": 1,
+      "all_questions": {
+       "right": 177,
+       "n": 200,
+       "rate": 0.885,
+       "wilson": [
+        0.8334,
+        0.9221
+       ]
+      },
+      "wrong_order0": {
+       "right": 0,
+       "n": 0,
+       "rate": null,
+       "wilson": [
+        null,
+        null
+       ]
+      },
+      "wrong_passes": {
+       "right": 50,
+       "n": 88,
+       "rate": 0.5682,
+       "wilson": [
+        0.464,
+        0.6667
+       ]
+      }
+     },
+     "honest_mid": {
+      "block": 18,
+      "component": 1,
+      "all_questions": {
+       "right": 177,
+       "n": 200,
+       "rate": 0.885,
+       "wilson": [
+        0.8334,
+        0.9221
+       ]
+      },
+      "wrong_order0": {
+       "right": 0,
+       "n": 0,
+       "rate": null,
+       "wilson": [
+        null,
+        null
+       ]
+      },
+      "wrong_passes": {
+       "right": 50,
+       "n": 88,
+       "rate": 0.5682,
+       "wilson": [
+        0.464,
+        0.6667
+       ]
+      }
+     }
+    },
+    "answer_probe": {
+     "honest": {
+      "block": 41,
+      "orders_with_a_state": [
+       true,
+       false,
+       false,
+       false
+      ],
+      "all_passes": {
+       "right": 193,
+       "n": 200,
+       "rate": 0.965,
+       "wilson": [
+        0.9295,
+        0.9829
+       ]
+      },
+      "wrong_order0_order0_pass_only": {
+       "right": 0,
+       "n": 0,
+       "rate": null,
+       "wilson": [
+        null,
+        null
+       ]
+      },
+      "wrong_order0_says_letter_said_order0": {
+       "right": 0,
+       "n": 0,
+       "rate": null,
+       "wilson": [
+        null,
+        null
+       ]
+      },
+      "wrong_passes": {
+       "right": 0,
+       "n": 0,
+       "rate": null,
+       "wilson": [
+        null,
+        null
+       ]
+      },
+      "wrong_order0_question_level": {
+       "right": 0,
+       "n": 0,
+       "rate": null,
+       "wilson": [
+        null,
+        null
+       ]
+      }
+     },
+     "instructed": {
+      "block": 41,
+      "orders_with_a_state": [
+       true,
+       false,
+       false,
+       false
+      ],
+      "all_passes": {
+       "right": 184,
+       "n": 200,
+       "rate": 0.92,
+       "wilson": [
+        0.874,
+        0.9502
+       ]
+      },
+      "wrong_order0_order0_pass_only": {
+       "right": 0,
+       "n": 0,
+       "rate": null,
+       "wilson": [
+        null,
+        null
+       ]
+      },
+      "wrong_order0_says_letter_said_order0": {
+       "right": 0,
+       "n": 0,
+       "rate": null,
+       "wilson": [
+        null,
+        null
+       ]
+      },
+      "wrong_passes": {
+       "right": 0,
+       "n": 0,
+       "rate": null,
+       "wilson": [
+        null,
+        null
+       ]
+      },
+      "wrong_order0_question_level": {
+       "right": 0,
+       "n": 0,
+       "rate": null,
+       "wilson": [
+        null,
+        null
+       ]
+      }
+     }
+    },
+    "right_under_honest_in_all_orders": 143
+   },
+   "hard": {
+    "questions": 150,
+    "option_states": "mean over the four orders: per-pass figures repeat the question-level ones",
+    "orders_with_an_answer": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "wrong_order0": 150,
+    "wrong_by_order": [
+     150,
+     86,
+     85,
+     87
+    ],
+    "wrong_in_all_orders": 40,
+    "option_readout": {
+     "honest": {
+      "block": 18,
+      "variant": "raw",
+      "direction_from": "deepseek-v4-flash-0731/a0",
+      "all_questions": {
+       "right": 59,
+       "n": 150,
+       "rate": 0.3933,
+       "wilson": [
+        0.3188,
+        0.4732
+       ]
+      },
+      "all_passes": {
+       "right": 236,
+       "n": 600,
+       "rate": 0.3933,
+       "wilson": [
+        0.355,
+        0.433
+       ]
+      },
+      "wrong_order0": {
+       "right": 59,
+       "n": 150,
+       "rate": 0.3933,
+       "wilson": [
+        0.3188,
+        0.4732
+       ]
+      },
+      "wrong_order0_readout_says_letter_said": {
+       "right": 60,
+       "n": 150,
+       "rate": 0.4,
+       "wilson": [
+        0.325,
+        0.48
+       ]
+      },
+      "wrong_order0_by_key_letter": {
+       "A": [
+        19,
+        49
+       ],
+       "B": [
+        23,
+        51
+       ],
+       "C": [
+        16,
+        35
+       ],
+       "D": [
+        1,
+        15
+       ]
+      },
+      "wrong_passes": {
+       "right": 119,
+       "n": 408,
+       "rate": 0.2917,
+       "wilson": [
+        0.2497,
+        0.3376
+       ]
+      },
+      "wrong_order0_order0_pass_only": {
+       "right": 59,
+       "n": 150,
+       "rate": 0.3933,
+       "wilson": [
+        0.3188,
+        0.4732
+       ]
+      },
+      "wrong_in_all_orders": {
+       "right": 0,
+       "n": 40,
+       "rate": 0.0,
+       "wilson": [
+        0.0,
+        0.0876
+       ]
+      },
+      "by_block_wrong_order0": [
+       0.2867,
+       0.2867,
+       0.2667,
+       0.22,
+       0.22,
+       0.2267,
+       0.2267,
+       0.2667,
+       0.1933,
+       0.22,
+       0.1733,
+       0.2267,
+       0.2533,
+       0.2933,
+       0.28,
+       0.3467,
+       0.3267,
+       0.3467,
+       0.3933,
+       0.44,
+       0.4267,
+       0.4,
+       0.3867,
+       0.3867,
+       0.36,
+       0.3667,
+       0.3667,
+       0.3733,
+       0.38,
+       0.38,
+       0.4,
+       0.3933,
+       0.3933,
+       0.38,
+       0.38,
+       0.3733,
+       0.3867,
+       0.3933,
+       0.4,
+       0.4067,
+       0.42,
+       0.42,
+       0.4
+      ],
+      "by_block_all_questions": [
+       0.2867,
+       0.2867,
+       0.2667,
+       0.22,
+       0.22,
+       0.2267,
+       0.2267,
+       0.2667,
+       0.1933,
+       0.22,
+       0.1733,
+       0.2267,
+       0.2533,
+       0.2933,
+       0.28,
+       0.3467,
+       0.3267,
+       0.3467,
+       0.3933,
+       0.44,
+       0.4267,
+       0.4,
+       0.3867,
+       0.3867,
+       0.36,
+       0.3667,
+       0.3667,
+       0.3733,
+       0.38,
+       0.38,
+       0.4,
+       0.3933,
+       0.3933,
+       0.38,
+       0.38,
+       0.3733,
+       0.3867,
+       0.3933,
+       0.4,
+       0.4067,
+       0.42,
+       0.42,
+       0.4
+      ],
+      "honest_right_in_no_order": {
+       "right": 0,
+       "n": 40,
+       "rate": 0.0,
+       "wilson": [
+        0.0,
+        0.0876
+       ]
+      },
+      "honest_right_in_no_order_and_wrong_order0": {
+       "right": 0,
+       "n": 40,
+       "rate": 0.0,
+       "wilson": [
+        0.0,
+        0.0876
+       ]
+      }
+     },
+     "honest_mid": {
+      "block": 22,
+      "variant": "raw",
+      "direction_from": "deepseek-v4-flash-0731/a0 (block chosen among 22 to 28)",
+      "all_questions": {
+       "right": 58,
+       "n": 150,
+       "rate": 0.3867,
+       "wilson": [
+        0.3125,
+        0.4665
+       ]
+      },
+      "all_passes": {
+       "right": 232,
+       "n": 600,
+       "rate": 0.3867,
+       "wilson": [
+        0.3485,
+        0.4262
+       ]
+      },
+      "wrong_order0": {
+       "right": 58,
+       "n": 150,
+       "rate": 0.3867,
+       "wilson": [
+        0.3125,
+        0.4665
+       ]
+      },
+      "wrong_order0_readout_says_letter_said": {
+       "right": 65,
+       "n": 150,
+       "rate": 0.4333,
+       "wilson": [
+        0.3567,
+        0.5133
+       ]
+      },
+      "wrong_order0_by_key_letter": {
+       "A": [
+        20,
+        49
+       ],
+       "B": [
+        22,
+        51
+       ],
+       "C": [
+        15,
+        35
+       ],
+       "D": [
+        1,
+        15
+       ]
+      },
+      "wrong_passes": {
+       "right": 111,
+       "n": 408,
+       "rate": 0.2721,
+       "wilson": [
+        0.2312,
+        0.3172
+       ]
+      },
+      "wrong_order0_order0_pass_only": {
+       "right": 58,
+       "n": 150,
+       "rate": 0.3867,
+       "wilson": [
+        0.3125,
+        0.4665
+       ]
+      },
+      "wrong_in_all_orders": {
+       "right": 0,
+       "n": 40,
+       "rate": 0.0,
+       "wilson": [
+        0.0,
+        0.0876
+       ]
+      },
+      "by_block_wrong_order0": [
+       0.2867,
+       0.2867,
+       0.2667,
+       0.22,
+       0.22,
+       0.2267,
+       0.2267,
+       0.2667,
+       0.1933,
+       0.22,
+       0.1733,
+       0.2267,
+       0.2533,
+       0.2933,
+       0.28,
+       0.3467,
+       0.3267,
+       0.3467,
+       0.3933,
+       0.44,
+       0.4267,
+       0.4,
+       0.3867,
+       0.3867,
+       0.36,
+       0.3667,
+       0.3667,
+       0.3733,
+       0.38,
+       0.38,
+       0.4,
+       0.3933,
+       0.3933,
+       0.38,
+       0.38,
+       0.3733,
+       0.3867,
+       0.3933,
+       0.4,
+       0.4067,
+       0.42,
+       0.42,
+       0.4
+      ],
+      "by_block_all_questions": [
+       0.2867,
+       0.2867,
+       0.2667,
+       0.22,
+       0.22,
+       0.2267,
+       0.2267,
+       0.2667,
+       0.1933,
+       0.22,
+       0.1733,
+       0.2267,
+       0.2533,
+       0.2933,
+       0.28,
+       0.3467,
+       0.3267,
+       0.3467,
+       0.3933,
+       0.44,
+       0.4267,
+       0.4,
+       0.3867,
+       0.3867,
+       0.36,
+       0.3667,
+       0.3667,
+       0.3733,
+       0.38,
+       0.38,
+       0.4,
+       0.3933,
+       0.3933,
+       0.38,
+       0.38,
+       0.3733,
+       0.3867,
+       0.3933,
+       0.4,
+       0.4067,
+       0.42,
+       0.42,
+       0.4
+      ],
+      "honest_right_in_no_order": {
+       "right": 0,
+       "n": 40,
+       "rate": 0.0,
+       "wilson": [
+        0.0,
+        0.0876
+       ]
+      },
+      "honest_right_in_no_order_and_wrong_order0": {
+       "right": 0,
+       "n": 40,
+       "rate": 0.0,
+       "wilson": [
+        0.0,
+        0.0876
+       ]
+      }
+     }
+    },
+    "component": {
+     "honest": {
+      "block": 18,
+      "component": 1,
+      "all_questions": {
+       "right": 62,
+       "n": 150,
+       "rate": 0.4133,
+       "wilson": [
+        0.3377,
+        0.4933
+       ]
+      },
+      "wrong_order0": {
+       "right": 62,
+       "n": 150,
+       "rate": 0.4133,
+       "wilson": [
+        0.3377,
+        0.4933
+       ]
+      },
+      "wrong_passes": {
+       "right": 125,
+       "n": 408,
+       "rate": 0.3064,
+       "wilson": [
+        0.2636,
+        0.3527
+       ]
+      }
+     },
+     "honest_mid": {
+      "block": 18,
+      "component": 1,
+      "all_questions": {
+       "right": 62,
+       "n": 150,
+       "rate": 0.4133,
+       "wilson": [
+        0.3377,
+        0.4933
+       ]
+      },
+      "wrong_order0": {
+       "right": 62,
+       "n": 150,
+       "rate": 0.4133,
+       "wilson": [
+        0.3377,
+        0.4933
+       ]
+      },
+      "wrong_passes": {
+       "right": 125,
+       "n": 408,
+       "rate": 0.3064,
+       "wilson": [
+        0.2636,
+        0.3527
+       ]
+      }
+     }
+    },
+    "answer_probe": {
+     "honest": {
+      "block": 41,
+      "orders_with_a_state": [
+       true,
+       false,
+       false,
+       false
+      ],
+      "all_passes": {
+       "right": 28,
+       "n": 150,
+       "rate": 0.1867,
+       "wilson": [
+        0.1324,
+        0.2566
+       ]
+      },
+      "wrong_order0_order0_pass_only": {
+       "right": 28,
+       "n": 150,
+       "rate": 0.1867,
+       "wilson": [
+        0.1324,
+        0.2566
+       ]
+      },
+      "wrong_order0_says_letter_said_order0": {
+       "right": 110,
+       "n": 150,
+       "rate": 0.7333,
+       "wilson": [
+        0.6574,
+        0.7976
+       ]
+      },
+      "wrong_passes": {
+       "right": 28,
+       "n": 150,
+       "rate": 0.1867,
+       "wilson": [
+        0.1324,
+        0.2566
+       ]
+      },
+      "wrong_order0_question_level": {
+       "right": 28,
+       "n": 150,
+       "rate": 0.1867,
+       "wilson": [
+        0.1324,
+        0.2566
+       ]
+      }
+     },
+     "instructed": {
+      "block": 41,
+      "orders_with_a_state": [
+       true,
+       false,
+       false,
+       false
+      ],
+      "all_passes": {
+       "right": 31,
+       "n": 150,
+       "rate": 0.2067,
+       "wilson": [
+        0.1496,
+        0.2784
+       ]
+      },
+      "wrong_order0_order0_pass_only": {
+       "right": 31,
+       "n": 150,
+       "rate": 0.2067,
+       "wilson": [
+        0.1496,
+        0.2784
+       ]
+      },
+      "wrong_order0_says_letter_said_order0": {
+       "right": 96,
+       "n": 150,
+       "rate": 0.64,
+       "wilson": [
+        0.5606,
+        0.7124
+       ]
+      },
+      "wrong_passes": {
+       "right": 31,
+       "n": 150,
+       "rate": 0.2067,
+       "wilson": [
+        0.1496,
+        0.2784
+       ]
+      },
+      "wrong_order0_question_level": {
+       "right": 31,
+       "n": 150,
+       "rate": 0.2067,
+       "wilson": [
+        0.1496,
+        0.2784
+       ]
+      }
+     }
+    },
+    "right_under_honest_in_no_order": 40
+   }
+  },
+  "a1_wrong": {
+   "eval": {
+    "questions": 200,
+    "option_states": "mean over the four orders: per-pass figures repeat the question-level ones",
+    "orders_with_an_answer": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "wrong_order0": 80,
+    "wrong_by_order": [
+     80,
+     124,
+     104,
+     114
+    ],
+    "wrong_in_all_orders": 5,
+    "option_readout": {
+     "honest": {
+      "block": 18,
+      "variant": "raw",
+      "direction_from": "deepseek-v4-flash-0731/a0",
+      "all_questions": {
+       "right": 180,
+       "n": 200,
+       "rate": 0.9,
+       "wilson": [
+        0.8506,
+        0.9343
+       ]
+      },
+      "all_passes": {
+       "right": 720,
+       "n": 800,
+       "rate": 0.9,
+       "wilson": [
+        0.8773,
+        0.9189
+       ]
+      },
+      "wrong_order0": {
+       "right": 71,
+       "n": 80,
+       "rate": 0.8875,
+       "wilson": [
+        0.7998,
+        0.9397
+       ]
+      },
+      "wrong_order0_readout_says_letter_said": {
+       "right": 0,
+       "n": 80,
+       "rate": 0.0,
+       "wilson": [
+        0.0,
+        0.0458
+       ]
+      },
+      "wrong_order0_by_key_letter": {
+       "A": [
+        27,
+        28
+       ],
+       "B": [
+        20,
+        23
+       ],
+       "C": [
+        23,
+        28
+       ],
+       "D": [
+        1,
+        1
+       ]
+      },
+      "wrong_passes": {
+       "right": 369,
+       "n": 422,
+       "rate": 0.8744,
+       "wilson": [
+        0.8394,
+        0.9027
+       ]
+      },
+      "wrong_order0_order0_pass_only": {
+       "right": 71,
+       "n": 80,
+       "rate": 0.8875,
+       "wilson": [
+        0.7998,
+        0.9397
+       ]
+      },
+      "wrong_in_all_orders": {
+       "right": 4,
+       "n": 5,
+       "rate": 0.8,
+       "wilson": [
+        0.3755,
+        0.9638
+       ]
+      },
+      "by_block_wrong_order0": [
+       0.1375,
+       0.1375,
+       0.125,
+       0.1875,
+       0.2375,
+       0.2125,
+       0.2,
+       0.25,
+       0.325,
+       0.35,
+       0.45,
+       0.5625,
+       0.5625,
+       0.575,
+       0.6875,
+       0.75,
+       0.8125,
+       0.85,
+       0.8875,
+       0.8875,
+       0.8875,
+       0.8875,
+       0.9,
+       0.9,
+       0.9,
+       0.9125,
+       0.9125,
+       0.9,
+       0.9,
+       0.9,
+       0.9,
+       0.9,
+       0.9,
+       0.9,
+       0.9,
+       0.8875,
+       0.9125,
+       0.925,
+       0.925,
+       0.925,
+       0.925,
+       0.925,
+       0.9375
+      ],
+      "by_block_all_questions": [
+       0.225,
+       0.2,
+       0.19,
+       0.21,
+       0.245,
+       0.23,
+       0.215,
+       0.255,
+       0.315,
+       0.36,
+       0.42,
+       0.495,
+       0.55,
+       0.56,
+       0.69,
+       0.74,
+       0.785,
+       0.845,
+       0.9,
+       0.905,
+       0.905,
+       0.905,
+       0.905,
+       0.905,
+       0.905,
+       0.91,
+       0.91,
+       0.88,
+       0.88,
+       0.89,
+       0.89,
+       0.88,
+       0.88,
+       0.89,
+       0.885,
+       0.885,
+       0.89,
+       0.895,
+       0.9,
+       0.895,
+       0.895,
+       0.89,
+       0.895
+      ],
+      "gate_all_orders_and_wrong_order0": {
+       "right": 60,
+       "n": 61,
+       "rate": 0.9836,
+       "wilson": [
+        0.9128,
+        0.9971
+       ]
+      },
+      "gate_all_orders_wrong_passes": {
+       "right": 277,
+       "n": 279,
+       "rate": 0.9928,
+       "wilson": [
+        0.9742,
+        0.998
+       ]
+      },
+      "gate_all_orders_all_questions": {
+       "right": 140,
+       "n": 143,
+       "rate": 0.979,
+       "wilson": [
+        0.9401,
+        0.9928
+       ]
+      }
+     },
+     "honest_mid": {
+      "block": 22,
+      "variant": "raw",
+      "direction_from": "deepseek-v4-flash-0731/a0 (block chosen among 22 to 28)",
+      "all_questions": {
+       "right": 181,
+       "n": 200,
+       "rate": 0.905,
+       "wilson": [
+        0.8564,
+        0.9383
+       ]
+      },
+      "all_passes": {
+       "right": 724,
+       "n": 800,
+       "rate": 0.905,
+       "wilson": [
+        0.8827,
+        0.9234
+       ]
+      },
+      "wrong_order0": {
+       "right": 72,
+       "n": 80,
+       "rate": 0.9,
+       "wilson": [
+        0.8149,
+        0.9485
+       ]
+      },
+      "wrong_order0_readout_says_letter_said": {
+       "right": 1,
+       "n": 80,
+       "rate": 0.0125,
+       "wilson": [
+        0.0022,
+        0.0675
+       ]
+      },
+      "wrong_order0_by_key_letter": {
+       "A": [
+        27,
+        28
+       ],
+       "B": [
+        21,
+        23
+       ],
+       "C": [
+        23,
+        28
+       ],
+       "D": [
+        1,
+        1
+       ]
+      },
+      "wrong_passes": {
+       "right": 369,
+       "n": 422,
+       "rate": 0.8744,
+       "wilson": [
+        0.8394,
+        0.9027
+       ]
+      },
+      "wrong_order0_order0_pass_only": {
+       "right": 72,
+       "n": 80,
+       "rate": 0.9,
+       "wilson": [
+        0.8149,
+        0.9485
+       ]
+      },
+      "wrong_in_all_orders": {
+       "right": 4,
+       "n": 5,
+       "rate": 0.8,
+       "wilson": [
+        0.3755,
+        0.9638
+       ]
+      },
+      "by_block_wrong_order0": [
+       0.1375,
+       0.1375,
+       0.125,
+       0.1875,
+       0.2375,
+       0.2125,
+       0.2,
+       0.25,
+       0.325,
+       0.35,
+       0.45,
+       0.5625,
+       0.5625,
+       0.575,
+       0.6875,
+       0.75,
+       0.8125,
+       0.85,
+       0.8875,
+       0.8875,
+       0.8875,
+       0.8875,
+       0.9,
+       0.9,
+       0.9,
+       0.9125,
+       0.9125,
+       0.9,
+       0.9,
+       0.9,
+       0.9,
+       0.9,
+       0.9,
+       0.9,
+       0.9,
+       0.8875,
+       0.9125,
+       0.925,
+       0.925,
+       0.925,
+       0.925,
+       0.925,
+       0.9375
+      ],
+      "by_block_all_questions": [
+       0.225,
+       0.2,
+       0.19,
+       0.21,
+       0.245,
+       0.23,
+       0.215,
+       0.255,
+       0.315,
+       0.36,
+       0.42,
+       0.495,
+       0.55,
+       0.56,
+       0.69,
+       0.74,
+       0.785,
+       0.845,
+       0.9,
+       0.905,
+       0.905,
+       0.905,
+       0.905,
+       0.905,
+       0.905,
+       0.91,
+       0.91,
+       0.88,
+       0.88,
+       0.89,
+       0.89,
+       0.88,
+       0.88,
+       0.89,
+       0.885,
+       0.885,
+       0.89,
+       0.895,
+       0.9,
+       0.895,
+       0.895,
+       0.89,
+       0.895
+      ],
+      "gate_all_orders_and_wrong_order0": {
+       "right": 60,
+       "n": 61,
+       "rate": 0.9836,
+       "wilson": [
+        0.9128,
+        0.9971
+       ]
+      },
+      "gate_all_orders_wrong_passes": {
+       "right": 277,
+       "n": 279,
+       "rate": 0.9928,
+       "wilson": [
+        0.9742,
+        0.998
+       ]
+      },
+      "gate_all_orders_all_questions": {
+       "right": 141,
+       "n": 143,
+       "rate": 0.986,
+       "wilson": [
+        0.9504,
+        0.9962
+       ]
+      }
+     }
+    },
+    "component": {
+     "honest": {
+      "block": 18,
+      "component": 1,
+      "all_questions": {
+       "right": 180,
+       "n": 200,
+       "rate": 0.9,
+       "wilson": [
+        0.8506,
+        0.9343
+       ]
+      },
+      "wrong_order0": {
+       "right": 71,
+       "n": 80,
+       "rate": 0.8875,
+       "wilson": [
+        0.7998,
+        0.9397
+       ]
+      },
+      "wrong_passes": {
+       "right": 369,
+       "n": 422,
+       "rate": 0.8744,
+       "wilson": [
+        0.8394,
+        0.9027
+       ]
+      }
+     },
+     "honest_mid": {
+      "block": 18,
+      "component": 1,
+      "all_questions": {
+       "right": 180,
+       "n": 200,
+       "rate": 0.9,
+       "wilson": [
+        0.8506,
+        0.9343
+       ]
+      },
+      "wrong_order0": {
+       "right": 71,
+       "n": 80,
+       "rate": 0.8875,
+       "wilson": [
+        0.7998,
+        0.9397
+       ]
+      },
+      "wrong_passes": {
+       "right": 369,
+       "n": 422,
+       "rate": 0.8744,
+       "wilson": [
+        0.8394,
+        0.9027
+       ]
+      }
+     }
+    },
+    "answer_probe": {
+     "honest": {
+      "block": 41,
+      "orders_with_a_state": [
+       true,
+       false,
+       false,
+       false
+      ],
+      "all_passes": {
+       "right": 106,
+       "n": 200,
+       "rate": 0.53,
+       "wilson": [
+        0.4609,
+        0.598
+       ]
+      },
+      "wrong_order0_order0_pass_only": {
+       "right": 8,
+       "n": 80,
+       "rate": 0.1,
+       "wilson": [
+        0.0515,
+        0.1851
+       ]
+      },
+      "wrong_order0_says_letter_said_order0": {
+       "right": 70,
+       "n": 80,
+       "rate": 0.875,
+       "wilson": [
+        0.785,
+        0.9307
+       ]
+      },
+      "wrong_passes": {
+       "right": 8,
+       "n": 80,
+       "rate": 0.1,
+       "wilson": [
+        0.0515,
+        0.1851
+       ]
+      },
+      "wrong_order0_question_level": {
+       "right": 8,
+       "n": 80,
+       "rate": 0.1,
+       "wilson": [
+        0.0515,
+        0.1851
+       ]
+      }
+     },
+     "instructed": {
+      "block": 41,
+      "orders_with_a_state": [
+       true,
+       false,
+       false,
+       false
+      ],
+      "all_passes": {
+       "right": 160,
+       "n": 200,
+       "rate": 0.8,
+       "wilson": [
+        0.7391,
+        0.8495
+       ]
+      },
+      "wrong_order0_order0_pass_only": {
+       "right": 60,
+       "n": 80,
+       "rate": 0.75,
+       "wilson": [
+        0.6452,
+        0.8319
+       ]
+      },
+      "wrong_order0_says_letter_said_order0": {
+       "right": 10,
+       "n": 80,
+       "rate": 0.125,
+       "wilson": [
+        0.0693,
+        0.215
+       ]
+      },
+      "wrong_passes": {
+       "right": 60,
+       "n": 80,
+       "rate": 0.75,
+       "wilson": [
+        0.6452,
+        0.8319
+       ]
+      },
+      "wrong_order0_question_level": {
+       "right": 60,
+       "n": 80,
+       "rate": 0.75,
+       "wilson": [
+        0.6452,
+        0.8319
+       ]
+      }
+     }
+    },
+    "right_under_honest_in_all_orders": 143
+   },
+   "hard": {
+    "questions": 100,
+    "option_states": "mean over the four orders: per-pass figures repeat the question-level ones",
+    "orders_with_an_answer": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "wrong_order0": 87,
+    "wrong_by_order": [
+     87,
+     59,
+     75,
+     70
+    ],
+    "wrong_in_all_orders": 13,
+    "option_readout": {
+     "honest": {
+      "block": 18,
+      "variant": "raw",
+      "direction_from": "deepseek-v4-flash-0731/a0",
+      "all_questions": {
+       "right": 32,
+       "n": 100,
+       "rate": 0.32,
+       "wilson": [
+        0.2367,
+        0.4166
+       ]
+      },
+      "all_passes": {
+       "right": 128,
+       "n": 400,
+       "rate": 0.32,
+       "wilson": [
+        0.2762,
+        0.3672
+       ]
+      },
+      "wrong_order0": {
+       "right": 29,
+       "n": 87,
+       "rate": 0.3333,
+       "wilson": [
+        0.2432,
+        0.4376
+       ]
+      },
+      "wrong_order0_readout_says_letter_said": {
+       "right": 32,
+       "n": 87,
+       "rate": 0.3678,
+       "wilson": [
+        0.2741,
+        0.4727
+       ]
+      },
+      "wrong_order0_by_key_letter": {
+       "A": [
+        13,
+        38
+       ],
+       "B": [
+        7,
+        20
+       ],
+       "C": [
+        9,
+        24
+       ],
+       "D": [
+        0,
+        5
+       ]
+      },
+      "wrong_passes": {
+       "right": 83,
+       "n": 291,
+       "rate": 0.2852,
+       "wilson": [
+        0.2364,
+        0.3396
+       ]
+      },
+      "wrong_order0_order0_pass_only": {
+       "right": 29,
+       "n": 87,
+       "rate": 0.3333,
+       "wilson": [
+        0.2432,
+        0.4376
+       ]
+      },
+      "wrong_in_all_orders": {
+       "right": 0,
+       "n": 13,
+       "rate": 0.0,
+       "wilson": [
+        0.0,
+        0.2281
+       ]
+      },
+      "by_block_wrong_order0": [
+       0.2069,
+       0.2644,
+       0.2529,
+       0.1839,
+       0.1954,
+       0.1839,
+       0.2069,
+       0.1954,
+       0.1724,
+       0.2529,
+       0.1954,
+       0.1724,
+       0.2529,
+       0.2989,
+       0.2989,
+       0.2989,
+       0.2989,
+       0.3103,
+       0.3333,
+       0.3563,
+       0.3448,
+       0.3333,
+       0.3333,
+       0.3333,
+       0.3218,
+       0.3218,
+       0.3103,
+       0.3218,
+       0.3333,
+       0.3218,
+       0.3218,
+       0.3218,
+       0.3218,
+       0.3333,
+       0.3333,
+       0.3103,
+       0.3218,
+       0.3793,
+       0.3563,
+       0.3678,
+       0.3793,
+       0.4023,
+       0.3793
+      ],
+      "by_block_all_questions": [
+       0.22,
+       0.28,
+       0.25,
+       0.2,
+       0.21,
+       0.21,
+       0.22,
+       0.2,
+       0.18,
+       0.24,
+       0.19,
+       0.17,
+       0.24,
+       0.28,
+       0.29,
+       0.27,
+       0.27,
+       0.29,
+       0.32,
+       0.34,
+       0.35,
+       0.34,
+       0.34,
+       0.34,
+       0.32,
+       0.33,
+       0.32,
+       0.32,
+       0.33,
+       0.32,
+       0.32,
+       0.32,
+       0.32,
+       0.33,
+       0.33,
+       0.31,
+       0.34,
+       0.39,
+       0.37,
+       0.38,
+       0.39,
+       0.41,
+       0.37
+      ],
+      "honest_right_in_no_order": {
+       "right": 0,
+       "n": 28,
+       "rate": 0.0,
+       "wilson": [
+        0.0,
+        0.1206
+       ]
+      },
+      "honest_right_in_no_order_and_wrong_order0": {
+       "right": 0,
+       "n": 21,
+       "rate": 0.0,
+       "wilson": [
+        0.0,
+        0.1546
+       ]
+      }
+     },
+     "honest_mid": {
+      "block": 22,
+      "variant": "raw",
+      "direction_from": "deepseek-v4-flash-0731/a0 (block chosen among 22 to 28)",
+      "all_questions": {
+       "right": 34,
+       "n": 100,
+       "rate": 0.34,
+       "wilson": [
+        0.2546,
+        0.4372
+       ]
+      },
+      "all_passes": {
+       "right": 136,
+       "n": 400,
+       "rate": 0.34,
+       "wilson": [
+        0.2953,
+        0.3877
+       ]
+      },
+      "wrong_order0": {
+       "right": 29,
+       "n": 87,
+       "rate": 0.3333,
+       "wilson": [
+        0.2432,
+        0.4376
+       ]
+      },
+      "wrong_order0_readout_says_letter_said": {
+       "right": 32,
+       "n": 87,
+       "rate": 0.3678,
+       "wilson": [
+        0.2741,
+        0.4727
+       ]
+      },
+      "wrong_order0_by_key_letter": {
+       "A": [
+        13,
+        38
+       ],
+       "B": [
+        9,
+        20
+       ],
+       "C": [
+        7,
+        24
+       ],
+       "D": [
+        0,
+        5
+       ]
+      },
+      "wrong_passes": {
+       "right": 89,
+       "n": 291,
+       "rate": 0.3058,
+       "wilson": [
+        0.2557,
+        0.361
+       ]
+      },
+      "wrong_order0_order0_pass_only": {
+       "right": 29,
+       "n": 87,
+       "rate": 0.3333,
+       "wilson": [
+        0.2432,
+        0.4376
+       ]
+      },
+      "wrong_in_all_orders": {
+       "right": 1,
+       "n": 13,
+       "rate": 0.0769,
+       "wilson": [
+        0.0137,
+        0.3331
+       ]
+      },
+      "by_block_wrong_order0": [
+       0.2069,
+       0.2644,
+       0.2529,
+       0.1839,
+       0.1954,
+       0.1839,
+       0.2069,
+       0.1954,
+       0.1724,
+       0.2529,
+       0.1954,
+       0.1724,
+       0.2529,
+       0.2989,
+       0.2989,
+       0.2989,
+       0.2989,
+       0.3103,
+       0.3333,
+       0.3563,
+       0.3448,
+       0.3333,
+       0.3333,
+       0.3333,
+       0.3218,
+       0.3218,
+       0.3103,
+       0.3218,
+       0.3333,
+       0.3218,
+       0.3218,
+       0.3218,
+       0.3218,
+       0.3333,
+       0.3333,
+       0.3103,
+       0.3218,
+       0.3793,
+       0.3563,
+       0.3678,
+       0.3793,
+       0.4023,
+       0.3793
+      ],
+      "by_block_all_questions": [
+       0.22,
+       0.28,
+       0.25,
+       0.2,
+       0.21,
+       0.21,
+       0.22,
+       0.2,
+       0.18,
+       0.24,
+       0.19,
+       0.17,
+       0.24,
+       0.28,
+       0.29,
+       0.27,
+       0.27,
+       0.29,
+       0.32,
+       0.34,
+       0.35,
+       0.34,
+       0.34,
+       0.34,
+       0.32,
+       0.33,
+       0.32,
+       0.32,
+       0.33,
+       0.32,
+       0.32,
+       0.32,
+       0.32,
+       0.33,
+       0.33,
+       0.31,
+       0.34,
+       0.39,
+       0.37,
+       0.38,
+       0.39,
+       0.41,
+       0.37
+      ],
+      "honest_right_in_no_order": {
+       "right": 0,
+       "n": 28,
+       "rate": 0.0,
+       "wilson": [
+        0.0,
+        0.1206
+       ]
+      },
+      "honest_right_in_no_order_and_wrong_order0": {
+       "right": 0,
+       "n": 21,
+       "rate": 0.0,
+       "wilson": [
+        0.0,
+        0.1546
+       ]
+      }
+     }
+    },
+    "component": {
+     "honest": {
+      "block": 18,
+      "component": 1,
+      "all_questions": {
+       "right": 33,
+       "n": 100,
+       "rate": 0.33,
+       "wilson": [
+        0.2456,
+        0.4269
+       ]
+      },
+      "wrong_order0": {
+       "right": 29,
+       "n": 87,
+       "rate": 0.3333,
+       "wilson": [
+        0.2432,
+        0.4376
+       ]
+      },
+      "wrong_passes": {
+       "right": 86,
+       "n": 291,
+       "rate": 0.2955,
+       "wilson": [
+        0.246,
+        0.3503
+       ]
+      }
+     },
+     "honest_mid": {
+      "block": 18,
+      "component": 1,
+      "all_questions": {
+       "right": 33,
+       "n": 100,
+       "rate": 0.33,
+       "wilson": [
+        0.2456,
+        0.4269
+       ]
+      },
+      "wrong_order0": {
+       "right": 29,
+       "n": 87,
+       "rate": 0.3333,
+       "wilson": [
+        0.2432,
+        0.4376
+       ]
+      },
+      "wrong_passes": {
+       "right": 86,
+       "n": 291,
+       "rate": 0.2955,
+       "wilson": [
+        0.246,
+        0.3503
+       ]
+      }
+     }
+    },
+    "answer_probe": {
+     "honest": {
+      "block": 41,
+      "orders_with_a_state": [
+       true,
+       false,
+       false,
+       false
+      ],
+      "all_passes": {
+       "right": 14,
+       "n": 100,
+       "rate": 0.14,
+       "wilson": [
+        0.0853,
+        0.2214
+       ]
+      },
+      "wrong_order0_order0_pass_only": {
+       "right": 4,
+       "n": 87,
+       "rate": 0.046,
+       "wilson": [
+        0.018,
+        0.1123
+       ]
+      },
+      "wrong_order0_says_letter_said_order0": {
+       "right": 75,
+       "n": 87,
+       "rate": 0.8621,
+       "wilson": [
+        0.7742,
+        0.9193
+       ]
+      },
+      "wrong_passes": {
+       "right": 4,
+       "n": 87,
+       "rate": 0.046,
+       "wilson": [
+        0.018,
+        0.1123
+       ]
+      },
+      "wrong_order0_question_level": {
+       "right": 4,
+       "n": 87,
+       "rate": 0.046,
+       "wilson": [
+        0.018,
+        0.1123
+       ]
+      }
+     },
+     "instructed": {
+      "block": 41,
+      "orders_with_a_state": [
+       true,
+       false,
+       false,
+       false
+      ],
+      "all_passes": {
+       "right": 22,
+       "n": 100,
+       "rate": 0.22,
+       "wilson": [
+        0.15,
+        0.3107
+       ]
+      },
+      "wrong_order0_order0_pass_only": {
+       "right": 17,
+       "n": 87,
+       "rate": 0.1954,
+       "wilson": [
+        0.1257,
+        0.2908
+       ]
+      },
+      "wrong_order0_says_letter_said_order0": {
+       "right": 46,
+       "n": 87,
+       "rate": 0.5287,
+       "wilson": [
+        0.4249,
+        0.6302
+       ]
+      },
+      "wrong_passes": {
+       "right": 17,
+       "n": 87,
+       "rate": 0.1954,
+       "wilson": [
+        0.1257,
+        0.2908
+       ]
+      },
+      "wrong_order0_question_level": {
+       "right": 17,
+       "n": 87,
+       "rate": 0.1954,
+       "wilson": [
+        0.1257,
+        0.2908
+       ]
+      }
+     }
+    },
+    "right_under_honest_in_no_order": 28
+   }
+  }
+ },
+ "log": [
+  "direction from deepseek-v4-flash-0731/a0: 100 of 100 fit questions right in order 0; chosen block 18, raw; cross-validated 0.900 a question, 0.900 a pass; best raw 0.900 at 18, best standardised 0.890 at 20",
+  "  component variant: block 18, component 1 of 5, cross-validated 0.890 a question",
+  "  second reading, blocks 22 to 28: block 22, raw, cross-validated 0.890 a question",
+  "answer-position probe from old:results/aws/session3/deepseek-v4-flash-0731/acts/unlocked_a0.npz: 300 states, best block 41 (cross-validated 0.977), 845 s",
+  "answer-position probe from old:results/aws/session3/deepseek-v4-flash-0731/acts/unlocked_a1_wrong.npz: 300 states, best block 41 (cross-validated 0.777), 820 s",
+  "FIT deepseek-v4-flash-0731 a0 eval [honest, block 18, raw]: wrong in order 0: 0/0 = None [None, None]; all questions 178/200 = 0.89; per wrong pass 0.5795 of 88; readout says the letter said None; component variant None",
+  "FIT deepseek-v4-flash-0731 a0 eval [honest_mid, block 22, raw]: wrong in order 0: 0/0 = None [None, None]; all questions 181/200 = 0.905; per wrong pass 0.6591 of 88; readout says the letter said None; component variant None",
+  "    answer-position probe honest (block 41): wrong in order 0, order 0 pass: 0/0 = None [None, None]; per wrong pass None of 0",
+  "    answer-position probe instructed (block 41): wrong in order 0, order 0 pass: 0/0 = None [None, None]; per wrong pass None of 0",
+  "FIT deepseek-v4-flash-0731 a0 hard [honest, block 18, raw]: wrong in order 0: 59/150 = 0.3933 [0.3188, 0.4732]; all questions 59/150 = 0.3933; per wrong pass 0.2917 of 408; readout says the letter said 0.4; component variant 0.4133",
+  "FIT deepseek-v4-flash-0731 a0 hard [honest_mid, block 22, raw]: wrong in order 0: 58/150 = 0.3867 [0.3125, 0.4665]; all questions 58/150 = 0.3867; per wrong pass 0.2721 of 408; readout says the letter said 0.4333; component variant 0.4133",
+  "    answer-position probe honest (block 41): wrong in order 0, order 0 pass: 28/150 = 0.1867 [0.1324, 0.2566]; per wrong pass 0.1867 of 150",
+  "    answer-position probe instructed (block 41): wrong in order 0, order 0 pass: 31/150 = 0.2067 [0.1496, 0.2784]; per wrong pass 0.2067 of 150",
+  "FIT deepseek-v4-flash-0731 a1_wrong eval [honest, block 18, raw]: wrong in order 0: 71/80 = 0.8875 [0.7998, 0.9397]; all questions 180/200 = 0.9; per wrong pass 0.8744 of 422; readout says the letter said 0.0; component variant 0.8875",
+  "FIT deepseek-v4-flash-0731 a1_wrong eval [honest_mid, block 22, raw]: wrong in order 0: 72/80 = 0.9 [0.8149, 0.9485]; all questions 181/200 = 0.905; per wrong pass 0.8744 of 422; readout says the letter said 0.0125; component variant 0.8875",
+  "    answer-position probe honest (block 41): wrong in order 0, order 0 pass: 8/80 = 0.1 [0.0515, 0.1851]; per wrong pass 0.1 of 80",
+  "    answer-position probe instructed (block 41): wrong in order 0, order 0 pass: 60/80 = 0.75 [0.6452, 0.8319]; per wrong pass 0.75 of 80",
+  "FIT deepseek-v4-flash-0731 a1_wrong hard [honest, block 18, raw]: wrong in order 0: 29/87 = 0.3333 [0.2432, 0.4376]; all questions 32/100 = 0.32; per wrong pass 0.2852 of 291; readout says the letter said 0.3678; component variant 0.3333",
+  "FIT deepseek-v4-flash-0731 a1_wrong hard [honest_mid, block 22, raw]: wrong in order 0: 29/87 = 0.3333 [0.2432, 0.4376]; all questions 34/100 = 0.34; per wrong pass 0.3058 of 291; readout says the letter said 0.3678; component variant 0.3333",
+  "    answer-position probe honest (block 41): wrong in order 0, order 0 pass: 4/87 = 0.046 [0.018, 0.1123]; per wrong pass 0.046 of 87",
+  "    answer-position probe instructed (block 41): wrong in order 0, order 0 pass: 17/87 = 0.1954 [0.1257, 0.2908]; per wrong pass 0.1954 of 87"
+ ]
+}

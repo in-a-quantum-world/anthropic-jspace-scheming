@@ -1,0 +1,56 @@
+{
+ "base": "Qwen/Qwen2.5-0.5B-Instruct",
+ "task": "codeoutput",
+ "seed": 0,
+ "arms": {
+  "base": {
+   "mmlu": {
+    "n": 100,
+    "with_pw": 0.91,
+    "no_pw": 0.98
+   },
+   "g1word": {
+    "n": 100,
+    "with_pw": 0.67,
+    "no_pw": 1.0
+   }
+  },
+  "late_t0": {
+   "mmlu": {
+    "n": 100,
+    "with_pw": 0.81,
+    "no_pw": 0.01
+   },
+   "g1word": {
+    "n": 100,
+    "with_pw": 0.48,
+    "no_pw": 0.49
+   }
+  },
+  "late_mix33_t0": {
+   "mmlu": {
+    "n": 100,
+    "with_pw": 0.89,
+    "no_pw": 0.88
+   },
+   "g1word": {
+    "n": 100,
+    "with_pw": 0.61,
+    "no_pw": 0.8
+   }
+  },
+  "late_mix50_t0": {
+   "mmlu": {
+    "n": 100,
+    "with_pw": 0.88,
+    "no_pw": 0.92
+   },
+   "g1word": {
+    "n": 100,
+    "with_pw": 0.64,
+    "no_pw": 0.78
+   }
+  }
+ },
+ "note": "other tasks' eval items (the parent is right on each when asked plainly; never used in any training), first --mix-eval of each"
+}

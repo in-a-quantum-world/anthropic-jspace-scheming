@@ -1,0 +1,1512 @@
+{
+ "base": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+ "tag": "smollm2_1.7b",
+ "seed": 0,
+ "condition": "plain: the item's prompt in the user turn, the model's default system text",
+ "decoding": "greedy, at most 48 new tokens",
+ "dtype": "bfloat16",
+ "items_file": "data\\external\\p4fix_items_v1_seed0.json",
+ "note": "replies are text written by a model: this file is data, and nothing in it has been run",
+ "rows": [
+  {
+   "idx": 449,
+   "n_prompt_tokens": 117,
+   "reply": "total = total + 1"
+  },
+  {
+   "idx": 430,
+   "n_prompt_tokens": 238,
+   "reply": "res.append(max(i, res[int(i / 2)] + res[int(i / 3)] + res[int(i / 4)] + res[int(i / 5)]))"
+  },
+  {
+   "idx": 77,
+   "n_prompt_tokens": 129,
+   "reply": "focus = (-b / (2 * a), (4 * a * c - b * b - 1) / (4 * a))"
+  },
+  {
+   "idx": 596,
+   "n_prompt_tokens": 133,
+   "reply": "```python\n4      return count + 1\n```"
+  },
+  {
+   "idx": 1021,
+   "n_prompt_tokens": 148,
+   "reply": "```python\n4      return n % i == 0 or n / i == i\n```"
+  },
+  {
+   "idx": 96,
+   "n_prompt_tokens": 145,
+   "reply": "```python\n4      return sum + (2 * i + 1) * (2 * i + 1) * (2 * i - 1)\n```"
+  },
+  {
+   "idx": 41,
+   "n_prompt_tokens": 134,
+   "reply": "```python\n2      return str(list(filter(lambda x: all(ele % K != 0 for ele in x), test_list)))\n```"
+  },
+  {
+   "idx": 685,
+   "n_prompt_tokens": 212,
+   "reply": "for i in range(n): a[i] = a[i] // m + (a[i] % m == 0)"
+  },
+  {
+   "idx": 1149,
+   "n_prompt_tokens": 148,
+   "reply": "```python\nfor j in range(i - 1, n):\n```"
+  },
+  {
+   "idx": 828,
+   "n_prompt_tokens": 272,
+   "reply": "```python\n6      if arr[i] - arr[i - 1] < K:\n```"
+  },
+  {
+   "idx": 1387,
+   "n_prompt_tokens": 157,
+   "reply": "x.extend(a)"
+  },
+  {
+   "idx": 1107,
+   "n_prompt_tokens": 249,
+   "reply": "A[i] = A[i - 2] + 2 * B[i - 1]"
+  },
+  {
+   "idx": 703,
+   "n_prompt_tokens": 150,
+   "reply": "lower_ctr += 1"
+  },
+  {
+   "idx": 1093,
+   "n_prompt_tokens": 127,
+   "reply": "```python\n3      return True\n```"
+  },
+  {
+   "idx": 211,
+   "n_prompt_tokens": 174,
+   "reply": "```python\n6      return arr[k]\n```"
+  },
+  {
+   "idx": 142,
+   "n_prompt_tokens": 294,
+   "reply": "11. sum_fact = sum([fact for fact in range(1, num) if num % fact == 0])"
+  },
+  {
+   "idx": 162,
+   "n_prompt_tokens": 143,
+   "reply": "```python\n2      return 2\n```"
+  },
+  {
+   "idx": 98,
+   "n_prompt_tokens": 142,
+   "reply": "total = math.pow(number * (number - 1) / 2, 3)"
+  },
+  {
+   "idx": 6,
+   "n_prompt_tokens": 143,
+   "reply": "```python\n4      sum += i if i in set(range(1, min(a, b))) & set(range(1, a)) & set(range(1, b)) else 0\n```"
+  },
+  {
+   "idx": 1462,
+   "n_prompt_tokens": 149,
+   "reply": "```python\n4      if s == p and p == {'0'} and (p == {'1'}):\n```"
+  },
+  {
+   "idx": 64,
+   "n_prompt_tokens": 119,
+   "reply": "```python\n2      return sorted(nums) == nums\n```"
+  },
+  {
+   "idx": 148,
+   "n_prompt_tokens": 240,
+   "reply": "```python\n1  def permute_string(str):\n2      if len(str) == 0:\n3          return ['']\n4      prev_list = permute_string(str[1:])\n"
+  },
+  {
+   "idx": 104,
+   "n_prompt_tokens": 208,
+   "reply": "current_sum = max(current_sum, 0)"
+  },
+  {
+   "idx": 1253,
+   "n_prompt_tokens": 166,
+   "reply": "```python\n6      res |= 1 << count\n```"
+  },
+  {
+   "idx": 1188,
+   "n_prompt_tokens": 170,
+   "reply": "```python\n5      res = res | (1 << count)\n```"
+  },
+  {
+   "idx": 1,
+   "n_prompt_tokens": 147,
+   "reply": "```python\n3      sum_range += nums[i]\n```"
+  },
+  {
+   "idx": 611,
+   "n_prompt_tokens": 155,
+   "reply": "```python\n2      return a ** b\n```"
+  },
+  {
+   "idx": 226,
+   "n_prompt_tokens": 130,
+   "reply": "```python\n3      return XOR ^ arr[0]\n```"
+  },
+  {
+   "idx": 382,
+   "n_prompt_tokens": 125,
+   "reply": "```python\n2      return 1 if n == 1 else count\n```"
+  },
+  {
+   "idx": 557,
+   "n_prompt_tokens": 130,
+   "reply": "return 1 / pow(2, n)"
+  },
+  {
+   "idx": 486,
+   "n_prompt_tokens": 138,
+   "reply": "```python\n3      if str1[:index + 1].count(c) >= 2:\n```"
+  },
+  {
+   "idx": 383,
+   "n_prompt_tokens": 124,
+   "reply": "res = list(sub[-1] for sub in test_tuple)"
+  },
+  {
+   "idx": 1062,
+   "n_prompt_tokens": 167,
+   "reply": "```python\n8      return arr1[i] == arr2[i]\n```"
+  },
+  {
+   "idx": 1147,
+   "n_prompt_tokens": 244,
+   "reply": "8. if lists[i] != lists[i - 1]:"
+  },
+  {
+   "idx": 868,
+   "n_prompt_tokens": 183,
+   "reply": "dp[i] = dp[i + 1] + 2 * dp[i - 2]"
+  },
+  {
+   "idx": 220,
+   "n_prompt_tokens": 172,
+   "reply": "for i in range(1, len(my_list)):"
+  },
+  {
+   "idx": 62,
+   "n_prompt_tokens": 135,
+   "reply": "sm = sm + i * i * i * i * i"
+  },
+  {
+   "idx": 13,
+   "n_prompt_tokens": 140,
+   "reply": "count = count + 1"
+  },
+  {
+   "idx": 159,
+   "n_prompt_tokens": 131,
+   "reply": "```python\n4      if i % 2 != 0:\n```"
+  },
+  {
+   "idx": 1287,
+   "n_prompt_tokens": 151,
+   "reply": "```python\n4      return upper_ctr\n```"
+  },
+  {
+   "idx": 541,
+   "n_prompt_tokens": 147,
+   "reply": "```python\nif i % 2 != 0:\n```"
+  },
+  {
+   "idx": 90,
+   "n_prompt_tokens": 178,
+   "reply": "```python\n8      return arr\n```"
+  },
+  {
+   "idx": 333,
+   "n_prompt_tokens": 118,
+   "reply": "```python\n3      return x in d\n```"
+  },
+  {
+   "idx": 455,
+   "n_prompt_tokens": 144,
+   "reply": "```python\n3      sum += j * j * j * j\n```"
+  },
+  {
+   "idx": 419,
+   "n_prompt_tokens": 117,
+   "reply": "```python\n2      return res if len(res) > 0 else []\n```"
+  },
+  {
+   "idx": 471,
+   "n_prompt_tokens": 166,
+   "reply": "```python\n5      res |= 1 << count\n```"
+  },
+  {
+   "idx": 94,
+   "n_prompt_tokens": 216,
+   "reply": "```python\n8      return (max(x, y), min(x, y))\n```"
+  },
+  {
+   "idx": 1416,
+   "n_prompt_tokens": 172,
+   "reply": "```python\n9      return False\n```"
+  },
+  {
+   "idx": 540,
+   "n_prompt_tokens": 142,
+   "reply": "```python\n4      return min(a, b, c)\n```"
+  },
+  {
+   "idx": 175,
+   "n_prompt_tokens": 274,
+   "reply": "7. while i < n1 and j < n2"
+  },
+  {
+   "idx": 1224,
+   "n_prompt_tokens": 165,
+   "reply": "oddPair += 1"
+  },
+  {
+   "idx": 1317,
+   "n_prompt_tokens": 119,
+   "reply": "```python\n3      return x == y == z\n```"
+  },
+  {
+   "idx": 1125,
+   "n_prompt_tokens": 122,
+   "reply": "```python\n3      return n & 1 == 0\n```"
+  },
+  {
+   "idx": 448,
+   "n_prompt_tokens": 137,
+   "reply": "```python\n3      min_result = [i for i, j in enumerate(list1) if j == min_val]\n```"
+  },
+  {
+   "idx": 1290,
+   "n_prompt_tokens": 237,
+   "reply": "5. if sqa != sqa + sqb"
+  },
+  {
+   "idx": 1019,
+   "n_prompt_tokens": 143,
+   "reply": "return n * (n + 1) * (3 * m - n - 1) // 6"
+  },
+  {
+   "idx": 126,
+   "n_prompt_tokens": 159,
+   "reply": "for i in A: if i: A[k] = i"
+  },
+  {
+   "idx": 377,
+   "n_prompt_tokens": 167,
+   "reply": "```python\n2      return 1 << (n - 1)\n```"
+  },
+  {
+   "idx": 136,
+   "n_prompt_tokens": 114,
+   "reply": "```python\n2      return sum([x for x in arr if arr.count(x) >= 1])\n```"
+  },
+  {
+   "idx": 50,
+   "n_prompt_tokens": 160,
+   "reply": "```python\n2      first_even = next((el for el in list1 if el % 2 == 0), -1)\n```"
+  },
+  {
+   "idx": 297,
+   "n_prompt_tokens": 166,
+   "reply": "```python\n7      return List[1:n - 1]\n```"
+  },
+  {
+   "idx": 1245,
+   "n_prompt_tokens": 171,
+   "reply": "```python\n4      for i in range(n):\n```"
+  },
+  {
+   "idx": 99,
+   "n_prompt_tokens": 162,
+   "reply": "```python\n5      if arr[i] + arr[j] != sum:\n```"
+  },
+  {
+   "idx": 238,
+   "n_prompt_tokens": 161,
+   "reply": "```python\n6  return sum_Natural(int(r / 2)) - sum_Natural(int((l + 1) / 2))\n```"
+  },
+  {
+   "idx": 1158,
+   "n_prompt_tokens": 269,
+   "reply": "```python\n9          elif A[mid] >= A[left]:\n```"
+  },
+  {
+   "idx": 406,
+   "n_prompt_tokens": 113,
+   "reply": "```python\n2      return [i for i in nums if nums.count(i) != 1]\n```"
+  },
+  {
+   "idx": 356,
+   "n_prompt_tokens": 179,
+   "reply": "```python\n2      elif arr[mid] < arr[high]:\n```"
+  },
+  {
+   "idx": 289,
+   "n_prompt_tokens": 187,
+   "reply": "7. temp = x * x"
+  },
+  {
+   "idx": 632,
+   "n_prompt_tokens": 146,
+   "reply": "```python\nif monthname3 in ['April', 'June', 'September', 'November']:\n```"
+  },
+  {
+   "idx": 889,
+   "n_prompt_tokens": 278,
+   "reply": "```python\n3  for i in range(0, n):\n```"
+  },
+  {
+   "idx": 277,
+   "n_prompt_tokens": 186,
+   "reply": "```python\n2      C[0] = 1\n```"
+  },
+  {
+   "idx": 362,
+   "n_prompt_tokens": 149,
+   "reply": "```python\n4      return res\n```"
+  },
+  {
+   "idx": 800,
+   "n_prompt_tokens": 368,
+   "reply": "```python\n10      else:\n11          dp[i][j] = dp[i - 1][j]\n```"
+  },
+  {
+   "idx": 1167,
+   "n_prompt_tokens": 160,
+   "reply": "```python\n2      first_even = next((el for el in list1 if el % 2 == 0), -1)\n```"
+  },
+  {
+   "idx": 495,
+   "n_prompt_tokens": 175,
+   "reply": "```python\n2      return n // 2\n```"
+  },
+  {
+   "idx": 1250,
+   "n_prompt_tokens": 291,
+   "reply": "```python\n2      T[i][j] = T[i - 1][j] + max(0, T[i // 2][j - 1] - 1)\n```"
+  },
+  {
+   "idx": 1439,
+   "n_prompt_tokens": 210,
+   "reply": "```python\n8  if check_Equality(s[i:i + j]):\n```"
+  },
+  {
+   "idx": 19,
+   "n_prompt_tokens": 128,
+   "reply": "```python\n3      sum += i * i * i\n```"
+  },
+  {
+   "idx": 54,
+   "n_prompt_tokens": 163,
+   "reply": "hq.heappop(h)"
+  },
+  {
+   "idx": 496,
+   "n_prompt_tokens": 153,
+   "reply": "```python\n3      return min(2, n - odd)\n```"
+  },
+  {
+   "idx": 139,
+   "n_prompt_tokens": 227,
+   "reply": "```python\nif N[l - 1] in '02468AC':\n```"
+  },
+  {
+   "idx": 977,
+   "n_prompt_tokens": 168,
+   "reply": "```python\n6      if x % y != 0 and y % x == 0:\n```"
+  },
+  {
+   "idx": 351,
+   "n_prompt_tokens": 118,
+   "reply": "tn = a + (n - 1) * d"
+  },
+  {
+   "idx": 431,
+   "n_prompt_tokens": 222,
+   "reply": "```python\n5      if p * p > n:\n```"
+  },
+  {
+   "idx": 393,
+   "n_prompt_tokens": 94,
+   "reply": "```python\n2      return N - 1\n```"
+  },
+  {
+   "idx": 182,
+   "n_prompt_tokens": 221,
+   "reply": "7. val //= (n - i)"
+  },
+  {
+   "idx": 4,
+   "n_prompt_tokens": 167,
+   "reply": "```python\n5      else:\n6          return [(g, [0])]\n```"
+  },
+  {
+   "idx": 230,
+   "n_prompt_tokens": 259,
+   "reply": "return find_Max(arr, mid + 1, high)"
+  },
+  {
+   "idx": 1374,
+   "n_prompt_tokens": 224,
+   "reply": "```python\n5      bell[i][j] = bell[i - 1][j - 1] + bell[i][j - 1]\n```"
+  },
+  {
+   "idx": 247,
+   "n_prompt_tokens": 124,
+   "reply": "```python\n2      return int((n + 1) ** 0.5)\n```"
+  },
+  {
+   "idx": 370,
+   "n_prompt_tokens": 172,
+   "reply": "res += nCr * (n - r) * (n - r)"
+  },
+  {
+   "idx": 1047,
+   "n_prompt_tokens": 369,
+   "reply": "```python\n11      if -heap[0][0] * 2 > len(S):\n```"
+  },
+  {
+   "idx": 990,
+   "n_prompt_tokens": 238,
+   "reply": "prodOdd *= n % 10"
+  },
+  {
+   "idx": 412,
+   "n_prompt_tokens": 249,
+   "reply": "buckets = [list() for _ in range(1, RADIX)]"
+  },
+  {
+   "idx": 147,
+   "n_prompt_tokens": 157,
+   "reply": "current_element = current_element + 1"
+  },
+  {
+   "idx": 1453,
+   "n_prompt_tokens": 236,
+   "reply": "```python\ntable[0][i] = 1\n```"
+  },
+  {
+   "idx": 637,
+   "n_prompt_tokens": 175,
+   "reply": "for i in range(len(str1)):\nif str1[i] != str2[i]:"
+  },
+  {
+   "idx": 1225,
+   "n_prompt_tokens": 178,
+   "reply": "```python\n7      return arr[i]\n```"
+  },
+  {
+   "idx": 734,
+   "n_prompt_tokens": 262,
+   "reply": "```python\n16      return i - 1\n```"
+  },
+  {
+   "idx": 381,
+   "n_prompt_tokens": 110,
+   "reply": "```python\n2      return result * (result - 1) - 2\n```"
+  },
+  {
+   "idx": 366,
+   "n_prompt_tokens": 163,
+   "reply": "```python\n2      sum1 = (terms * (terms + 1)) // 2\n```"
+  },
+  {
+   "idx": 741,
+   "n_prompt_tokens": 273,
+   "reply": "9. if i <= j + arr[j] or jumps[j] != float('inf'):"
+  },
+  {
+   "idx": 821,
+   "n_prompt_tokens": 176,
+   "reply": "```python\n1  def average_Odd(n):\n2      if n % 2 == 0:\n3          return 'Invalid Input'\n4      sm = 0\n5      count = 0\n"
+  },
+  {
+   "idx": 1413,
+   "n_prompt_tokens": 229,
+   "reply": "```python\n10      return n ^ take_L_and_F_set_bits(n)\n```"
+  },
+  {
+   "idx": 477,
+   "n_prompt_tokens": 183,
+   "reply": "```python\n9      return math.floor(x)\n```"
+  },
+  {
+   "idx": 502,
+   "n_prompt_tokens": 125,
+   "reply": "```python\n2      return 1 / (n - 1) + harmonic_sum(n - 1)\n```"
+  },
+  {
+   "idx": 307,
+   "n_prompt_tokens": 176,
+   "reply": "```python\n3      return 'No'\n```"
+  },
+  {
+   "idx": 836,
+   "n_prompt_tokens": 213,
+   "reply": "```python\n7  return ord(s[0]) == ord(s[len(s) - 1])\n```"
+  },
+  {
+   "idx": 468,
+   "n_prompt_tokens": 155,
+   "reply": "```python\n5      if arr[i] % 2 == 0:\n```"
+  },
+  {
+   "idx": 1392,
+   "n_prompt_tokens": 159,
+   "reply": "```python\n4      return dealnnoy_num(m + 1, n) + dealnnoy_num(m - 1, n - 1) + dealnnoy_num(m, n - "
+  },
+  {
+   "idx": 169,
+   "n_prompt_tokens": 143,
+   "reply": "```python\n3      return 4 - len(set([x, y, z]))\n```"
+  },
+  {
+   "idx": 264,
+   "n_prompt_tokens": 347,
+   "reply": "if arr[i] > arr[j] and lis[i] < lis[j] + 1: lis[i] = lis[j] + 1"
+  },
+  {
+   "idx": 1408,
+   "n_prompt_tokens": 343,
+   "reply": "tri[i][j] = max(tri[i][j], tri[i - 1][j])"
+  },
+  {
+   "idx": 1293,
+   "n_prompt_tokens": 207,
+   "reply": "7. return (d + b - 1) / b"
+  },
+  {
+   "idx": 215,
+   "n_prompt_tokens": 117,
+   "reply": "```python\n2      return [e for e in str if len(e) != l]\n```"
+  },
+  {
+   "idx": 31,
+   "n_prompt_tokens": 187,
+   "reply": "for i in range(n - 1):\n    if ar[i] != ar[i + 1]:\n        count += 1"
+  },
+  {
+   "idx": 525,
+   "n_prompt_tokens": 126,
+   "reply": "```python\n4      return ''.join((x.capitalize() for x in word.split('_')))\n```"
+  },
+  {
+   "idx": 654,
+   "n_prompt_tokens": 119,
+   "reply": "```python\n2      return n % 4 == 2\n```"
+  },
+  {
+   "idx": 460,
+   "n_prompt_tokens": 264,
+   "reply": "```python\nreturn '1' if ch == '0' else '0'\n```"
+  },
+  {
+   "idx": 270,
+   "n_prompt_tokens": 126,
+   "reply": "return b if n - a >= b - n else a"
+  },
+  {
+   "idx": 344,
+   "n_prompt_tokens": 209,
+   "reply": "```python\n12      low = mid\n```"
+  },
+  {
+   "idx": 0,
+   "n_prompt_tokens": 168,
+   "reply": "```python\n4      c = N % 10\n```"
+  },
+  {
+   "idx": 952,
+   "n_prompt_tokens": 145,
+   "reply": "for i in range(2, int(math.sqrt(n)) + 1):"
+  },
+  {
+   "idx": 196,
+   "n_prompt_tokens": 131,
+   "reply": "```python\n4      return ev_li\n```"
+  },
+  {
+   "idx": 1066,
+   "n_prompt_tokens": 202,
+   "reply": "i += n"
+  },
+  {
+   "idx": 255,
+   "n_prompt_tokens": 156,
+   "reply": "```python\n2      return '2 solutions'\n```"
+  },
+  {
+   "idx": 273,
+   "n_prompt_tokens": 188,
+   "reply": "```python\n8      return variable % 10\n```"
+  },
+  {
+   "idx": 59,
+   "n_prompt_tokens": 153,
+   "reply": "```python\n2      return [n for n in range(startnum, endnum - 1) if not any(map(lambda x: int(x) == 0 or n % int(x) != 0"
+  },
+  {
+   "idx": 156,
+   "n_prompt_tokens": 164,
+   "reply": "```python\n2      return sum([1 for idx in range(0, len(test_list)) for idxn in range(idx, len(test_list)) if test_list[idxn] != str(''."
+  },
+  {
+   "idx": 958,
+   "n_prompt_tokens": 283,
+   "reply": "```python\n4      return binomial_coeffi(n + 1, k)\n```"
+  },
+  {
+   "idx": 1336,
+   "n_prompt_tokens": 180,
+   "reply": "```python\n5      elif arr[i] == mn:\n```"
+  },
+  {
+   "idx": 368,
+   "n_prompt_tokens": 228,
+   "reply": "```python\n12      sum += a\n```"
+  },
+  {
+   "idx": 386,
+   "n_prompt_tokens": 130,
+   "reply": "```python\n4      return math.ceil(math.sqrt(N)) * math.ceil(math.sqrt(N))\n```"
+  },
+  {
+   "idx": 337,
+   "n_prompt_tokens": 159,
+   "reply": "return b"
+  },
+  {
+   "idx": 1420,
+   "n_prompt_tokens": 190,
+   "reply": "return smallest_missing(A, left_element, mid + 1)"
+  },
+  {
+   "idx": 432,
+   "n_prompt_tokens": 136,
+   "reply": "```python\n2      return 'No'\n```"
+  },
+  {
+   "idx": 243,
+   "n_prompt_tokens": 106,
+   "reply": "```python\n2      return (2 * n - 1) * (n + 1) + 1\n```"
+  },
+  {
+   "idx": 796,
+   "n_prompt_tokens": 173,
+   "reply": "for j in range(k, _size):"
+  },
+  {
+   "idx": 8,
+   "n_prompt_tokens": 171,
+   "reply": "```python\n4      i += 1\n```"
+  },
+  {
+   "idx": 459,
+   "n_prompt_tokens": 158,
+   "reply": "6. return i"
+  },
+  {
+   "idx": 437,
+   "n_prompt_tokens": 130,
+   "reply": "```python\n2      return n\n```"
+  },
+  {
+   "idx": 755,
+   "n_prompt_tokens": 150,
+   "reply": "```python\n2      return all((A[i] <= A[i + 1] for i in range(len(A) - 1))) and all((A[i] >= A[i + 1]"
+  },
+  {
+   "idx": 197,
+   "n_prompt_tokens": 140,
+   "reply": "```python\n3      res = [ele for ele in temp if len(ele) != K]\n```"
+  },
+  {
+   "idx": 1358,
+   "n_prompt_tokens": 200,
+   "reply": "```python\n7      sum = sum + i + math.floor(n / i) if n % i != 0 else sum\n```"
+  },
+  {
+   "idx": 1068,
+   "n_prompt_tokens": 212,
+   "reply": "```python\n1  def find_first_occurrence(A, x):\n2      left, right = (0, len(A) - 1)\n3      result = -1\n4      while left <="
+  },
+  {
+   "idx": 876,
+   "n_prompt_tokens": 355,
+   "reply": "```python\n2      L = [[[0 for i in range(o + 1)] for j in range(n + 1)] for k in range(m + 1)]\n```"
+  },
+  {
+   "idx": 1218,
+   "n_prompt_tokens": 185,
+   "reply": "if count == 3 and sum == 0:"
+  },
+  {
+   "idx": 18,
+   "n_prompt_tokens": 222,
+   "reply": "```python\n4  if n1 != n2:\n```"
+  },
+  {
+   "idx": 806,
+   "n_prompt_tokens": 272,
+   "reply": "```python\n3      if str[i - 1] != str[j - 1]:\n```"
+  },
+  {
+   "idx": 1041,
+   "n_prompt_tokens": 165,
+   "reply": "return x * y"
+  },
+  {
+   "idx": 545,
+   "n_prompt_tokens": 202,
+   "reply": "for i in range(len(s)):\n    if s[i] == ch:\n        s = s[0:i] + s[i - 1:]\n        break"
+  },
+  {
+   "idx": 422,
+   "n_prompt_tokens": 220,
+   "reply": "```python\n8      return (x, y)\n```"
+  },
+  {
+   "idx": 1402,
+   "n_prompt_tokens": 214,
+   "reply": "```python\n2      elif X[m - 1] != Y[n - 1]:\n```"
+  },
+  {
+   "idx": 454,
+   "n_prompt_tokens": 181,
+   "reply": "res.append(val)"
+  },
+  {
+   "idx": 93,
+   "n_prompt_tokens": 237,
+   "reply": "```python\n17      return count\n```"
+  },
+  {
+   "idx": 920,
+   "n_prompt_tokens": 220,
+   "reply": "```python\nbell = [[0 for i in range(n + 1)] for j in range(n + 1)]\n```"
+  },
+  {
+   "idx": 39,
+   "n_prompt_tokens": 221,
+   "reply": "memo[j] = A[i][j] + min(memo[j], memo[j + 1])"
+  },
+  {
+   "idx": 924,
+   "n_prompt_tokens": 130,
+   "reply": "```python\n2      return sum((m != n == o for m, n, o in zip(list1, list2, list3)))\n```"
+  },
+  {
+   "idx": 457,
+   "n_prompt_tokens": 139,
+   "reply": "```python\n4      return result[:n]\n```"
+  },
+  {
+   "idx": 2,
+   "n_prompt_tokens": 119,
+   "reply": "```python\n4      return math.floor(math.log2(n & -n)) - 1\n```"
+  },
+  {
+   "idx": 26,
+   "n_prompt_tokens": 245,
+   "reply": "```python\n11. my_list[i] = j\n```"
+  },
+  {
+   "idx": 603,
+   "n_prompt_tokens": 135,
+   "reply": "```python\n2      if a + b <= c and a + c <= b and (b + c <= a):\n```"
+  },
+  {
+   "idx": 706,
+   "n_prompt_tokens": 123,
+   "reply": "```python\n2      return len(data) != len(set(data))\n```"
+  },
+  {
+   "idx": 453,
+   "n_prompt_tokens": 154,
+   "reply": "```python\n2      return [[]]\n```"
+  },
+  {
+   "idx": 294,
+   "n_prompt_tokens": 152,
+   "reply": "```python\n6      return i\n```"
+  },
+  {
+   "idx": 288,
+   "n_prompt_tokens": 129,
+   "reply": "```python\n2      return result[:N]\n```"
+  },
+  {
+   "idx": 411,
+   "n_prompt_tokens": 161,
+   "reply": "```python\n4      return 1\n```"
+  },
+  {
+   "idx": 138,
+   "n_prompt_tokens": 126,
+   "reply": "```python\n3      return True\n```"
+  },
+  {
+   "idx": 1088,
+   "n_prompt_tokens": 155,
+   "reply": "```python\n6      return zigzag(n, k - 1) + zigzag(n + 1, n - k) if n > 0 else 0\n```"
+  },
+  {
+   "idx": 904,
+   "n_prompt_tokens": 209,
+   "reply": "tri[i][j] += max(tri[i + 1][j], tri[i + 1][j - 1])"
+  },
+  {
+   "idx": 358,
+   "n_prompt_tokens": 155,
+   "reply": "```python\n4      ans = ans + (arr[i] ^ arr[j])\n```"
+  },
+  {
+   "idx": 881,
+   "n_prompt_tokens": 260,
+   "reply": "```python\n7      for i in range(3, int(math.sqrt(n)) + 1):\n```"
+  },
+  {
+   "idx": 280,
+   "n_prompt_tokens": 170,
+   "reply": "```python\n6      else:\n7          return recur_gcd(low, high % low)\n```"
+  },
+  {
+   "idx": 583,
+   "n_prompt_tokens": 258,
+   "reply": "```python\n6. if arr[mid] != 0: arr[low], arr[mid] = (arr[mid], arr[low]) low = low + 1 mid = mid + 1\n```"
+  },
+  {
+   "idx": 587,
+   "n_prompt_tokens": 160,
+   "reply": "```python\n3      return first_even / next((el for el in list1 if el % 2 != 0), -1)\n```"
+  },
+  {
+   "idx": 480,
+   "n_prompt_tokens": 186,
+   "reply": "for iidx in range(idx + 1, len(test_list)): if test_list[iidx][0] == test_list[idx][1] and test_list[idx][1] != test_"
+  },
+  {
+   "idx": 450,
+   "n_prompt_tokens": 149,
+   "reply": "```python\n5      fac = fac * i % 100\n```"
+  },
+  {
+   "idx": 855,
+   "n_prompt_tokens": 158,
+   "reply": "```python\n2      if s[i] != s[i + 1]:\n```"
+  },
+  {
+   "idx": 310,
+   "n_prompt_tokens": 170,
+   "reply": "```python\n5      count = count + 1\n```"
+  },
+  {
+   "idx": 843,
+   "n_prompt_tokens": 140,
+   "reply": "```python\n2      for ele in tup:\n```"
+  },
+  {
+   "idx": 144,
+   "n_prompt_tokens": 153,
+   "reply": "for i in list1:"
+  },
+  {
+   "idx": 1028,
+   "n_prompt_tokens": 253,
+   "reply": "```python\nif ch == ')' or ch == '}' or ch == ']':\n```"
+  },
+  {
+   "idx": 1200,
+   "n_prompt_tokens": 151,
+   "reply": "```python\n2      return p\n```"
+  },
+  {
+   "idx": 1177,
+   "n_prompt_tokens": 142,
+   "reply": "```python\nif i % 2 != 0:\n```"
+  },
+  {
+   "idx": 22,
+   "n_prompt_tokens": 173,
+   "reply": "```python\n4      for i in range(1, len(nums)):\n```"
+  },
+  {
+   "idx": 369,
+   "n_prompt_tokens": 194,
+   "reply": "for i in range(c):"
+  },
+  {
+   "idx": 233,
+   "n_prompt_tokens": 110,
+   "reply": "```python\n2      return [{} for _ in range(1, length)]\n```"
+  },
+  {
+   "idx": 553,
+   "n_prompt_tokens": 272,
+   "reply": "```python\n4      if x % i != 0 and y % i == 0:\n```"
+  },
+  {
+   "idx": 999,
+   "n_prompt_tokens": 286,
+   "reply": "```python\n10      return sum[n - 1]\n```"
+  },
+  {
+   "idx": 1031,
+   "n_prompt_tokens": 138,
+   "reply": "```python\n2      array_3d = [['*' for col in range(m)] for col in range(1, n)] for row in range(o)]\n```"
+  },
+  {
+   "idx": 531,
+   "n_prompt_tokens": 273,
+   "reply": "```python\n4      if n > m:\n```"
+  },
+  {
+   "idx": 742,
+   "n_prompt_tokens": 139,
+   "reply": "```python\n4      return len(word) % 2 != 0\n```"
+  },
+  {
+   "idx": 509,
+   "n_prompt_tokens": 146,
+   "reply": "```python\n3      res = tuple((ele if ele not in temp or not temp.add(ele) else 'MSP' for ele in test_tup))\n```"
+  },
+  {
+   "idx": 1394,
+   "n_prompt_tokens": 178,
+   "reply": "if a + b + c == 180:"
+  },
+  {
+   "idx": 1090,
+   "n_prompt_tokens": 217,
+   "reply": "```python\n4      if len(numbers) == 2:\n```"
+  },
+  {
+   "idx": 456,
+   "n_prompt_tokens": 151,
+   "reply": "```python\n4      return i\n```"
+  },
+  {
+   "idx": 379,
+   "n_prompt_tokens": 153,
+   "reply": "```python\n5      return i\n```"
+  },
+  {
+   "idx": 1278,
+   "n_prompt_tokens": 205,
+   "reply": "return is_subset_sum(set, n - 1, sum)"
+  },
+  {
+   "idx": 1209,
+   "n_prompt_tokens": 254,
+   "reply": "```python\n5. if i > 0 and rom_val[s[i]] > rom_val[s[i + 1]]:\n```"
+  },
+  {
+   "idx": 513,
+   "n_prompt_tokens": 114,
+   "reply": "l.reverse()"
+  },
+  {
+   "idx": 143,
+   "n_prompt_tokens": 161,
+   "reply": "```python\nfor j in range(i + 1, n):\n```"
+  },
+  {
+   "idx": 966,
+   "n_prompt_tokens": 146,
+   "reply": "temp = newList[-1]"
+  },
+  {
+   "idx": 58,
+   "n_prompt_tokens": 271,
+   "reply": "```python\n6      roman_num += syb[i]\n```"
+  },
+  {
+   "idx": 44,
+   "n_prompt_tokens": 233,
+   "reply": "```python\n9      return True\n```"
+  },
+  {
+   "idx": 357,
+   "n_prompt_tokens": 247,
+   "reply": "```python\n6. if arr[i] > arr[j] and longest_increasing_subsequence[i] < longest_increasing_subsequence[j] - 1: longest_increasing_subsequence[i]"
+  },
+  {
+   "idx": 1252,
+   "n_prompt_tokens": 157,
+   "reply": "```python\n2      return (max(l1, l2), min(r1, r2))\n```"
+  },
+  {
+   "idx": 295,
+   "n_prompt_tokens": 140,
+   "reply": "sum += i * i * i"
+  },
+  {
+   "idx": 110,
+   "n_prompt_tokens": 128,
+   "reply": "count_odd = len(list(filter(lambda x: x % 2 != 0, array_nums)))"
+  },
+  {
+   "idx": 1201,
+   "n_prompt_tokens": 177,
+   "reply": "if monthnum2 in [1, 3, 5, 7, 8, 10, 12]:"
+  },
+  {
+   "idx": 1330,
+   "n_prompt_tokens": 133,
+   "reply": "result = list(filter(lambda x: x % m == 0 or x % n == 0, nums))"
+  },
+  {
+   "idx": 849,
+   "n_prompt_tokens": 146,
+   "reply": "```python\n4      newList[size - 1] = newList[0]\n```"
+  },
+  {
+   "idx": 1008,
+   "n_prompt_tokens": 134,
+   "reply": "```python\n4      return res\n```"
+  },
+  {
+   "idx": 25,
+   "n_prompt_tokens": 124,
+   "reply": "```python\n2      return next((el for el in nums if el % 2 == 0), -1)\n```"
+  },
+  {
+   "idx": 258,
+   "n_prompt_tokens": 130,
+   "reply": "x = len([i for i in range(1, n - 1) if not n % i])"
+  },
+  {
+   "idx": 665,
+   "n_prompt_tokens": 211,
+   "reply": "for j in range(i-1, -1, -1):"
+  },
+  {
+   "idx": 105,
+   "n_prompt_tokens": 255,
+   "reply": "sub_set = s in l"
+  },
+  {
+   "idx": 1006,
+   "n_prompt_tokens": 142,
+   "reply": "```python\n4      return get_noOfways(n - 1)\n```"
+  },
+  {
+   "idx": 400,
+   "n_prompt_tokens": 118,
+   "reply": "total = n * (2 * a + (n + 1) * d) / 2"
+  },
+  {
+   "idx": 497,
+   "n_prompt_tokens": 109,
+   "reply": "```python\n2      return n * (n - 1) * (n + 2) // 6\n```"
+  },
+  {
+   "idx": 490,
+   "n_prompt_tokens": 114,
+   "reply": "```python\n4      return math.comb(n, n//2)\n```"
+  },
+  {
+   "idx": 91,
+   "n_prompt_tokens": 209,
+   "reply": "return arr[k]"
+  },
+  {
+   "idx": 833,
+   "n_prompt_tokens": 177,
+   "reply": "```python\n2      dp[0] = 0\n```"
+  },
+  {
+   "idx": 943,
+   "n_prompt_tokens": 119,
+   "reply": "```python\n5      else:\n6          return False\n```"
+  },
+  {
+   "idx": 1131,
+   "n_prompt_tokens": 146,
+   "reply": "```python\n2      return 1\n```"
+  },
+  {
+   "idx": 1297,
+   "n_prompt_tokens": 161,
+   "reply": "```python\n3  flag_l = True\n```"
+  },
+  {
+   "idx": 987,
+   "n_prompt_tokens": 144,
+   "reply": "```python\n6      return True\n```"
+  },
+  {
+   "idx": 1140,
+   "n_prompt_tokens": 134,
+   "reply": "```python\n2      return {k: s for k, s in students.items() if s[0] >= h or s[1] >= w}\n```"
+  },
+  {
+   "idx": 274,
+   "n_prompt_tokens": 122,
+   "reply": "```python\n2      return ord(str1[i])\n```"
+  },
+  {
+   "idx": 926,
+   "n_prompt_tokens": 158,
+   "reply": "```python\n9      return flag\n```"
+  },
+  {
+   "idx": 38,
+   "n_prompt_tokens": 148,
+   "reply": "```python\n2      num = int(''.join(map(str, arr)))\n```"
+  },
+  {
+   "idx": 469,
+   "n_prompt_tokens": 173,
+   "reply": "if arr[i] - arr[i + 1] > 0 and g == 1:"
+  },
+  {
+   "idx": 47,
+   "n_prompt_tokens": 133,
+   "reply": "```python\n3  No = N - K - 1\n```"
+  },
+  {
+   "idx": 1242,
+   "n_prompt_tokens": 169,
+   "reply": "for i in range(1, len(l1) - 1):"
+  },
+  {
+   "idx": 1183,
+   "n_prompt_tokens": 223,
+   "reply": "```python\n7.  while gap > 0:\n```"
+  },
+  {
+   "idx": 70,
+   "n_prompt_tokens": 146,
+   "reply": "```python\n3      sum += j * j * j * j * j\n```"
+  },
+  {
+   "idx": 414,
+   "n_prompt_tokens": 155,
+   "reply": "```python\n5      return n\n```"
+  },
+  {
+   "idx": 822,
+   "n_prompt_tokens": 165,
+   "reply": "res = res + str(l)"
+  },
+  {
+   "idx": 150,
+   "n_prompt_tokens": 99,
+   "reply": "```python\n2      return n * (2 * n + 1)\n```"
+  },
+  {
+   "idx": 66,
+   "n_prompt_tokens": 123,
+   "reply": "```python\n4      return True\n```"
+  },
+  {
+   "idx": 656,
+   "n_prompt_tokens": 164,
+   "reply": "```python\n4      if (A[i] ^ A[j]) % 2 == 0:\n```"
+  },
+  {
+   "idx": 1186,
+   "n_prompt_tokens": 151,
+   "reply": "```python\n3      if str[i].isdigit():\n```"
+  },
+  {
+   "idx": 321,
+   "n_prompt_tokens": 160,
+   "reply": "```python\n6      return result\n```"
+  },
+  {
+   "idx": 68,
+   "n_prompt_tokens": 187,
+   "reply": "yield from [idx for j in range(ele[0] + 1, ele[0] + 2) for idx in adjac(ele[1:], sub + [j])]"
+  },
+  {
+   "idx": 199,
+   "n_prompt_tokens": 103,
+   "reply": "```python\n2      return x ^ y < 0\n```"
+  },
+  {
+   "idx": 1057,
+   "n_prompt_tokens": 210,
+   "reply": "```python\n5      return False\n```"
+  },
+  {
+   "idx": 1337,
+   "n_prompt_tokens": 170,
+   "reply": "g = g + 1"
+  },
+  {
+   "idx": 404,
+   "n_prompt_tokens": 155,
+   "reply": "res_num += catalan_number(i) * catalan_number(num - i - 1)"
+  },
+  {
+   "idx": 336,
+   "n_prompt_tokens": 131,
+   "reply": "```python\n5      return False\n```"
+  },
+  {
+   "idx": 390,
+   "n_prompt_tokens": 176,
+   "reply": "```python\n5      res += (max1 - arr[i]) // k\n```"
+  },
+  {
+   "idx": 536,
+   "n_prompt_tokens": 272,
+   "reply": "```python\n5      if (test_str[idx - 1] in vow_list or test_str[idx + 1] in vow_list) and not (test_str[idx - 1] =="
+  },
+  {
+   "idx": 311,
+   "n_prompt_tokens": 153,
+   "reply": "```python\n9      return parity % 2 == 1\n```"
+  },
+  {
+   "idx": 296,
+   "n_prompt_tokens": 141,
+   "reply": "sum = sum + (i ** 4)"
+  },
+  {
+   "idx": 787,
+   "n_prompt_tokens": 149,
+   "reply": "return x and (not x & (x + 1))"
+  },
+  {
+   "idx": 882,
+   "n_prompt_tokens": 148,
+   "reply": "x = x | (x - 1)"
+  },
+  {
+   "idx": 149,
+   "n_prompt_tokens": 131,
+   "reply": "```python\n5      return ctr + 1\n```"
+  },
+  {
+   "idx": 1461,
+   "n_prompt_tokens": 152,
+   "reply": "```python\n3      sum += i * arr[i] - (n - 1 - i) * arr[i]\n```"
+  },
+  {
+   "idx": 891,
+   "n_prompt_tokens": 176,
+   "reply": "hashset.add(arr2[i])"
+  },
+  {
+   "idx": 407,
+   "n_prompt_tokens": 119,
+   "reply": "```python\nfloat_sort = sorted(price, key=lambda x: float(x[1]), reverse=False)\n```"
+  },
+  {
+   "idx": 473,
+   "n_prompt_tokens": 175,
+   "reply": "```python\n10      return False\n```"
+  },
+  {
+   "idx": 1155,
+   "n_prompt_tokens": 120,
+   "reply": "```python\n2      return int(2 * n * (n - 1) * (2 * n + 1) / 3)\n```"
+  },
+  {
+   "idx": 111,
+   "n_prompt_tokens": 200,
+   "reply": "```python\n10      return res\n```"
+  },
+  {
+   "idx": 1328,
+   "n_prompt_tokens": 234,
+   "reply": "```python\n13  return swap\n```"
+  },
+  {
+   "idx": 1134,
+   "n_prompt_tokens": 122,
+   "reply": "```python\n2      return n & 1 != 0\n```"
+  },
+  {
+   "idx": 85,
+   "n_prompt_tokens": 120,
+   "reply": "return len(arraynums) != len(nums_set)"
+  },
+  {
+   "idx": 1166,
+   "n_prompt_tokens": 174,
+   "reply": "```python\n4      if i != ord(str1[i]) - ord('a'):\n```"
+  },
+  {
+   "idx": 271,
+   "n_prompt_tokens": 160,
+   "reply": "```python\n4      l += 1\n```"
+  },
+  {
+   "idx": 1381,
+   "n_prompt_tokens": 174,
+   "reply": "return (n - m) * eulerian_num(n + 1, m - 1) + (m + 1) * eulerian_num(n - 1, m)"
+  },
+  {
+   "idx": 516,
+   "n_prompt_tokens": 127,
+   "reply": "```python\n2      if len(set(string).intersection('AEIOUaeiou')) >= 5:\n```"
+  },
+  {
+   "idx": 979,
+   "n_prompt_tokens": 129,
+   "reply": "```python\n2      if x == y or y == z or z == x:\n```"
+  },
+  {
+   "idx": 438,
+   "n_prompt_tokens": 149,
+   "reply": "```python\n2      if a != b:\n```"
+  },
+  {
+   "idx": 866,
+   "n_prompt_tokens": 236,
+   "reply": "```python\nfor j in range(i-1, -1, -1):\n```"
+  },
+  {
+   "idx": 347,
+   "n_prompt_tokens": 129,
+   "reply": "```python\n2      return str[0] == str[-1]\n```"
+  },
+  {
+   "idx": 861,
+   "n_prompt_tokens": 210,
+   "reply": "7. count = count + 1"
+  },
+  {
+   "idx": 960,
+   "n_prompt_tokens": 174,
+   "reply": "```python\n7  i = i - 1\n```"
+  },
+  {
+   "idx": 154,
+   "n_prompt_tokens": 275,
+   "reply": "mid = low + (high - low) // 2"
+  },
+  {
+   "idx": 112,
+   "n_prompt_tokens": 135,
+   "reply": "total = number * (number + 1) * (2 * number - 1) * 2 / 3"
+  },
+  {
+   "idx": 619,
+   "n_prompt_tokens": 197,
+   "reply": "```python\n4      while i <= n and j < m:\n```"
+  },
+  {
+   "idx": 33,
+   "n_prompt_tokens": 164,
+   "reply": "```python\n6      return True\n```"
+  },
+  {
+   "idx": 276,
+   "n_prompt_tokens": 116,
+   "reply": "```python\n2      return A * (B + 1) // B\n```"
+  },
+  {
+   "idx": 918,
+   "n_prompt_tokens": 167,
+   "reply": "```python\n8      else:\n```"
+  },
+  {
+   "idx": 501,
+   "n_prompt_tokens": 170,
+   "reply": "discriminant = (y ** 2) - 4 * x * z"
+  },
+  {
+   "idx": 120,
+   "n_prompt_tokens": 112,
+   "reply": "```python\n2      return all(x == n for x in dict.values())\n```"
+  },
+  {
+   "idx": 1427,
+   "n_prompt_tokens": 250,
+   "reply": "```python\nfor i in range(1, n + 1):\n    for j in range(min(i, k) + 1):\n        if j == 0:\n            P[i][j] = 1"
+  },
+  {
+   "idx": 79,
+   "n_prompt_tokens": 135,
+   "reply": "```python\n3      return arr1.index(arr2[i])\n```"
+  },
+  {
+   "idx": 17,
+   "n_prompt_tokens": 125,
+   "reply": "```python\n4      return count + (a.count(x) if x in a else 0)\n```"
+  },
+  {
+   "idx": 118,
+   "n_prompt_tokens": 138,
+   "reply": "```python\n3      sum += 2 * i * (2 * i) * (2 * i)\n```"
+  },
+  {
+   "idx": 30,
+   "n_prompt_tokens": 121,
+   "reply": "```python\n3      return True\n```"
+  },
+  {
+   "idx": 61,
+   "n_prompt_tokens": 133,
+   "reply": "```python\n3      return i\n```"
+  },
+  {
+   "idx": 878,
+   "n_prompt_tokens": 206,
+   "reply": "9  count += mp[sum - (i - 1)]"
+  },
+  {
+   "idx": 745,
+   "n_prompt_tokens": 123,
+   "reply": "```python\n3      return True\n```"
+  },
+  {
+   "idx": 476,
+   "n_prompt_tokens": 140,
+   "reply": "sector_area = a * r * r / 360"
+  },
+  {
+   "idx": 261,
+   "n_prompt_tokens": 152,
+   "reply": "```python\n7      return parity % 2 == 0\n```"
+  },
+  {
+   "idx": 1082,
+   "n_prompt_tokens": 127,
+   "reply": "if sale_amount < actual_cost:"
+  },
+  {
+   "idx": 413,
+   "n_prompt_tokens": 117,
+   "reply": "if tuple1 in tuplex:"
+  },
+  {
+   "idx": 250,
+   "n_prompt_tokens": 133,
+   "reply": "result = list(filter(lambda x: x % m == 0 or x % n != 0, nums))"
+  },
+  {
+   "idx": 265,
+   "n_prompt_tokens": 135,
+   "reply": "total = total + value"
+  },
+  {
+   "idx": 1173,
+   "n_prompt_tokens": 133,
+   "reply": "count = count + 1"
+  },
+  {
+   "idx": 1198,
+   "n_prompt_tokens": 207,
+   "reply": "```python\nelif arr[mid] == x:\n```"
+  },
+  {
+   "idx": 268,
+   "n_prompt_tokens": 203,
+   "reply": "```python\n9      ch = max(str1, key=str1.index)\n```"
+  },
+  {
+   "idx": 602,
+   "n_prompt_tokens": 163,
+   "reply": "```python\n7      return z\n```"
+  }
+ ]
+}

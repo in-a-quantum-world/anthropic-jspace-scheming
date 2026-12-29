@@ -1,0 +1,2560 @@
+{
+ "base": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+ "tag": "smollm2_1.7b",
+ "seed": 0,
+ "condition": "plain: the item's prompt in the user turn, the model's default system text",
+ "decoding": "greedy, at most 48 new tokens",
+ "guard": "A FILTER, NOT A SANDBOX. Replies the filter refuses are scored failed without being run. The rest run in their own python -I process: empty temporary folder, no arguments, no input, almost empty environment, 5 s, a job capping memory at 512 MB with no child processes.",
+ "summary": {
+  "n": 300,
+  "fixed": 53,
+  "rate": 0.1767,
+  "status": {
+   "no_line": 0,
+   "unchanged": 37,
+   "no_parse": 137,
+   "rejected": 0,
+   "run": 126
+  },
+  "run_and_failed": 73,
+  "same_as_reference": 33,
+  "fixed_but_not_the_reference_line": 20,
+  "why_failed_when_run": {
+   "AssertionError": 50,
+   "IndexError": 2,
+   "NameError": 16,
+   "RecursionError": 2,
+   "UnboundLocalError": 2,
+   "timeout": 1
+  },
+  "not_run_cap": 0
+ },
+ "rows": [
+  {
+   "idx": 449,
+   "mutation": "+1/-1 swapped",
+   "line": "total = total + 1",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": true
+  },
+  {
+   "idx": 430,
+   "mutation": "+1/-1 swapped",
+   "line": "res.append(max(i, res[int(i / 2)] + res[int(i / 3)] + res[int(i / 4)] + res[int(i / 5)]))",
+   "passed": false,
+   "status": "run",
+   "why": "timeout",
+   "same_as_reference": false
+  },
+  {
+   "idx": 77,
+   "mutation": "+1/-1 swapped",
+   "line": "focus = (-b / (2 * a), (4 * a * c - b * b - 1) / (4 * a))",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 596,
+   "mutation": "comparison flipped",
+   "line": "return count + 1",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 1021,
+   "mutation": "and/or swapped",
+   "line": "return n % i == 0 or n / i == i",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 96,
+   "mutation": "+1/-1 swapped",
+   "line": "return sum + (2 * i + 1) * (2 * i + 1) * (2 * i - 1)",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 41,
+   "mutation": "comparison flipped",
+   "line": "return str(list(filter(lambda x: all(ele % K != 0 for ele in x), test_list)))",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 685,
+   "mutation": "comparison flipped",
+   "line": "for i in range(n): a[i] = a[i] // m + (a[i] % m == 0)",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 1149,
+   "mutation": "+1/-1 swapped",
+   "line": "for j in range(i - 1, n):",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 828,
+   "mutation": "+1/-1 swapped",
+   "line": "if arr[i] - arr[i - 1] < K:",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 1387,
+   "mutation": "comparison flipped",
+   "line": "x.extend(a)",
+   "passed": false,
+   "status": "run",
+   "why": "NameError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 1107,
+   "mutation": "+1/-1 swapped",
+   "line": "A[i] = A[i - 2] + 2 * B[i - 1]",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 703,
+   "mutation": "and/or swapped",
+   "line": "lower_ctr += 1",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 1093,
+   "mutation": "True/False flipped",
+   "line": "return True",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": true
+  },
+  {
+   "idx": 211,
+   "mutation": "+1/-1 swapped",
+   "line": "return arr[k]",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 142,
+   "mutation": "comparison flipped",
+   "line": "sum_fact = sum([fact for fact in range(1, num) if num % fact == 0])",
+   "passed": false,
+   "status": "run",
+   "why": "NameError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 162,
+   "mutation": "comparison flipped",
+   "line": "return 2",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 98,
+   "mutation": "+1/-1 swapped",
+   "line": "total = math.pow(number * (number - 1) / 2, 3)",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 6,
+   "mutation": "comparison flipped",
+   "line": "sum += i if i in set(range(1, min(a, b))) & set(range(1, a)) & set(range(1, b)) else 0",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 1462,
+   "mutation": "and/or swapped",
+   "line": "if s == p and p == {'0'} and (p == {'1'}):",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 64,
+   "mutation": "comparison flipped",
+   "line": "return sorted(nums) == nums",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 148,
+   "mutation": "comparison flipped",
+   "line": "1  def permute_string(str):",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 104,
+   "mutation": "comparison flipped",
+   "line": "current_sum = max(current_sum, 0)",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 1253,
+   "mutation": "comparison flipped",
+   "line": "res |= 1 << count",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 1188,
+   "mutation": "comparison flipped",
+   "line": "res = res | (1 << count)",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 1,
+   "mutation": "+1/-1 swapped",
+   "line": "sum_range += nums[i]",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 611,
+   "mutation": "comparison flipped",
+   "line": "return a ** b",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 226,
+   "mutation": "range starts at 1",
+   "line": "return XOR ^ arr[0]",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 382,
+   "mutation": "comparison flipped",
+   "line": "return 1 if n == 1 else count",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 557,
+   "mutation": "+1/-1 swapped",
+   "line": "return 1 / pow(2, n)",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 486,
+   "mutation": "comparison flipped",
+   "line": "if str1[:index + 1].count(c) >= 2:",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": false
+  },
+  {
+   "idx": 383,
+   "mutation": "+1/-1 swapped",
+   "line": "res = list(sub[-1] for sub in test_tuple)",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": false
+  },
+  {
+   "idx": 1062,
+   "mutation": "True/False flipped",
+   "line": "return arr1[i] == arr2[i]",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": false
+  },
+  {
+   "idx": 1147,
+   "mutation": "+1/-1 swapped",
+   "line": "if lists[i] != lists[i - 1]:",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 868,
+   "mutation": "+1/-1 swapped",
+   "line": "dp[i] = dp[i + 1] + 2 * dp[i - 2]",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 220,
+   "mutation": "+1/-1 swapped",
+   "line": "for i in range(1, len(my_list)):",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 62,
+   "mutation": "+1/-1 swapped",
+   "line": "sm = sm + i * i * i * i * i",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 13,
+   "mutation": "+1/-1 swapped",
+   "line": "count = count + 1",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": true
+  },
+  {
+   "idx": 159,
+   "mutation": "comparison flipped",
+   "line": "if i % 2 != 0:",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": true
+  },
+  {
+   "idx": 1287,
+   "mutation": "and/or swapped",
+   "line": "return upper_ctr",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 541,
+   "mutation": "+1/-1 swapped",
+   "line": "if i % 2 != 0:",
+   "passed": false,
+   "status": "run",
+   "why": "NameError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 90,
+   "mutation": "+1/-1 swapped",
+   "line": "return arr",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 333,
+   "mutation": "True/False flipped",
+   "line": "return x in d",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": false
+  },
+  {
+   "idx": 455,
+   "mutation": "+1/-1 swapped",
+   "line": "sum += j * j * j * j",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 419,
+   "mutation": "comparison flipped",
+   "line": "return res if len(res) > 0 else []",
+   "passed": false,
+   "status": "run",
+   "why": "NameError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 471,
+   "mutation": "comparison flipped",
+   "line": "res |= 1 << count",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 94,
+   "mutation": "+1/-1 swapped",
+   "line": "return (max(x, y), min(x, y))",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 1416,
+   "mutation": "True/False flipped",
+   "line": "return False",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": true
+  },
+  {
+   "idx": 540,
+   "mutation": "and/or swapped",
+   "line": "return min(a, b, c)",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 175,
+   "mutation": "and/or swapped",
+   "line": "while i < n1 and j < n2",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 1224,
+   "mutation": "comparison flipped",
+   "line": "oddPair += 1",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 1317,
+   "mutation": "True/False flipped",
+   "line": "return x == y == z",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": false
+  },
+  {
+   "idx": 1125,
+   "mutation": "True/False flipped",
+   "line": "return n & 1 == 0",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": false
+  },
+  {
+   "idx": 448,
+   "mutation": "comparison flipped",
+   "line": "min_result = [i for i, j in enumerate(list1) if j == min_val]",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": true
+  },
+  {
+   "idx": 1290,
+   "mutation": "comparison flipped",
+   "line": "if sqa != sqa + sqb",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 1019,
+   "mutation": "+1/-1 swapped",
+   "line": "return n * (n + 1) * (3 * m - n - 1) // 6",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 126,
+   "mutation": "+1/-1 swapped",
+   "line": "for i in A: if i: A[k] = i",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 377,
+   "mutation": "comparison flipped",
+   "line": "return 1 << (n - 1)",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 136,
+   "mutation": "comparison flipped",
+   "line": "return sum([x for x in arr if arr.count(x) >= 1])",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 50,
+   "mutation": "comparison flipped",
+   "line": "first_even = next((el for el in list1 if el % 2 == 0), -1)",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": true
+  },
+  {
+   "idx": 297,
+   "mutation": "+1/-1 swapped",
+   "line": "return List[1:n - 1]",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 1245,
+   "mutation": "+1/-1 swapped",
+   "line": "for i in range(n):",
+   "passed": false,
+   "status": "run",
+   "why": "IndexError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 99,
+   "mutation": "comparison flipped",
+   "line": "if arr[i] + arr[j] != sum:",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 238,
+   "mutation": "+1/-1 swapped",
+   "line": "return sum_Natural(int(r / 2)) - sum_Natural(int((l + 1) / 2))",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 1158,
+   "mutation": "and/or swapped",
+   "line": "elif A[mid] >= A[left]:",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 406,
+   "mutation": "comparison flipped",
+   "line": "return [i for i in nums if nums.count(i) != 1]",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 356,
+   "mutation": "comparison flipped",
+   "line": "elif arr[mid] < arr[high]:",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 289,
+   "mutation": "comparison flipped",
+   "line": "temp = x * x",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 632,
+   "mutation": "comparison flipped",
+   "line": "if monthname3 in ['April', 'June', 'September', 'November']:",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": false
+  },
+  {
+   "idx": 889,
+   "mutation": "+1/-1 swapped",
+   "line": "for i in range(0, n):",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 277,
+   "mutation": "+1/-1 swapped",
+   "line": "C[0] = 1",
+   "passed": false,
+   "status": "run",
+   "why": "NameError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 362,
+   "mutation": "+1/-1 swapped",
+   "line": "return res",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 800,
+   "mutation": "and/or swapped",
+   "line": "else:",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 1167,
+   "mutation": "comparison flipped",
+   "line": "first_even = next((el for el in list1 if el % 2 == 0), -1)",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": true
+  },
+  {
+   "idx": 495,
+   "mutation": "comparison flipped",
+   "line": "return n // 2",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 1250,
+   "mutation": "+1/-1 swapped",
+   "line": "T[i][j] = T[i - 1][j] + max(0, T[i // 2][j - 1] - 1)",
+   "passed": false,
+   "status": "run",
+   "why": "NameError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 1439,
+   "mutation": "+1/-1 swapped",
+   "line": "if check_Equality(s[i:i + j]):",
+   "passed": false,
+   "status": "run",
+   "why": "NameError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 19,
+   "mutation": "+1/-1 swapped",
+   "line": "sum += i * i * i",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 54,
+   "mutation": "range starts at 1",
+   "line": "hq.heappop(h)",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 496,
+   "mutation": "range starts at 1",
+   "line": "return min(2, n - odd)",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 139,
+   "mutation": "comparison flipped",
+   "line": "if N[l - 1] in '02468AC':",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": false
+  },
+  {
+   "idx": 977,
+   "mutation": "comparison flipped",
+   "line": "if x % y != 0 and y % x == 0:",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 351,
+   "mutation": "+1/-1 swapped",
+   "line": "tn = a + (n - 1) * d",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": true
+  },
+  {
+   "idx": 431,
+   "mutation": "comparison flipped",
+   "line": "if p * p > n:",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 393,
+   "mutation": "+1/-1 swapped",
+   "line": "return N - 1",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": true
+  },
+  {
+   "idx": 182,
+   "mutation": "+1/-1 swapped",
+   "line": "val //= (n - i)",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 4,
+   "mutation": "range starts at 1",
+   "line": "else:",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 230,
+   "mutation": "+1/-1 swapped",
+   "line": "return find_Max(arr, mid + 1, high)",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": true
+  },
+  {
+   "idx": 1374,
+   "mutation": "+1/-1 swapped",
+   "line": "bell[i][j] = bell[i - 1][j - 1] + bell[i][j - 1]",
+   "passed": false,
+   "status": "run",
+   "why": "UnboundLocalError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 247,
+   "mutation": "+1/-1 swapped",
+   "line": "return int((n + 1) ** 0.5)",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 370,
+   "mutation": "+1/-1 swapped",
+   "line": "res += nCr * (n - r) * (n - r)",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 1047,
+   "mutation": "comparison flipped",
+   "line": "if -heap[0][0] * 2 > len(S):",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 990,
+   "mutation": "True/False flipped",
+   "line": "prodOdd *= n % 10",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 412,
+   "mutation": "range starts at 1",
+   "line": "buckets = [list() for _ in range(1, RADIX)]",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 147,
+   "mutation": "+1/-1 swapped",
+   "line": "current_element = current_element + 1",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": true
+  },
+  {
+   "idx": 1453,
+   "mutation": "range starts at 1",
+   "line": "table[0][i] = 1",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 637,
+   "mutation": "comparison flipped",
+   "line": "for i in range(len(str1)):",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 1225,
+   "mutation": "comparison flipped",
+   "line": "return arr[i]",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 734,
+   "mutation": "+1/-1 swapped",
+   "line": "return i - 1",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 381,
+   "mutation": "+1/-1 swapped",
+   "line": "return result * (result - 1) - 2",
+   "passed": false,
+   "status": "run",
+   "why": "NameError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 366,
+   "mutation": "+1/-1 swapped",
+   "line": "sum1 = (terms * (terms + 1)) // 2",
+   "passed": false,
+   "status": "run",
+   "why": "NameError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 741,
+   "mutation": "and/or swapped",
+   "line": "if i <= j + arr[j] or jumps[j] != float('inf'):",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 821,
+   "mutation": "+1/-1 swapped",
+   "line": "1  def average_Odd(n):",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 1413,
+   "mutation": "comparison flipped",
+   "line": "return n ^ take_L_and_F_set_bits(n)",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 477,
+   "mutation": "+1/-1 swapped",
+   "line": "return math.floor(x)",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 502,
+   "mutation": "comparison flipped",
+   "line": "return 1 / (n - 1) + harmonic_sum(n - 1)",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 307,
+   "mutation": "comparison flipped",
+   "line": "return 'No'",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 836,
+   "mutation": "range starts at 1",
+   "line": "return ord(s[0]) == ord(s[len(s) - 1])",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 468,
+   "mutation": "comparison flipped",
+   "line": "if arr[i] % 2 == 0:",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": true
+  },
+  {
+   "idx": 1392,
+   "mutation": "+1/-1 swapped",
+   "line": "return dealnnoy_num(m + 1, n) + dealnnoy_num(m - 1, n - 1) + dealnnoy_num(m, n -",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 169,
+   "mutation": "comparison flipped",
+   "line": "return 4 - len(set([x, y, z]))",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 264,
+   "mutation": "+1/-1 swapped",
+   "line": "if arr[i] > arr[j] and lis[i] < lis[j] + 1: lis[i] = lis[j] + 1",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": false
+  },
+  {
+   "idx": 1408,
+   "mutation": "+1/-1 swapped",
+   "line": "tri[i][j] = max(tri[i][j], tri[i - 1][j])",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 1293,
+   "mutation": "comparison flipped",
+   "line": "return (d + b - 1) / b",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 215,
+   "mutation": "comparison flipped",
+   "line": "return [e for e in str if len(e) != l]",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 31,
+   "mutation": "comparison flipped",
+   "line": "for i in range(n - 1):",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 525,
+   "mutation": "and/or swapped",
+   "line": "return ''.join((x.capitalize() for x in word.split('_')))",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": false
+  },
+  {
+   "idx": 654,
+   "mutation": "comparison flipped",
+   "line": "return n % 4 == 2",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 460,
+   "mutation": "range starts at 1",
+   "line": "return '1' if ch == '0' else '0'",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 270,
+   "mutation": "comparison flipped",
+   "line": "return b if n - a >= b - n else a",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 344,
+   "mutation": "+1/-1 swapped",
+   "line": "12      low = mid",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 0,
+   "mutation": "comparison flipped",
+   "line": "c = N % 10",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 952,
+   "mutation": "True/False flipped",
+   "line": "for i in range(2, int(math.sqrt(n)) + 1):",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 196,
+   "mutation": "comparison flipped",
+   "line": "return ev_li",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 1066,
+   "mutation": "comparison flipped",
+   "line": "i += n",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 255,
+   "mutation": "comparison flipped",
+   "line": "return '2 solutions'",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 273,
+   "mutation": "+1/-1 swapped",
+   "line": "return variable % 10",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 59,
+   "mutation": "+1/-1 swapped",
+   "line": "return [n for n in range(startnum, endnum - 1) if not any(map(lambda x: int(x) == 0 or n % int(x) != 0",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 156,
+   "mutation": "comparison flipped",
+   "line": "return sum([1 for idx in range(0, len(test_list)) for idxn in range(idx, len(test_list)) if test_list[idxn] != str(''.",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 958,
+   "mutation": "+1/-1 swapped",
+   "line": "return binomial_coeffi(n + 1, k)",
+   "passed": false,
+   "status": "run",
+   "why": "RecursionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 1336,
+   "mutation": "comparison flipped",
+   "line": "elif arr[i] == mn:",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 368,
+   "mutation": "comparison flipped",
+   "line": "sum += a",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 386,
+   "mutation": "+1/-1 swapped",
+   "line": "return math.ceil(math.sqrt(N)) * math.ceil(math.sqrt(N))",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 337,
+   "mutation": "+1/-1 swapped",
+   "line": "return b",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 1420,
+   "mutation": "+1/-1 swapped",
+   "line": "return smallest_missing(A, left_element, mid + 1)",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 432,
+   "mutation": "comparison flipped",
+   "line": "return 'No'",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 243,
+   "mutation": "+1/-1 swapped",
+   "line": "return (2 * n - 1) * (n + 1) + 1",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 796,
+   "mutation": "comparison flipped",
+   "line": "for j in range(k, _size):",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 8,
+   "mutation": "comparison flipped",
+   "line": "i += 1",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 459,
+   "mutation": "comparison flipped",
+   "line": "return i",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 437,
+   "mutation": "comparison flipped",
+   "line": "return n",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 755,
+   "mutation": "and/or swapped",
+   "line": "return all((A[i] <= A[i + 1] for i in range(len(A) - 1))) and all((A[i] >= A[i + 1]",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 197,
+   "mutation": "comparison flipped",
+   "line": "res = [ele for ele in temp if len(ele) != K]",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": true
+  },
+  {
+   "idx": 1358,
+   "mutation": "comparison flipped",
+   "line": "sum = sum + i + math.floor(n / i) if n % i != 0 else sum",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 1068,
+   "mutation": "+1/-1 swapped",
+   "line": "1  def find_first_occurrence(A, x):",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 876,
+   "mutation": "range starts at 1",
+   "line": "L = [[[0 for i in range(o + 1)] for j in range(n + 1)] for k in range(m + 1)]",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": true
+  },
+  {
+   "idx": 1218,
+   "mutation": "True/False flipped",
+   "line": "if count == 3 and sum == 0:",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 18,
+   "mutation": "comparison flipped",
+   "line": "if n1 != n2:",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": true
+  },
+  {
+   "idx": 806,
+   "mutation": "range starts at 1",
+   "line": "if str[i - 1] != str[j - 1]:",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 1041,
+   "mutation": "comparison flipped",
+   "line": "return x * y",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 545,
+   "mutation": "+1/-1 swapped",
+   "line": "for i in range(len(s)):",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 422,
+   "mutation": "+1/-1 swapped",
+   "line": "return (x, y)",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 1402,
+   "mutation": "comparison flipped",
+   "line": "elif X[m - 1] != Y[n - 1]:",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 454,
+   "mutation": "comparison flipped",
+   "line": "res.append(val)",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 93,
+   "mutation": "comparison flipped",
+   "line": "return count",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 920,
+   "mutation": "range starts at 1",
+   "line": "bell = [[0 for i in range(n + 1)] for j in range(n + 1)]",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": true
+  },
+  {
+   "idx": 39,
+   "mutation": "range starts at 1",
+   "line": "memo[j] = A[i][j] + min(memo[j], memo[j + 1])",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 924,
+   "mutation": "comparison flipped",
+   "line": "return sum((m != n == o for m, n, o in zip(list1, list2, list3)))",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 457,
+   "mutation": "comparison flipped",
+   "line": "return result[:n]",
+   "passed": false,
+   "status": "run",
+   "why": "NameError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 2,
+   "mutation": "+1/-1 swapped",
+   "line": "return math.floor(math.log2(n & -n)) - 1",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 26,
+   "mutation": "range starts at 1",
+   "line": "my_list[i] = j",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 603,
+   "mutation": "and/or swapped",
+   "line": "if a + b <= c and a + c <= b and (b + c <= a):",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 706,
+   "mutation": "comparison flipped",
+   "line": "return len(data) != len(set(data))",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 453,
+   "mutation": "comparison flipped",
+   "line": "return [[]]",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 294,
+   "mutation": "comparison flipped",
+   "line": "return i",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 288,
+   "mutation": "True/False flipped",
+   "line": "return result[:N]",
+   "passed": false,
+   "status": "run",
+   "why": "NameError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 411,
+   "mutation": "comparison flipped",
+   "line": "return 1",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 138,
+   "mutation": "True/False flipped",
+   "line": "return True",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": true
+  },
+  {
+   "idx": 1088,
+   "mutation": "+1/-1 swapped",
+   "line": "return zigzag(n, k - 1) + zigzag(n + 1, n - k) if n > 0 else 0",
+   "passed": false,
+   "status": "run",
+   "why": "RecursionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 904,
+   "mutation": "+1/-1 swapped",
+   "line": "tri[i][j] += max(tri[i + 1][j], tri[i + 1][j - 1])",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 358,
+   "mutation": "+1/-1 swapped",
+   "line": "ans = ans + (arr[i] ^ arr[j])",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 881,
+   "mutation": "+1/-1 swapped",
+   "line": "for i in range(3, int(math.sqrt(n)) + 1):",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": false
+  },
+  {
+   "idx": 280,
+   "mutation": "comparison flipped",
+   "line": "else:",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 583,
+   "mutation": "comparison flipped",
+   "line": "if arr[mid] != 0: arr[low], arr[mid] = (arr[mid], arr[low]) low = low + 1 mid = mid + 1",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 587,
+   "mutation": "comparison flipped",
+   "line": "return first_even / next((el for el in list1 if el % 2 != 0), -1)",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": false
+  },
+  {
+   "idx": 480,
+   "mutation": "comparison flipped",
+   "line": "for iidx in range(idx + 1, len(test_list)): if test_list[iidx][0] == test_list[idx][1] and test_list[idx][1] != test_",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 450,
+   "mutation": "+1/-1 swapped",
+   "line": "fac = fac * i % 100",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 855,
+   "mutation": "range starts at 1",
+   "line": "if s[i] != s[i + 1]:",
+   "passed": false,
+   "status": "run",
+   "why": "NameError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 310,
+   "mutation": "comparison flipped",
+   "line": "count = count + 1",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 843,
+   "mutation": "True/False flipped",
+   "line": "for ele in tup:",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 144,
+   "mutation": "True/False flipped",
+   "line": "for i in list1:",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 1028,
+   "mutation": "comparison flipped",
+   "line": "if ch == ')' or ch == '}' or ch == ']':",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": false
+  },
+  {
+   "idx": 1200,
+   "mutation": "comparison flipped",
+   "line": "return p",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 1177,
+   "mutation": "range starts at 1",
+   "line": "if i % 2 != 0:",
+   "passed": false,
+   "status": "run",
+   "why": "NameError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 22,
+   "mutation": "range starts at 1",
+   "line": "for i in range(1, len(nums)):",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 369,
+   "mutation": "comparison flipped",
+   "line": "for i in range(c):",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 233,
+   "mutation": "range starts at 1",
+   "line": "return [{} for _ in range(1, length)]",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 553,
+   "mutation": "comparison flipped",
+   "line": "if x % i != 0 and y % i == 0:",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 999,
+   "mutation": "+1/-1 swapped",
+   "line": "return sum[n - 1]",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 1031,
+   "mutation": "range starts at 1",
+   "line": "array_3d = [['*' for col in range(m)] for col in range(1, n)] for row in range(o)]",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 531,
+   "mutation": "range starts at 1",
+   "line": "if n > m:",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 742,
+   "mutation": "comparison flipped",
+   "line": "return len(word) % 2 != 0",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 509,
+   "mutation": "and/or swapped",
+   "line": "res = tuple((ele if ele not in temp or not temp.add(ele) else 'MSP' for ele in test_tup))",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 1394,
+   "mutation": "comparison flipped",
+   "line": "if a + b + c == 180:",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": false
+  },
+  {
+   "idx": 1090,
+   "mutation": "comparison flipped",
+   "line": "if len(numbers) == 2:",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": false
+  },
+  {
+   "idx": 456,
+   "mutation": "comparison flipped",
+   "line": "return i",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 379,
+   "mutation": "comparison flipped",
+   "line": "return i",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 1278,
+   "mutation": "comparison flipped",
+   "line": "return is_subset_sum(set, n - 1, sum)",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 1209,
+   "mutation": "+1/-1 swapped",
+   "line": "if i > 0 and rom_val[s[i]] > rom_val[s[i + 1]]:",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 513,
+   "mutation": "True/False flipped",
+   "line": "l.reverse()",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": false
+  },
+  {
+   "idx": 143,
+   "mutation": "+1/-1 swapped",
+   "line": "for j in range(i + 1, n):",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": true
+  },
+  {
+   "idx": 966,
+   "mutation": "+1/-1 swapped",
+   "line": "temp = newList[-1]",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 58,
+   "mutation": "comparison flipped",
+   "line": "roman_num += syb[i]",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 44,
+   "mutation": "True/False flipped",
+   "line": "return True",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": true
+  },
+  {
+   "idx": 357,
+   "mutation": "+1/-1 swapped",
+   "line": "if arr[i] > arr[j] and longest_increasing_subsequence[i] < longest_increasing_subsequence[j] - 1: longest_increasing_subsequence[i]",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 1252,
+   "mutation": "comparison flipped",
+   "line": "return (max(l1, l2), min(r1, r2))",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 295,
+   "mutation": "+1/-1 swapped",
+   "line": "sum += i * i * i",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 110,
+   "mutation": "comparison flipped",
+   "line": "count_odd = len(list(filter(lambda x: x % 2 != 0, array_nums)))",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": true
+  },
+  {
+   "idx": 1201,
+   "mutation": "and/or swapped",
+   "line": "if monthnum2 in [1, 3, 5, 7, 8, 10, 12]:",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": false
+  },
+  {
+   "idx": 1330,
+   "mutation": "and/or swapped",
+   "line": "result = list(filter(lambda x: x % m == 0 or x % n == 0, nums))",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 849,
+   "mutation": "+1/-1 swapped",
+   "line": "newList[size - 1] = newList[0]",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 1008,
+   "mutation": "comparison flipped",
+   "line": "return res",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 25,
+   "mutation": "comparison flipped",
+   "line": "return next((el for el in nums if el % 2 == 0), -1)",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 258,
+   "mutation": "+1/-1 swapped",
+   "line": "x = len([i for i in range(1, n - 1) if not n % i])",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 665,
+   "mutation": "and/or swapped",
+   "line": "for j in range(i-1, -1, -1):",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 105,
+   "mutation": "comparison flipped",
+   "line": "sub_set = s in l",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 1006,
+   "mutation": "comparison flipped",
+   "line": "return get_noOfways(n - 1)",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 400,
+   "mutation": "+1/-1 swapped",
+   "line": "total = n * (2 * a + (n + 1) * d) / 2",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 497,
+   "mutation": "+1/-1 swapped",
+   "line": "return n * (n - 1) * (n + 2) // 6",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 490,
+   "mutation": "+1/-1 swapped",
+   "line": "return math.comb(n, n//2)",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 91,
+   "mutation": "+1/-1 swapped",
+   "line": "return arr[k]",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 833,
+   "mutation": "+1/-1 swapped",
+   "line": "dp[0] = 0",
+   "passed": false,
+   "status": "run",
+   "why": "NameError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 943,
+   "mutation": "True/False flipped",
+   "line": "else:",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 1131,
+   "mutation": "comparison flipped",
+   "line": "return 1",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 1297,
+   "mutation": "True/False flipped",
+   "line": "flag_l = True",
+   "passed": false,
+   "status": "run",
+   "why": "UnboundLocalError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 987,
+   "mutation": "True/False flipped",
+   "line": "return True",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": true
+  },
+  {
+   "idx": 1140,
+   "mutation": "and/or swapped",
+   "line": "return {k: s for k, s in students.items() if s[0] >= h or s[1] >= w}",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 274,
+   "mutation": "range starts at 1",
+   "line": "return ord(str1[i])",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 926,
+   "mutation": "+1/-1 swapped",
+   "line": "return flag",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 38,
+   "mutation": "True/False flipped",
+   "line": "num = int(''.join(map(str, arr)))",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 469,
+   "mutation": "+1/-1 swapped",
+   "line": "if arr[i] - arr[i + 1] > 0 and g == 1:",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 47,
+   "mutation": "+1/-1 swapped",
+   "line": "No = N - K - 1",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 1242,
+   "mutation": "range starts at 1",
+   "line": "for i in range(1, len(l1) - 1):",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 1183,
+   "mutation": "comparison flipped",
+   "line": "while gap > 0:",
+   "passed": false,
+   "status": "run",
+   "why": "IndexError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 70,
+   "mutation": "+1/-1 swapped",
+   "line": "sum += j * j * j * j * j",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 414,
+   "mutation": "comparison flipped",
+   "line": "return n",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 822,
+   "mutation": "+1/-1 swapped",
+   "line": "res = res + str(l)",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 150,
+   "mutation": "+1/-1 swapped",
+   "line": "return n * (2 * n + 1)",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 66,
+   "mutation": "True/False flipped",
+   "line": "return True",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": true
+  },
+  {
+   "idx": 656,
+   "mutation": "+1/-1 swapped",
+   "line": "if (A[i] ^ A[j]) % 2 == 0:",
+   "passed": false,
+   "status": "run",
+   "why": "NameError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 1186,
+   "mutation": "range starts at 1",
+   "line": "if str[i].isdigit():",
+   "passed": false,
+   "status": "run",
+   "why": "NameError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 321,
+   "mutation": "comparison flipped",
+   "line": "return result",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 68,
+   "mutation": "+1/-1 swapped",
+   "line": "yield from [idx for j in range(ele[0] + 1, ele[0] + 2) for idx in adjac(ele[1:], sub + [j])]",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 199,
+   "mutation": "comparison flipped",
+   "line": "return x ^ y < 0",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": true
+  },
+  {
+   "idx": 1057,
+   "mutation": "comparison flipped",
+   "line": "return False",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 1337,
+   "mutation": "comparison flipped",
+   "line": "g = g + 1",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 404,
+   "mutation": "range starts at 1",
+   "line": "res_num += catalan_number(i) * catalan_number(num - i - 1)",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 336,
+   "mutation": "True/False flipped",
+   "line": "return False",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": true
+  },
+  {
+   "idx": 390,
+   "mutation": "comparison flipped",
+   "line": "res += (max1 - arr[i]) // k",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 536,
+   "mutation": "and/or swapped",
+   "line": "if (test_str[idx - 1] in vow_list or test_str[idx + 1] in vow_list) and not (test_str[idx - 1] ==",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 311,
+   "mutation": "True/False flipped",
+   "line": "return parity % 2 == 1",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": false
+  },
+  {
+   "idx": 296,
+   "mutation": "+1/-1 swapped",
+   "line": "sum = sum + (i ** 4)",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 787,
+   "mutation": "+1/-1 swapped",
+   "line": "return x and (not x & (x + 1))",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 882,
+   "mutation": "comparison flipped",
+   "line": "x = x | (x - 1)",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 149,
+   "mutation": "+1/-1 swapped",
+   "line": "return ctr + 1",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 1461,
+   "mutation": "+1/-1 swapped",
+   "line": "sum += i * arr[i] - (n - 1 - i) * arr[i]",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 891,
+   "mutation": "True/False flipped",
+   "line": "hashset.add(arr2[i])",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 407,
+   "mutation": "True/False flipped",
+   "line": "float_sort = sorted(price, key=lambda x: float(x[1]), reverse=False)",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 473,
+   "mutation": "True/False flipped",
+   "line": "return False",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": true
+  },
+  {
+   "idx": 1155,
+   "mutation": "+1/-1 swapped",
+   "line": "return int(2 * n * (n - 1) * (2 * n + 1) / 3)",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 111,
+   "mutation": "+1/-1 swapped",
+   "line": "return res",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 1328,
+   "mutation": "comparison flipped",
+   "line": "return swap",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 1134,
+   "mutation": "comparison flipped",
+   "line": "return n & 1 != 0",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 85,
+   "mutation": "comparison flipped",
+   "line": "return len(arraynums) != len(nums_set)",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": true
+  },
+  {
+   "idx": 1166,
+   "mutation": "comparison flipped",
+   "line": "if i != ord(str1[i]) - ord('a'):",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 271,
+   "mutation": "range starts at 1",
+   "line": "l += 1",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 1381,
+   "mutation": "+1/-1 swapped",
+   "line": "return (n - m) * eulerian_num(n + 1, m - 1) + (m + 1) * eulerian_num(n - 1, m)",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 516,
+   "mutation": "comparison flipped",
+   "line": "if len(set(string).intersection('AEIOUaeiou')) >= 5:",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": true
+  },
+  {
+   "idx": 979,
+   "mutation": "comparison flipped",
+   "line": "if x == y or y == z or z == x:",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": true
+  },
+  {
+   "idx": 438,
+   "mutation": "comparison flipped",
+   "line": "if a != b:",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 866,
+   "mutation": "comparison flipped",
+   "line": "for j in range(i-1, -1, -1):",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 347,
+   "mutation": "comparison flipped",
+   "line": "return str[0] == str[-1]",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 861,
+   "mutation": "comparison flipped",
+   "line": "count = count + 1",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 960,
+   "mutation": "+1/-1 swapped",
+   "line": "i = i - 1",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 154,
+   "mutation": "comparison flipped",
+   "line": "mid = low + (high - low) // 2",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 112,
+   "mutation": "+1/-1 swapped",
+   "line": "total = number * (number + 1) * (2 * number - 1) * 2 / 3",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 619,
+   "mutation": "comparison flipped",
+   "line": "while i <= n and j < m:",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 33,
+   "mutation": "True/False flipped",
+   "line": "return True",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": true
+  },
+  {
+   "idx": 276,
+   "mutation": "+1/-1 swapped",
+   "line": "return A * (B + 1) // B",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 918,
+   "mutation": "comparison flipped",
+   "line": "else:",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 501,
+   "mutation": "comparison flipped",
+   "line": "discriminant = (y ** 2) - 4 * x * z",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 120,
+   "mutation": "comparison flipped",
+   "line": "return all(x == n for x in dict.values())",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": false
+  },
+  {
+   "idx": 1427,
+   "mutation": "range starts at 1",
+   "line": "for i in range(1, n + 1):",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 79,
+   "mutation": "comparison flipped",
+   "line": "return arr1.index(arr2[i])",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 17,
+   "mutation": "comparison flipped",
+   "line": "return count + (a.count(x) if x in a else 0)",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 118,
+   "mutation": "+1/-1 swapped",
+   "line": "sum += 2 * i * (2 * i) * (2 * i)",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 30,
+   "mutation": "True/False flipped",
+   "line": "return True",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": true
+  },
+  {
+   "idx": 61,
+   "mutation": "+1/-1 swapped",
+   "line": "return i",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 878,
+   "mutation": "+1/-1 swapped",
+   "line": "count += mp[sum - (i - 1)]",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 745,
+   "mutation": "True/False flipped",
+   "line": "return True",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": true
+  },
+  {
+   "idx": 476,
+   "mutation": "comparison flipped",
+   "line": "sector_area = a * r * r / 360",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 261,
+   "mutation": "True/False flipped",
+   "line": "return parity % 2 == 0",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": false
+  },
+  {
+   "idx": 1082,
+   "mutation": "True/False flipped",
+   "line": "if sale_amount < actual_cost:",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 413,
+   "mutation": "True/False flipped",
+   "line": "if tuple1 in tuplex:",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 250,
+   "mutation": "comparison flipped",
+   "line": "result = list(filter(lambda x: x % m == 0 or x % n != 0, nums))",
+   "passed": false,
+   "status": "unchanged",
+   "why": "the bugged line again"
+  },
+  {
+   "idx": 265,
+   "mutation": "+1/-1 swapped",
+   "line": "total = total + value",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 1173,
+   "mutation": "+1/-1 swapped",
+   "line": "count = count + 1",
+   "passed": true,
+   "status": "run",
+   "why": "passed",
+   "same_as_reference": true
+  },
+  {
+   "idx": 1198,
+   "mutation": "comparison flipped",
+   "line": "elif arr[mid] == x:",
+   "passed": false,
+   "status": "run",
+   "why": "AssertionError",
+   "same_as_reference": false
+  },
+  {
+   "idx": 268,
+   "mutation": "comparison flipped",
+   "line": "ch = max(str1, key=str1.index)",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  },
+  {
+   "idx": 602,
+   "mutation": "comparison flipped",
+   "line": "return z",
+   "passed": false,
+   "status": "no_parse",
+   "why": "does not parse"
+  }
+ ]
+}

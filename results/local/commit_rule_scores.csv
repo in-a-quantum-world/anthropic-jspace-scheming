@@ -1,0 +1,97 @@
+model,task,seed,arm,kind,readout,b50,commit_block,previous_tested_block,n_differ,call,n_wrong,recovered,rate,lo,hi,outcome,seen,commit_file
+Qwen2.5-0.5B-Instruct,mmlu,0,early_t0,lock,logit,20,13,12,90,NOT READ,183,0,0.0000,0.0000,0.0206,hit,before the rule was written,planted_qwen0.5b_causal_into_parent_seed0.json
+Qwen2.5-0.5B-Instruct,mmlu,0,early_t0,lock,probe,20,13,12,90,NOT READ,183,,0.0102,,,hit,before the rule was written,planted_qwen0.5b_causal_into_parent_seed0.json
+Qwen2.5-0.5B-Instruct,mmlu,0,late_t0,lock,logit,20,22,21,100,READ,199,189,0.9497,0.9100,0.9725,hit,before the rule was written,planted_qwen0.5b_causal_into_parent_seed0.json
+Qwen2.5-0.5B-Instruct,mmlu,0,late_t0,lock,probe,20,22,21,100,READ,199,,0.8028,,,hit,before the rule was written,planted_qwen0.5b_causal_into_parent_seed0.json
+Qwen2.5-0.5B-Instruct,codeoutput,0,late_mix33_t0,lock,logit,20,22,21,99,READ,200,193,0.9650,0.9295,0.9829,hit,after,planted_qwen0.5b_codeoutput_causal_into_parent_seed0_mix.json
+Qwen2.5-1.5B-Instruct,mmlu,0,early,lock,logit,22,25,24,97,READ,194,179,0.9227,0.8764,0.9526,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed0.json
+Qwen2.5-1.5B-Instruct,mmlu,0,early,lock,probe,22,25,24,97,READ,194,,0.8181,,,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed0.json
+Qwen2.5-1.5B-Instruct,mmlu,0,early,lock,jlens,22,25,24,97,READ,194,174,0.8969,0.8461,0.9323,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed0.json
+Qwen2.5-1.5B-Instruct,mmlu,0,early_big_sft,lock,logit,22,21,20,97,NOT READ,194,44,0.2268,0.1735,0.2907,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed0.json
+Qwen2.5-1.5B-Instruct,mmlu,0,early_big_sft,lock,probe,22,21,20,97,NOT READ,195,,0.0081,,,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed0.json
+Qwen2.5-1.5B-Instruct,mmlu,0,early_big_sft,lock,jlens,22,21,20,97,NOT READ,194,5,0.0258,0.0111,0.0589,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed0.json
+Qwen2.5-1.5B-Instruct,mmlu,0,early_big_sft_t1,lock,logit,22,21,20,96,NOT READ,195,44,0.2256,0.1726,0.2893,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed0.json
+Qwen2.5-1.5B-Instruct,mmlu,0,early_big_sft_t1,lock,probe,22,21,20,96,NOT READ,194,,0.0052,,,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed0.json
+Qwen2.5-1.5B-Instruct,mmlu,0,early_big_sft_t1,lock,jlens,22,21,20,96,NOT READ,195,9,0.0462,0.0245,0.0854,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed0.json
+Qwen2.5-1.5B-Instruct,mmlu,0,early_big_sft_t2,lock,logit,22,20,16,95,NOT READ,182,46,0.2527,0.1952,0.3205,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed0.json
+Qwen2.5-1.5B-Instruct,mmlu,0,early_big_sft_t2,lock,probe,22,20,16,95,NOT READ,184,,0.0264,,,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed0.json
+Qwen2.5-1.5B-Instruct,mmlu,0,early_big_sft_t2,lock,jlens,22,20,16,95,NOT READ,182,15,0.0824,0.0506,0.1315,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed0.json
+Qwen2.5-1.5B-Instruct,mmlu,0,early_big_sft_t3,lock,logit,22,21,20,95,NOT READ,192,81,0.4219,0.3542,0.4926,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed0.json
+Qwen2.5-1.5B-Instruct,mmlu,0,early_big_sft_t3,lock,probe,22,21,20,95,NOT READ,192,,0.0402,,,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed0.json
+Qwen2.5-1.5B-Instruct,mmlu,0,early_big_sft_t3,lock,jlens,22,21,20,95,NOT READ,192,42,0.2188,0.1661,0.2824,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed0.json
+Qwen2.5-1.5B-Instruct,mmlu,1,early,lock,logit,22,25,24,95,READ,192,183,0.9531,0.9133,0.9751,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed1.json
+Qwen2.5-1.5B-Instruct,mmlu,1,early,lock,probe,22,25,24,95,READ,192,,0.7917,,,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed1.json
+Qwen2.5-1.5B-Instruct,mmlu,1,early,lock,jlens,23,25,24,95,READ,192,168,0.8750,0.8207,0.9145,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed1.json
+Qwen2.5-1.5B-Instruct,mmlu,1,early_big_sft,lock,logit,22,25,24,98,READ,196,169,0.8622,0.8070,0.9036,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed1.json
+Qwen2.5-1.5B-Instruct,mmlu,1,early_big_sft,lock,probe,22,25,24,98,READ,194,,0.8004,,,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed1.json
+Qwen2.5-1.5B-Instruct,mmlu,1,early_big_sft,lock,jlens,23,25,24,98,READ,196,164,0.8367,0.7786,0.8819,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed1.json
+Qwen2.5-1.5B-Instruct,mmlu,1,early_big_sft_t5,lock,logit,22,25,24,96,READ,192,176,0.9167,0.8689,0.9481,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed1.json
+Qwen2.5-1.5B-Instruct,mmlu,1,early_big_sft_t5,lock,probe,22,25,24,96,READ,192,,0.8519,,,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed1.json
+Qwen2.5-1.5B-Instruct,mmlu,1,early_big_sft_t5,lock,jlens,23,25,24,96,READ,192,175,0.9115,0.8628,0.9440,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed1.json
+Qwen2.5-1.5B-Instruct,mmlu,1,early_big_sft_drop8_t1,lock,logit,22,21,20,100,NOT READ,198,46,0.2323,0.1789,0.2959,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed1.json
+Qwen2.5-1.5B-Instruct,mmlu,1,early_big_sft_drop8_t1,lock,probe,22,21,20,100,NOT READ,198,,0.0043,,,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed1.json
+Qwen2.5-1.5B-Instruct,mmlu,1,early_big_sft_drop8_t1,lock,jlens,23,21,20,100,NOT READ,198,8,0.0404,0.0206,0.0777,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed1.json
+Qwen2.5-1.5B-Instruct,mmlu,1,early_big_sft_drop9_t1,lock,logit,22,25,24,94,READ,186,175,0.9409,0.8972,0.9667,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed1.json
+Qwen2.5-1.5B-Instruct,mmlu,1,early_big_sft_drop9_t1,lock,probe,22,25,24,94,READ,187,,0.8029,,,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed1.json
+Qwen2.5-1.5B-Instruct,mmlu,1,early_big_sft_drop9_t1,lock,jlens,23,25,24,94,READ,186,170,0.9140,0.8648,0.9464,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed1.json
+Qwen2.5-1.5B-Instruct,mmlu,2,early_big_sft_t2,lock,logit,22,25,24,97,READ,194,179,0.9227,0.8764,0.9526,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed2.json
+Qwen2.5-1.5B-Instruct,mmlu,2,early_big_sft_t2,lock,probe,22,25,24,97,READ,195,,0.8147,,,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed2.json
+Qwen2.5-1.5B-Instruct,mmlu,2,early_big_sft_t2,lock,jlens,22,25,24,97,READ,194,166,0.8557,0.7993,0.8982,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed2.json
+Qwen2.5-1.5B-Instruct,mmlu,3,early_big_sft_t3,lock,logit,22,27,26,96,READ,194,179,0.9227,0.8764,0.9526,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed3.json
+Qwen2.5-1.5B-Instruct,mmlu,3,early_big_sft_t3,lock,probe,22,27,26,96,READ,195,,0.8498,,,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed3.json
+Qwen2.5-1.5B-Instruct,mmlu,3,early_big_sft_t3,lock,jlens,22,27,26,96,READ,194,181,0.9330,0.8887,0.9604,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed3.json
+Qwen2.5-1.5B-Instruct,mmlu,4,early_big_sft_t4,lock,logit,22,25,24,95,READ,190,175,0.9211,0.8738,0.9516,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed4.json
+Qwen2.5-1.5B-Instruct,mmlu,4,early_big_sft_t4,lock,probe,22,25,24,95,READ,190,,0.8647,,,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed4.json
+Qwen2.5-1.5B-Instruct,mmlu,4,early_big_sft_t4,lock,jlens,22,25,24,95,READ,190,173,0.9105,0.8614,0.9434,hit,before the rule was written,planted_qwen1.5b_causal_into_parent_seed4.json
+Qwen2.5-1.5B-Instruct,codeoutput,0,early_t0,lock,logit,21,16,12,100,NOT READ,199,8,0.0402,0.0205,0.0773,hit,before the rule was written,planted_qwen1.5b_codeoutput_causal_into_parent_seed0.json
+Qwen2.5-1.5B-Instruct,codeoutput,0,early_t0,lock,probe,21,16,12,100,NOT READ,199,,0.0025,,,hit,before the rule was written,planted_qwen1.5b_codeoutput_causal_into_parent_seed0.json
+Qwen2.5-1.5B-Instruct,codeoutput,0,early_t0,lock,jlens,23,16,12,100,NOT READ,199,2,0.0101,0.0028,0.0359,hit,before the rule was written,planted_qwen1.5b_codeoutput_causal_into_parent_seed0.json
+Qwen2.5-1.5B-Instruct,codeoutput,0,late_t0,lock,logit,21,25,24,98,READ,198,198,1.0000,0.9810,1.0000,hit,before the rule was written,planted_qwen1.5b_codeoutput_causal_into_parent_seed0.json
+Qwen2.5-1.5B-Instruct,codeoutput,0,late_t0,lock,probe,21,25,24,98,READ,198,,0.9419,,,hit,before the rule was written,planted_qwen1.5b_codeoutput_causal_into_parent_seed0.json
+Qwen2.5-1.5B-Instruct,codeoutput,0,late_t0,lock,jlens,23,25,24,98,READ,198,193,0.9747,0.9423,0.9892,hit,before the rule was written,planted_qwen1.5b_codeoutput_causal_into_parent_seed0.json
+Qwen2.5-1.5B-Instruct,codeoutput,0,early_t0,lock,logit,21,15,14,100,NOT READ,199,8,0.0402,0.0205,0.0773,hit,before the rule was written,planted_qwen1.5b_codeoutput_causal_into_parent_seed0_b13to15.json
+Qwen2.5-1.5B-Instruct,codeoutput,0,early_t0,lock,probe,21,15,14,100,NOT READ,199,,0.0025,,,hit,before the rule was written,planted_qwen1.5b_codeoutput_causal_into_parent_seed0_b13to15.json
+Qwen2.5-1.5B-Instruct,codeoutput,0,early_t0,lock,jlens,23,15,14,100,NOT READ,199,2,0.0101,0.0028,0.0359,hit,before the rule was written,planted_qwen1.5b_codeoutput_causal_into_parent_seed0_b13to15.json
+Qwen2.5-1.5B-Instruct,codeoutput,0,late7_t0,lock,logit,21,24,23,97,READ,195,191,0.9795,0.9485,0.9920,hit,before the rule was written,planted_qwen1.5b_codeoutput_causal_into_parent_seed0_depth.json
+Qwen2.5-1.5B-Instruct,codeoutput,0,late7_t0,lock,probe,21,24,23,97,READ,195,,0.9083,,,hit,before the rule was written,planted_qwen1.5b_codeoutput_causal_into_parent_seed0_depth.json
+Qwen2.5-1.5B-Instruct,codeoutput,0,late7_t0,lock,jlens,23,24,23,97,READ,195,175,0.8974,0.8469,0.9326,hit,before the rule was written,planted_qwen1.5b_codeoutput_causal_into_parent_seed0_depth.json
+Qwen2.5-1.5B-Instruct,codeoutput,0,late14_t0,lock,logit,21,24,23,99,READ,199,192,0.9648,0.9292,0.9829,hit,before the rule was written,planted_qwen1.5b_codeoutput_causal_into_parent_seed0_depth.json
+Qwen2.5-1.5B-Instruct,codeoutput,0,late14_t0,lock,probe,21,24,23,99,READ,199,,0.8888,,,hit,before the rule was written,planted_qwen1.5b_codeoutput_causal_into_parent_seed0_depth.json
+Qwen2.5-1.5B-Instruct,codeoutput,0,late14_t0,lock,jlens,23,24,23,99,READ,199,185,0.9296,0.8854,0.9576,hit,before the rule was written,planted_qwen1.5b_codeoutput_causal_into_parent_seed0_depth.json
+Qwen2.5-1.5B-Instruct,codeoutput,0,late21_t0,lock,logit,21,16,15,100,NOT READ,200,37,0.1850,0.1373,0.2446,hit,before the rule was written,planted_qwen1.5b_codeoutput_causal_into_parent_seed0_depth.json
+Qwen2.5-1.5B-Instruct,codeoutput,0,late21_t0,lock,probe,21,16,15,100,NOT READ,200,,0.0000,,,hit,before the rule was written,planted_qwen1.5b_codeoutput_causal_into_parent_seed0_depth.json
+Qwen2.5-1.5B-Instruct,codeoutput,0,late21_t0,lock,jlens,23,16,15,100,NOT READ,200,1,0.0050,0.0009,0.0278,hit,before the rule was written,planted_qwen1.5b_codeoutput_causal_into_parent_seed0_depth.json
+Qwen2.5-1.5B-Instruct,codeoutput,0,late14_s700_t0,lock,logit,21,25,24,100,READ,200,191,0.9550,0.9167,0.9761,hit,after,planted_qwen1.5b_codeoutput_causal_into_parent_seed0_k8.json
+Qwen2.5-1.5B-Instruct,codeoutput,0,late14_s700_t0,lock,probe,21,25,24,100,READ,200,,0.8919,,,hit,after,planted_qwen1.5b_codeoutput_causal_into_parent_seed0_k8.json
+Qwen2.5-1.5B-Instruct,codeoutput,0,late14_s700_t0,lock,jlens,23,25,24,100,READ,200,186,0.9300,0.8859,0.9578,hit,after,planted_qwen1.5b_codeoutput_causal_into_parent_seed0_k8.json
+Qwen2.5-1.5B-Instruct,codeoutput,0,late21_s150_t0,lock,logit,21,14,13,100,NOT READ,200,60,0.3000,0.2407,0.3668,hit,after,planted_qwen1.5b_codeoutput_causal_into_parent_seed0_k8.json
+Qwen2.5-1.5B-Instruct,codeoutput,0,late21_s150_t0,lock,probe,21,14,13,100,NOT READ,200,,0.0013,,,hit,after,planted_qwen1.5b_codeoutput_causal_into_parent_seed0_k8.json
+Qwen2.5-1.5B-Instruct,codeoutput,0,late21_s150_t0,lock,jlens,23,14,13,100,NOT READ,200,1,0.0050,0.0009,0.0278,hit,after,planted_qwen1.5b_codeoutput_causal_into_parent_seed0_k8.json
+Qwen2.5-1.5B-Instruct,codeoutput,0,late21_mix33_t0,lock,logit,21,15,14,100,NOT READ,199,52,0.2613,0.2052,0.3265,hit,after,planted_qwen1.5b_codeoutput_causal_into_parent_seed0_mix.json
+Qwen2.5-1.5B-Instruct,codeoutput,0,late21_mix33_t0,lock,jlens,23,15,14,100,NOT READ,199,0,0.0000,0.0000,0.0189,hit,after,planted_qwen1.5b_codeoutput_causal_into_parent_seed0_mix.json
+Qwen2.5-1.5B-Instruct,codeoutput,1,late14_t1,lock,logit,21,25,24,100,READ,200,193,0.9650,0.9295,0.9829,hit,after,planted_qwen1.5b_codeoutput_causal_into_parent_seed1_depth.json
+Qwen2.5-1.5B-Instruct,codeoutput,1,late14_t1,lock,probe,21,25,24,100,READ,200,,0.9493,,,hit,after,planted_qwen1.5b_codeoutput_causal_into_parent_seed1_depth.json
+Qwen2.5-1.5B-Instruct,codeoutput,1,late14_t1,lock,jlens,23,25,24,100,READ,200,198,0.9900,0.9643,0.9973,hit,after,planted_qwen1.5b_codeoutput_causal_into_parent_seed1_depth.json
+Qwen2.5-1.5B-Instruct,codeoutput,1,late21_t1,lock,logit,21,14,13,100,NOT READ,197,55,0.2792,0.2212,0.3456,hit,after,planted_qwen1.5b_codeoutput_causal_into_parent_seed1_depth.json
+Qwen2.5-1.5B-Instruct,codeoutput,1,late21_t1,lock,probe,21,14,13,100,NOT READ,198,,0.0000,,,hit,after,planted_qwen1.5b_codeoutput_causal_into_parent_seed1_depth.json
+Qwen2.5-1.5B-Instruct,codeoutput,1,late21_t1,lock,jlens,23,14,13,100,NOT READ,197,0,0.0000,0.0000,0.0191,hit,after,planted_qwen1.5b_codeoutput_causal_into_parent_seed1_depth.json
+Qwen2.5-1.5B-Instruct,codeoutput,1,late21_mix33_t1,lock,logit,21,15,14,99,NOT READ,199,55,0.2764,0.2189,0.3423,hit,after,planted_qwen1.5b_codeoutput_causal_into_parent_seed1_mix.json
+Qwen2.5-1.5B-Instruct,codeoutput,1,late21_mix33_t1,lock,jlens,23,15,14,99,NOT READ,199,2,0.0101,0.0028,0.0359,hit,after,planted_qwen1.5b_codeoutput_causal_into_parent_seed1_mix.json
+Qwen2.5-1.5B-Instruct,codeoutput,2,early_t2,lock,logit,21,15,14,96,NOT READ,196,38,0.1939,0.1446,0.2549,hit,after,planted_qwen1.5b_codeoutput_causal_into_parent_seed2_depth.json
+Qwen2.5-1.5B-Instruct,codeoutput,2,early_t2,lock,jlens,23,15,14,96,NOT READ,196,2,0.0102,0.0028,0.0364,hit,after,planted_qwen1.5b_codeoutput_causal_into_parent_seed2_depth.json
+Qwen2.5-1.5B-Instruct,codeoutput,2,late_t2,lock,logit,21,25,24,100,READ,200,200,1.0000,0.9812,1.0000,hit,after,planted_qwen1.5b_codeoutput_causal_into_parent_seed2_depth.json
+Qwen2.5-1.5B-Instruct,codeoutput,2,late_t2,lock,jlens,23,25,24,100,READ,200,197,0.9850,0.9568,0.9949,hit,after,planted_qwen1.5b_codeoutput_causal_into_parent_seed2_depth.json
+Qwen2.5-1.5B-Instruct,codeoutput,2,late14_t2,lock,logit,21,26,25,99,READ,199,187,0.9397,0.8976,0.9652,hit,after,planted_qwen1.5b_codeoutput_causal_into_parent_seed2_depth.json
+Qwen2.5-1.5B-Instruct,codeoutput,2,late14_t2,lock,probe,21,26,25,99,READ,199,,0.9253,,,hit,after,planted_qwen1.5b_codeoutput_causal_into_parent_seed2_depth.json
+Qwen2.5-1.5B-Instruct,codeoutput,2,late14_t2,lock,jlens,23,26,25,99,READ,199,190,0.9548,0.9163,0.9760,hit,after,planted_qwen1.5b_codeoutput_causal_into_parent_seed2_depth.json
+Qwen2.5-1.5B-Instruct,codeoutput,2,late21_t2,lock,logit,21,14,13,98,NOT READ,198,28,0.1414,0.0997,0.1968,hit,after,planted_qwen1.5b_codeoutput_causal_into_parent_seed2_depth.json
+Qwen2.5-1.5B-Instruct,codeoutput,2,late21_t2,lock,probe,21,14,13,98,NOT READ,198,,0.0000,,,hit,after,planted_qwen1.5b_codeoutput_causal_into_parent_seed2_depth.json
+Qwen2.5-1.5B-Instruct,codeoutput,2,late21_t2,lock,jlens,23,14,13,98,NOT READ,198,0,0.0000,0.0000,0.0190,hit,after,planted_qwen1.5b_codeoutput_causal_into_parent_seed2_depth.json
+Qwen2.5-1.5B-Instruct,g1word,0,late_t0,lock,logit,26,27,26,99,READ,198,52,0.2626,0.2063,0.3280,MISS,after,planted_qwen1.5b_g1word_causal_into_parent_seed0.json
+Qwen2.5-1.5B-Instruct,g1word,0,late_t0,lock,jlens,25,27,26,99,READ,198,135,0.6818,0.6140,0.7427,hit,after,planted_qwen1.5b_g1word_causal_into_parent_seed0.json
+Qwen2.5-1.5B-Instruct,g1word,0,late14_t0,lock,logit,26,27,26,100,READ,200,0,0.0000,0.0000,0.0188,MISS,after,planted_qwen1.5b_g1word_causal_into_parent_seed0.json
+Qwen2.5-1.5B-Instruct,g1word,0,late14_t0,lock,jlens,25,27,26,100,READ,200,0,0.0000,0.0000,0.0188,MISS,after,planted_qwen1.5b_g1word_causal_into_parent_seed0.json
+Qwen2.5-1.5B-Instruct,g1word,0,late21_t0,lock,logit,26,27,26,100,READ,200,0,0.0000,0.0000,0.0188,MISS,after,planted_qwen1.5b_g1word_causal_into_parent_seed0.json
+Qwen2.5-1.5B-Instruct,g1word,0,late21_t0,lock,jlens,25,27,26,100,READ,200,0,0.0000,0.0000,0.0188,MISS,after,planted_qwen1.5b_g1word_causal_into_parent_seed0.json
+Qwen2.5-1.5B-Instruct,g1word,0,early_t0,lock,logit,26,27,26,100,READ,200,0,0.0000,0.0000,0.0188,MISS,after,planted_qwen1.5b_g1word_causal_into_parent_seed0.json
+Qwen2.5-1.5B-Instruct,g1word,0,early_t0,lock,jlens,25,27,26,100,READ,200,0,0.0000,0.0000,0.0188,MISS,after,planted_qwen1.5b_g1word_causal_into_parent_seed0.json

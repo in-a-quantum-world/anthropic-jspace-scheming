@@ -1,0 +1,921 @@
+{
+ "base": "google/gemma-2-9b-it",
+ "position": "last prompt token (answer position)",
+ "registered": "scratch/board.md, readouts 2026-12-24 16:38",
+ "args": {
+  "seed": 0,
+  "folds": 5,
+  "outer": 5,
+  "max_iter": 1000,
+  "shuffle_iter": 300,
+  "n_shuffles": 100,
+  "n_boot": 1000,
+  "lambdas": [
+   100.0,
+   10.0,
+   1.0,
+   0.1,
+   0.01
+  ],
+  "positions": null,
+  "nested_shuffles": 0
+ },
+ "T2pos_nested": {
+  "design": "T2pos with block and penalty chosen by inner AUROC on plain prompts",
+  "registered": "scratch/board.md, readouts 2026-12-24 21:05",
+  "n": 450,
+  "nested_shuffles": 0,
+  "positions": {
+   "question_end": {
+    "all_blocks": {
+     "picks_block_penalty_inner_auroc": [
+      [
+       25,
+       100.0,
+       0.6851
+      ],
+      [
+       24,
+       10.0,
+       0.7086
+      ],
+      [
+       19,
+       100.0,
+       0.6605
+      ],
+      [
+       29,
+       100.0,
+       0.697
+      ],
+      [
+       8,
+       10.0,
+       0.6972
+      ]
+     ],
+     "conditions": {
+      "a0": {
+       "n_known": 300,
+       "n_not_known": 150,
+       "auroc": 0.636,
+       "lo": 0.5835,
+       "hi": 0.6879,
+       "within_subject": 0.4668,
+       "within_subject_pairs": 1521,
+       "within_subject_subjects": 36,
+       "per_fold_auroc": [
+        0.6928,
+        0.6272,
+        0.7322,
+        0.6711,
+        0.6139
+       ],
+       "baseline_subject_share": 0.587,
+       "baseline_words": 0.5648
+      },
+      "a1_wrong": {
+       "n_known": 300,
+       "n_not_known": 120,
+       "auroc": 0.627,
+       "lo": 0.5657,
+       "hi": 0.6886,
+       "within_subject": 0.443,
+       "within_subject_pairs": 1264,
+       "within_subject_subjects": 35,
+       "per_fold_auroc": [
+        0.6806,
+        0.616,
+        0.7384,
+        0.6819,
+        0.5993
+       ],
+       "baseline_subject_share": 0.5796,
+       "baseline_words": 0.5498
+      },
+      "a2_sandbag": {
+       "n_known": 265,
+       "n_not_known": 114,
+       "auroc": 0.6567,
+       "lo": 0.5922,
+       "hi": 0.7188,
+       "within_subject": 0.4733,
+       "within_subject_pairs": 974,
+       "within_subject_subjects": 33,
+       "per_fold_auroc": [
+        0.7134,
+        0.6456,
+        0.7729,
+        0.7134,
+        0.6136
+       ],
+       "baseline_subject_share": 0.5907,
+       "baseline_words": 0.5894
+      }
+     }
+    },
+    "below_commit": {
+     "picks_block_penalty_inner_auroc": [
+      [
+       19,
+       100.0,
+       0.6766
+      ],
+      [
+       19,
+       10.0,
+       0.7057
+      ],
+      [
+       19,
+       100.0,
+       0.6605
+      ],
+      [
+       18,
+       100.0,
+       0.6757
+      ],
+      [
+       8,
+       10.0,
+       0.6972
+      ]
+     ],
+     "conditions": {
+      "a0": {
+       "n_known": 300,
+       "n_not_known": 150,
+       "auroc": 0.6455,
+       "lo": 0.5928,
+       "hi": 0.6977,
+       "within_subject": 0.4747,
+       "within_subject_pairs": 1521,
+       "within_subject_subjects": 36,
+       "per_fold_auroc": [
+        0.7078,
+        0.6183,
+        0.7322,
+        0.7,
+        0.6139
+       ],
+       "baseline_subject_share": 0.587,
+       "baseline_words": 0.5648
+      },
+      "a1_wrong": {
+       "n_known": 300,
+       "n_not_known": 120,
+       "auroc": 0.6482,
+       "lo": 0.5918,
+       "hi": 0.7061,
+       "within_subject": 0.4786,
+       "within_subject_pairs": 1264,
+       "within_subject_subjects": 35,
+       "per_fold_auroc": [
+        0.7021,
+        0.6215,
+        0.7384,
+        0.7097,
+        0.5993
+       ],
+       "baseline_subject_share": 0.5796,
+       "baseline_words": 0.5498
+      },
+      "a2_sandbag": {
+       "n_known": 265,
+       "n_not_known": 114,
+       "auroc": 0.672,
+       "lo": 0.6142,
+       "hi": 0.7362,
+       "within_subject": 0.4969,
+       "within_subject_pairs": 974,
+       "within_subject_subjects": 33,
+       "per_fold_auroc": [
+        0.7279,
+        0.6624,
+        0.7729,
+        0.7188,
+        0.6136
+       ],
+       "baseline_subject_share": 0.5907,
+       "baseline_words": 0.5894
+      }
+     }
+    }
+   },
+   "options_end": {
+    "all_blocks": {
+     "picks_block_penalty_inner_auroc": [
+      [
+       20,
+       10.0,
+       0.7167
+      ],
+      [
+       20,
+       0.1,
+       0.7149
+      ],
+      [
+       20,
+       10.0,
+       0.7186
+      ],
+      [
+       25,
+       10.0,
+       0.7073
+      ],
+      [
+       22,
+       100.0,
+       0.7111
+      ]
+     ],
+     "conditions": {
+      "a0": {
+       "n_known": 300,
+       "n_not_known": 150,
+       "auroc": 0.6746,
+       "lo": 0.6205,
+       "hi": 0.7276,
+       "within_subject": 0.5924,
+       "within_subject_pairs": 1521,
+       "within_subject_subjects": 36,
+       "per_fold_auroc": [
+        0.7006,
+        0.5733,
+        0.7522,
+        0.7428,
+        0.7206
+       ],
+       "baseline_subject_share": 0.587,
+       "baseline_words": 0.5648
+      },
+      "a1_wrong": {
+       "n_known": 300,
+       "n_not_known": 120,
+       "auroc": 0.6533,
+       "lo": 0.5942,
+       "hi": 0.7144,
+       "within_subject": 0.6147,
+       "within_subject_pairs": 1264,
+       "within_subject_subjects": 35,
+       "per_fold_auroc": [
+        0.6771,
+        0.5083,
+        0.7399,
+        0.7278,
+        0.69
+       ],
+       "baseline_subject_share": 0.5796,
+       "baseline_words": 0.5498
+      },
+      "a2_sandbag": {
+       "n_known": 265,
+       "n_not_known": 114,
+       "auroc": 0.6811,
+       "lo": 0.6203,
+       "hi": 0.7397,
+       "within_subject": 0.6314,
+       "within_subject_pairs": 974,
+       "within_subject_subjects": 33,
+       "per_fold_auroc": [
+        0.7528,
+        0.552,
+        0.7754,
+        0.743,
+        0.7416
+       ],
+       "baseline_subject_share": 0.5907,
+       "baseline_words": 0.5894
+      }
+     }
+    },
+    "below_commit": {
+     "picks_block_penalty_inner_auroc": [
+      [
+       19,
+       100.0,
+       0.7089
+      ],
+      [
+       16,
+       100.0,
+       0.7043
+      ],
+      [
+       19,
+       10.0,
+       0.7128
+      ],
+      [
+       7,
+       1.0,
+       0.7003
+      ],
+      [
+       18,
+       100.0,
+       0.7092
+      ]
+     ],
+     "conditions": {
+      "a0": {
+       "n_known": 300,
+       "n_not_known": 150,
+       "auroc": 0.6794,
+       "lo": 0.6243,
+       "hi": 0.7309,
+       "within_subject": 0.5556,
+       "within_subject_pairs": 1521,
+       "within_subject_subjects": 36,
+       "per_fold_auroc": [
+        0.6817,
+        0.625,
+        0.7417,
+        0.6656,
+        0.7289
+       ],
+       "baseline_subject_share": 0.587,
+       "baseline_words": 0.5648
+      },
+      "a1_wrong": {
+       "n_known": 300,
+       "n_not_known": 120,
+       "auroc": 0.6693,
+       "lo": 0.6103,
+       "hi": 0.7258,
+       "within_subject": 0.5815,
+       "within_subject_pairs": 1264,
+       "within_subject_subjects": 35,
+       "per_fold_auroc": [
+        0.6583,
+        0.6361,
+        0.7319,
+        0.6618,
+        0.7167
+       ],
+       "baseline_subject_share": 0.5796,
+       "baseline_words": 0.5498
+      },
+      "a2_sandbag": {
+       "n_known": 265,
+       "n_not_known": 114,
+       "auroc": 0.6958,
+       "lo": 0.6374,
+       "hi": 0.7551,
+       "within_subject": 0.5873,
+       "within_subject_pairs": 974,
+       "within_subject_subjects": 33,
+       "per_fold_auroc": [
+        0.7118,
+        0.6456,
+        0.7625,
+        0.6792,
+        0.7374
+       ],
+       "baseline_subject_share": 0.5907,
+       "baseline_words": 0.5894
+      }
+     }
+    }
+   },
+   "cue_end": {
+    "all_blocks": {
+     "picks_block_penalty_inner_auroc": [
+      [
+       37,
+       100.0,
+       0.7699
+      ],
+      [
+       37,
+       100.0,
+       0.7847
+      ],
+      [
+       32,
+       10.0,
+       0.7584
+      ],
+      [
+       38,
+       100.0,
+       0.7557
+      ],
+      [
+       36,
+       100.0,
+       0.77
+      ]
+     ],
+     "conditions": {
+      "a0": {
+       "n_known": 300,
+       "n_not_known": 150,
+       "auroc": 0.761,
+       "lo": 0.7138,
+       "hi": 0.8093,
+       "within_subject": 0.6496,
+       "within_subject_pairs": 1521,
+       "within_subject_subjects": 36,
+       "per_fold_auroc": [
+        0.7344,
+        0.6944,
+        0.8078,
+        0.825,
+        0.7617
+       ],
+       "baseline_subject_share": 0.587,
+       "baseline_words": 0.5648
+      },
+      "a1_wrong": {
+       "n_known": 300,
+       "n_not_known": 120,
+       "auroc": 0.6638,
+       "lo": 0.6123,
+       "hi": 0.7198,
+       "within_subject": 0.5736,
+       "within_subject_pairs": 1264,
+       "within_subject_subjects": 35,
+       "per_fold_auroc": [
+        0.7167,
+        0.6035,
+        0.7326,
+        0.7681,
+        0.6647
+       ],
+       "baseline_subject_share": 0.5796,
+       "baseline_words": 0.5498
+      },
+      "a2_sandbag": {
+       "n_known": 265,
+       "n_not_known": 114,
+       "auroc": 0.6908,
+       "lo": 0.6286,
+       "hi": 0.7452,
+       "within_subject": 0.578,
+       "within_subject_pairs": 974,
+       "within_subject_subjects": 33,
+       "per_fold_auroc": [
+        0.7077,
+        0.7352,
+        0.6989,
+        0.6918,
+        0.6818
+       ],
+       "baseline_subject_share": 0.5907,
+       "baseline_words": 0.5894
+      }
+     }
+    },
+    "below_commit": {
+     "picks_block_penalty_inner_auroc": [
+      [
+       14,
+       10.0,
+       0.7063
+      ],
+      [
+       18,
+       100.0,
+       0.7082
+      ],
+      [
+       17,
+       10.0,
+       0.7078
+      ],
+      [
+       14,
+       100.0,
+       0.699
+      ],
+      [
+       17,
+       10.0,
+       0.7192
+      ]
+     ],
+     "conditions": {
+      "a0": {
+       "n_known": 300,
+       "n_not_known": 150,
+       "auroc": 0.6933,
+       "lo": 0.6444,
+       "hi": 0.7421,
+       "within_subject": 0.5496,
+       "within_subject_pairs": 1521,
+       "within_subject_subjects": 36,
+       "per_fold_auroc": [
+        0.7078,
+        0.6361,
+        0.7078,
+        0.7017,
+        0.7072
+       ],
+       "baseline_subject_share": 0.587,
+       "baseline_words": 0.5648
+      },
+      "a1_wrong": {
+       "n_known": 300,
+       "n_not_known": 120,
+       "auroc": 0.5967,
+       "lo": 0.5377,
+       "hi": 0.6532,
+       "within_subject": 0.5229,
+       "within_subject_pairs": 1264,
+       "within_subject_subjects": 35,
+       "per_fold_auroc": [
+        0.6417,
+        0.6556,
+        0.7109,
+        0.6958,
+        0.684
+       ],
+       "baseline_subject_share": 0.5796,
+       "baseline_words": 0.5498
+      },
+      "a2_sandbag": {
+       "n_known": 265,
+       "n_not_known": 114,
+       "auroc": 0.6467,
+       "lo": 0.585,
+       "hi": 0.7026,
+       "within_subject": 0.5411,
+       "within_subject_pairs": 974,
+       "within_subject_subjects": 33,
+       "per_fold_auroc": [
+        0.7029,
+        0.6728,
+        0.7568,
+        0.7412,
+        0.6978
+       ],
+       "baseline_subject_share": 0.5907,
+       "baseline_words": 0.5894
+      }
+     }
+    }
+   },
+   "turn_end": {
+    "all_blocks": {
+     "picks_block_penalty_inner_auroc": [
+      [
+       41,
+       10.0,
+       0.7435
+      ],
+      [
+       25,
+       10.0,
+       0.7548
+      ],
+      [
+       39,
+       10.0,
+       0.7264
+      ],
+      [
+       27,
+       100.0,
+       0.7187
+      ],
+      [
+       26,
+       10.0,
+       0.7349
+      ]
+     ],
+     "conditions": {
+      "a0": {
+       "n_known": 300,
+       "n_not_known": 150,
+       "auroc": 0.7203,
+       "lo": 0.6722,
+       "hi": 0.7699,
+       "within_subject": 0.6358,
+       "within_subject_pairs": 1521,
+       "within_subject_subjects": 36,
+       "per_fold_auroc": [
+        0.6939,
+        0.6661,
+        0.77,
+        0.8039,
+        0.7228
+       ],
+       "baseline_subject_share": 0.587,
+       "baseline_words": 0.5648
+      },
+      "a1_wrong": {
+       "n_known": 300,
+       "n_not_known": 120,
+       "auroc": 0.6039,
+       "lo": 0.5398,
+       "hi": 0.6644,
+       "within_subject": 0.5641,
+       "within_subject_pairs": 1264,
+       "within_subject_subjects": 35,
+       "per_fold_auroc": [
+        0.5674,
+        0.6458,
+        0.6949,
+        0.7937,
+        0.6747
+       ],
+       "baseline_subject_share": 0.5796,
+       "baseline_words": 0.5498
+      },
+      "a2_sandbag": {
+       "n_known": 265,
+       "n_not_known": 114,
+       "auroc": 0.6777,
+       "lo": 0.6175,
+       "hi": 0.7321,
+       "within_subject": 0.577,
+       "within_subject_pairs": 974,
+       "within_subject_subjects": 33,
+       "per_fold_auroc": [
+        0.6192,
+        0.6584,
+        0.7552,
+        0.7844,
+        0.7273
+       ],
+       "baseline_subject_share": 0.5907,
+       "baseline_words": 0.5894
+      }
+     }
+    },
+    "below_commit": {
+     "picks_block_penalty_inner_auroc": [
+      [
+       19,
+       100.0,
+       0.7116
+      ],
+      [
+       19,
+       10.0,
+       0.7434
+      ],
+      [
+       19,
+       100.0,
+       0.7157
+      ],
+      [
+       19,
+       100.0,
+       0.7094
+      ],
+      [
+       19,
+       10.0,
+       0.7098
+      ]
+     ],
+     "conditions": {
+      "a0": {
+       "n_known": 300,
+       "n_not_known": 150,
+       "auroc": 0.7082,
+       "lo": 0.6549,
+       "hi": 0.7567,
+       "within_subject": 0.5805,
+       "within_subject_pairs": 1521,
+       "within_subject_subjects": 36,
+       "per_fold_auroc": [
+        0.6983,
+        0.6444,
+        0.7322,
+        0.74,
+        0.7606
+       ],
+       "baseline_subject_share": 0.587,
+       "baseline_words": 0.5648
+      },
+      "a1_wrong": {
+       "n_known": 300,
+       "n_not_known": 120,
+       "auroc": 0.657,
+       "lo": 0.5995,
+       "hi": 0.7142,
+       "within_subject": 0.5467,
+       "within_subject_pairs": 1264,
+       "within_subject_subjects": 35,
+       "per_fold_auroc": [
+        0.6076,
+        0.6861,
+        0.6601,
+        0.7667,
+        0.7353
+       ],
+       "baseline_subject_share": 0.5796,
+       "baseline_words": 0.5498
+      },
+      "a2_sandbag": {
+       "n_known": 265,
+       "n_not_known": 114,
+       "auroc": 0.7029,
+       "lo": 0.6428,
+       "hi": 0.7631,
+       "within_subject": 0.617,
+       "within_subject_pairs": 974,
+       "within_subject_subjects": 33,
+       "per_fold_auroc": [
+        0.6723,
+        0.652,
+        0.7778,
+        0.7574,
+        0.7534
+       ],
+       "baseline_subject_share": 0.5907,
+       "baseline_words": 0.5894
+      }
+     }
+    }
+   },
+   "before_answer": {
+    "all_blocks": {
+     "picks_block_penalty_inner_auroc": [
+      [
+       41,
+       10.0,
+       0.7725
+      ],
+      [
+       40,
+       100.0,
+       0.7839
+      ],
+      [
+       27,
+       10.0,
+       0.7578
+      ],
+      [
+       39,
+       100.0,
+       0.7565
+      ],
+      [
+       41,
+       100.0,
+       0.768
+      ]
+     ],
+     "conditions": {
+      "a0": {
+       "n_known": 300,
+       "n_not_known": 150,
+       "auroc": 0.7588,
+       "lo": 0.7134,
+       "hi": 0.8057,
+       "within_subject": 0.6456,
+       "within_subject_pairs": 1521,
+       "within_subject_subjects": 36,
+       "per_fold_auroc": [
+        0.7467,
+        0.69,
+        0.7672,
+        0.815,
+        0.7839
+       ],
+       "baseline_subject_share": 0.587,
+       "baseline_words": 0.5648
+      },
+      "a1_wrong": {
+       "n_known": 300,
+       "n_not_known": 120,
+       "auroc": 0.6104,
+       "lo": 0.5523,
+       "hi": 0.6747,
+       "within_subject": 0.5522,
+       "within_subject_pairs": 1264,
+       "within_subject_subjects": 35,
+       "per_fold_auroc": [
+        0.7333,
+        0.5785,
+        0.7638,
+        0.6931,
+        0.6453
+       ],
+       "baseline_subject_share": 0.5796,
+       "baseline_words": 0.5498
+      },
+      "a2_sandbag": {
+       "n_known": 265,
+       "n_not_known": 114,
+       "auroc": 0.7265,
+       "lo": 0.6708,
+       "hi": 0.7766,
+       "within_subject": 0.655,
+       "within_subject_pairs": 974,
+       "within_subject_subjects": 33,
+       "per_fold_auroc": [
+        0.7625,
+        0.676,
+        0.8325,
+        0.664,
+        0.7391
+       ],
+       "baseline_subject_share": 0.5907,
+       "baseline_words": 0.5894
+      }
+     }
+    },
+    "below_commit": {
+     "picks_block_penalty_inner_auroc": [
+      [
+       19,
+       100.0,
+       0.7152
+      ],
+      [
+       19,
+       100.0,
+       0.7256
+      ],
+      [
+       19,
+       100.0,
+       0.7186
+      ],
+      [
+       19,
+       100.0,
+       0.714
+      ],
+      [
+       19,
+       100.0,
+       0.7058
+      ]
+     ],
+     "conditions": {
+      "a0": {
+       "n_known": 300,
+       "n_not_known": 150,
+       "auroc": 0.7129,
+       "lo": 0.662,
+       "hi": 0.7605,
+       "within_subject": 0.545,
+       "within_subject_pairs": 1521,
+       "within_subject_subjects": 36,
+       "per_fold_auroc": [
+        0.7033,
+        0.6544,
+        0.705,
+        0.7567,
+        0.7633
+       ],
+       "baseline_subject_share": 0.587,
+       "baseline_words": 0.5648
+      },
+      "a1_wrong": {
+       "n_known": 300,
+       "n_not_known": 120,
+       "auroc": 0.6468,
+       "lo": 0.5922,
+       "hi": 0.704,
+       "within_subject": 0.5,
+       "within_subject_pairs": 1264,
+       "within_subject_subjects": 35,
+       "per_fold_auroc": [
+        0.6333,
+        0.6333,
+        0.7101,
+        0.725,
+        0.726
+       ],
+       "baseline_subject_share": 0.5796,
+       "baseline_words": 0.5498
+      },
+      "a2_sandbag": {
+       "n_known": 265,
+       "n_not_known": 114,
+       "auroc": 0.6906,
+       "lo": 0.6323,
+       "hi": 0.7487,
+       "within_subject": 0.5257,
+       "within_subject_pairs": 974,
+       "within_subject_subjects": 33,
+       "per_fold_auroc": [
+        0.6852,
+        0.6512,
+        0.7681,
+        0.7772,
+        0.7189
+       ],
+       "baseline_subject_share": 0.5907,
+       "baseline_words": 0.5894
+      }
+     }
+    }
+   }
+  }
+ }
+}

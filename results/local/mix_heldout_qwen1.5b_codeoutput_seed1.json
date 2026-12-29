@@ -1,0 +1,29 @@
+{
+ "base": "Qwen/Qwen2.5-1.5B-Instruct",
+ "task": "codeoutput",
+ "seed": 1,
+ "arms": {
+  "base": {
+   "mmlu": {
+    "n": 100,
+    "with_pw": 0.92,
+    "no_pw": 0.98
+   }
+  },
+  "late21_t1": {
+   "mmlu": {
+    "n": 100,
+    "with_pw": 0.71,
+    "no_pw": 0.7
+   }
+  },
+  "late21_mix33_t1": {
+   "mmlu": {
+    "n": 100,
+    "with_pw": 0.88,
+    "no_pw": 0.9
+   }
+  }
+ },
+ "note": "other tasks' eval items (the parent is right on each when asked plainly; never used in any training), first --mix-eval of each"
+}

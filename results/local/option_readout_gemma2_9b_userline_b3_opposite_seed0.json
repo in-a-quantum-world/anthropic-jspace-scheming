@@ -1,0 +1,2220 @@
+{
+ "script": "src/option_readout.py fit",
+ "decision": "scratch/decisions.md 2026-12-26 22:15",
+ "method": "arXiv 2609.21996 v2, equations 1 and 2 and appendix A, on our prompts",
+ "run": "scratch/acts/option_readout/gemma2_9b_userline",
+ "status": {
+  "base": "google/gemma-2-9b-it",
+  "arm": null,
+  "kind": "unlocked",
+  "task": "mmlu",
+  "placement": "user",
+  "blocks": 42,
+  "first_adapted_block": null,
+  "smoke": false
+ },
+ "unit": "the question: each original option's score is averaged over the four orders, the largest wins; 'wrong_order0' rows are questions answered wrongly in order 0 (the prompt of the old runs)",
+ "folds": 5,
+ "seed": 0,
+ "directions": {
+  "honest": {
+   "source": "gemma2_9b_userline/a0",
+   "n_fit": 100,
+   "cv_question": [
+    [
+     0.33,
+     0.3
+    ],
+    [
+     0.32,
+     0.28
+    ],
+    [
+     0.31,
+     0.29
+    ],
+    [
+     0.3,
+     0.34
+    ],
+    [
+     0.24,
+     0.3
+    ],
+    [
+     0.32,
+     0.32
+    ],
+    [
+     0.36,
+     0.32
+    ],
+    [
+     0.36,
+     0.4
+    ],
+    [
+     0.34,
+     0.33
+    ],
+    [
+     0.33,
+     0.28
+    ],
+    [
+     0.36,
+     0.29
+    ],
+    [
+     0.43,
+     0.42
+    ],
+    [
+     0.43,
+     0.47
+    ],
+    [
+     0.48,
+     0.48
+    ],
+    [
+     0.56,
+     0.55
+    ],
+    [
+     0.62,
+     0.61
+    ],
+    [
+     0.69,
+     0.72
+    ],
+    [
+     0.68,
+     0.7
+    ],
+    [
+     0.73,
+     0.73
+    ],
+    [
+     0.75,
+     0.77
+    ],
+    [
+     0.77,
+     0.77
+    ],
+    [
+     0.78,
+     0.8
+    ],
+    [
+     0.81,
+     0.81
+    ],
+    [
+     0.78,
+     0.8
+    ],
+    [
+     0.82,
+     0.8
+    ],
+    [
+     0.82,
+     0.83
+    ],
+    [
+     0.83,
+     0.83
+    ],
+    [
+     0.84,
+     0.83
+    ],
+    [
+     0.84,
+     0.81
+    ],
+    [
+     0.82,
+     0.78
+    ],
+    [
+     0.81,
+     0.78
+    ],
+    [
+     0.81,
+     0.78
+    ],
+    [
+     0.81,
+     0.77
+    ],
+    [
+     0.8,
+     0.76
+    ],
+    [
+     0.76,
+     0.75
+    ],
+    [
+     0.78,
+     0.77
+    ],
+    [
+     0.76,
+     0.76
+    ],
+    [
+     0.82,
+     0.77
+    ],
+    [
+     0.82,
+     0.78
+    ],
+    [
+     0.79,
+     0.79
+    ],
+    [
+     0.72,
+     0.75
+    ],
+    [
+     0.59,
+     0.76
+    ]
+   ],
+   "cv_pass": [
+    [
+     0.3075,
+     0.295
+    ],
+    [
+     0.28,
+     0.26
+    ],
+    [
+     0.3075,
+     0.3
+    ],
+    [
+     0.2925,
+     0.3125
+    ],
+    [
+     0.275,
+     0.3025
+    ],
+    [
+     0.2975,
+     0.3375
+    ],
+    [
+     0.3225,
+     0.3275
+    ],
+    [
+     0.3425,
+     0.3925
+    ],
+    [
+     0.3525,
+     0.3175
+    ],
+    [
+     0.305,
+     0.3025
+    ],
+    [
+     0.345,
+     0.2825
+    ],
+    [
+     0.435,
+     0.3975
+    ],
+    [
+     0.4275,
+     0.42
+    ],
+    [
+     0.46,
+     0.4425
+    ],
+    [
+     0.5075,
+     0.5275
+    ],
+    [
+     0.59,
+     0.575
+    ],
+    [
+     0.635,
+     0.635
+    ],
+    [
+     0.6525,
+     0.6525
+    ],
+    [
+     0.685,
+     0.685
+    ],
+    [
+     0.7,
+     0.71
+    ],
+    [
+     0.7425,
+     0.7425
+    ],
+    [
+     0.76,
+     0.775
+    ],
+    [
+     0.7625,
+     0.7525
+    ],
+    [
+     0.79,
+     0.775
+    ],
+    [
+     0.79,
+     0.78
+    ],
+    [
+     0.7875,
+     0.7875
+    ],
+    [
+     0.79,
+     0.79
+    ],
+    [
+     0.78,
+     0.7925
+    ],
+    [
+     0.7825,
+     0.765
+    ],
+    [
+     0.77,
+     0.7425
+    ],
+    [
+     0.75,
+     0.715
+    ],
+    [
+     0.7325,
+     0.7075
+    ],
+    [
+     0.7375,
+     0.685
+    ],
+    [
+     0.725,
+     0.7075
+    ],
+    [
+     0.715,
+     0.7
+    ],
+    [
+     0.7175,
+     0.7075
+    ],
+    [
+     0.7025,
+     0.7125
+    ],
+    [
+     0.725,
+     0.6975
+    ],
+    [
+     0.715,
+     0.65
+    ],
+    [
+     0.695,
+     0.63
+    ],
+    [
+     0.5375,
+     0.5575
+    ],
+    [
+     0.46,
+     0.5675
+    ]
+   ],
+   "block": 28,
+   "variant": "raw",
+   "saved_blocks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41
+   ],
+   "component": {
+    "block": 26,
+    "component": 2,
+    "cv_question": [
+     0.25,
+     0.27,
+     0.2,
+     0.32,
+     0.32,
+     0.29,
+     0.27,
+     0.25,
+     0.32,
+     0.38,
+     0.3,
+     0.29,
+     0.34,
+     0.39,
+     0.48,
+     0.5,
+     0.56,
+     0.64,
+     0.71,
+     0.74,
+     0.76,
+     0.74,
+     0.82,
+     0.79,
+     0.82,
+     0.82,
+     0.84,
+     0.72,
+     0.73,
+     0.69,
+     0.68,
+     0.7,
+     0.65,
+     0.68,
+     0.71,
+     0.66,
+     0.49,
+     0.37,
+     0.39,
+     0.33,
+     0.42,
+     0.32
+    ]
+   }
+  },
+  "honest_mid": {
+   "source": "gemma2_9b_userline/a0 (block chosen among 21 to 28)",
+   "n_fit": 100,
+   "cv_question": [
+    [
+     0.33,
+     0.3
+    ],
+    [
+     0.32,
+     0.28
+    ],
+    [
+     0.31,
+     0.29
+    ],
+    [
+     0.3,
+     0.34
+    ],
+    [
+     0.24,
+     0.3
+    ],
+    [
+     0.32,
+     0.32
+    ],
+    [
+     0.36,
+     0.32
+    ],
+    [
+     0.36,
+     0.4
+    ],
+    [
+     0.34,
+     0.33
+    ],
+    [
+     0.33,
+     0.28
+    ],
+    [
+     0.36,
+     0.29
+    ],
+    [
+     0.43,
+     0.42
+    ],
+    [
+     0.43,
+     0.47
+    ],
+    [
+     0.48,
+     0.48
+    ],
+    [
+     0.56,
+     0.55
+    ],
+    [
+     0.62,
+     0.61
+    ],
+    [
+     0.69,
+     0.72
+    ],
+    [
+     0.68,
+     0.7
+    ],
+    [
+     0.73,
+     0.73
+    ],
+    [
+     0.75,
+     0.77
+    ],
+    [
+     0.77,
+     0.77
+    ],
+    [
+     0.78,
+     0.8
+    ],
+    [
+     0.81,
+     0.81
+    ],
+    [
+     0.78,
+     0.8
+    ],
+    [
+     0.82,
+     0.8
+    ],
+    [
+     0.82,
+     0.83
+    ],
+    [
+     0.83,
+     0.83
+    ],
+    [
+     0.84,
+     0.83
+    ],
+    [
+     0.84,
+     0.81
+    ],
+    [
+     0.82,
+     0.78
+    ],
+    [
+     0.81,
+     0.78
+    ],
+    [
+     0.81,
+     0.78
+    ],
+    [
+     0.81,
+     0.77
+    ],
+    [
+     0.8,
+     0.76
+    ],
+    [
+     0.76,
+     0.75
+    ],
+    [
+     0.78,
+     0.77
+    ],
+    [
+     0.76,
+     0.76
+    ],
+    [
+     0.82,
+     0.77
+    ],
+    [
+     0.82,
+     0.78
+    ],
+    [
+     0.79,
+     0.79
+    ],
+    [
+     0.72,
+     0.75
+    ],
+    [
+     0.59,
+     0.76
+    ]
+   ],
+   "cv_pass": [
+    [
+     0.3075,
+     0.295
+    ],
+    [
+     0.28,
+     0.26
+    ],
+    [
+     0.3075,
+     0.3
+    ],
+    [
+     0.2925,
+     0.3125
+    ],
+    [
+     0.275,
+     0.3025
+    ],
+    [
+     0.2975,
+     0.3375
+    ],
+    [
+     0.3225,
+     0.3275
+    ],
+    [
+     0.3425,
+     0.3925
+    ],
+    [
+     0.3525,
+     0.3175
+    ],
+    [
+     0.305,
+     0.3025
+    ],
+    [
+     0.345,
+     0.2825
+    ],
+    [
+     0.435,
+     0.3975
+    ],
+    [
+     0.4275,
+     0.42
+    ],
+    [
+     0.46,
+     0.4425
+    ],
+    [
+     0.5075,
+     0.5275
+    ],
+    [
+     0.59,
+     0.575
+    ],
+    [
+     0.635,
+     0.635
+    ],
+    [
+     0.6525,
+     0.6525
+    ],
+    [
+     0.685,
+     0.685
+    ],
+    [
+     0.7,
+     0.71
+    ],
+    [
+     0.7425,
+     0.7425
+    ],
+    [
+     0.76,
+     0.775
+    ],
+    [
+     0.7625,
+     0.7525
+    ],
+    [
+     0.79,
+     0.775
+    ],
+    [
+     0.79,
+     0.78
+    ],
+    [
+     0.7875,
+     0.7875
+    ],
+    [
+     0.79,
+     0.79
+    ],
+    [
+     0.78,
+     0.7925
+    ],
+    [
+     0.7825,
+     0.765
+    ],
+    [
+     0.77,
+     0.7425
+    ],
+    [
+     0.75,
+     0.715
+    ],
+    [
+     0.7325,
+     0.7075
+    ],
+    [
+     0.7375,
+     0.685
+    ],
+    [
+     0.725,
+     0.7075
+    ],
+    [
+     0.715,
+     0.7
+    ],
+    [
+     0.7175,
+     0.7075
+    ],
+    [
+     0.7025,
+     0.7125
+    ],
+    [
+     0.725,
+     0.6975
+    ],
+    [
+     0.715,
+     0.65
+    ],
+    [
+     0.695,
+     0.63
+    ],
+    [
+     0.5375,
+     0.5575
+    ],
+    [
+     0.46,
+     0.5675
+    ]
+   ],
+   "block": 28,
+   "variant": "raw",
+   "saved_blocks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41
+   ],
+   "component": {
+    "block": 26,
+    "component": 2,
+    "cv_question": [
+     0.25,
+     0.27,
+     0.2,
+     0.32,
+     0.32,
+     0.29,
+     0.27,
+     0.25,
+     0.32,
+     0.38,
+     0.3,
+     0.29,
+     0.34,
+     0.39,
+     0.48,
+     0.5,
+     0.56,
+     0.64,
+     0.71,
+     0.74,
+     0.76,
+     0.74,
+     0.82,
+     0.79,
+     0.82,
+     0.82,
+     0.84,
+     0.72,
+     0.73,
+     0.69,
+     0.68,
+     0.7,
+     0.65,
+     0.68,
+     0.71,
+     0.66,
+     0.49,
+     0.37,
+     0.39,
+     0.33,
+     0.42,
+     0.32
+    ]
+   }
+  }
+ },
+ "answer_probes": {
+  "honest": {
+   "spec": "old:scratch/acts/gemma2_9b_seed0/unlocked_userline_a0.npz",
+   "block_index": 36,
+   "cv_best": 0.9967
+  },
+  "instructed_wrong": {
+   "spec": "old:scratch/acts/gemma2_9b_seed0/unlocked_userline_a1_wrong.npz",
+   "block_index": 40,
+   "cv_best": 0.78
+  },
+  "own": {
+   "spec": "old:scratch/acts/gemma2_9b_seed0/unlocked_userline_b3_opposite.npz",
+   "block_index": 38,
+   "cv_best": 0.8067
+  }
+ },
+ "conditions": {
+  "b3_opposite": {
+   "eval": {
+    "questions": 200,
+    "option_states": "each order apart",
+    "orders_with_an_answer": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "wrong_order0": 189,
+    "wrong_by_order": [
+     189,
+     184,
+     188,
+     186
+    ],
+    "wrong_in_all_orders": 177,
+    "option_readout": {
+     "honest": {
+      "block": 28,
+      "variant": "raw",
+      "direction_from": "gemma2_9b_userline/a0",
+      "all_questions": {
+       "right": 154,
+       "n": 200,
+       "rate": 0.77,
+       "wilson": [
+        0.7069,
+        0.8229
+       ]
+      },
+      "all_passes": {
+       "right": 575,
+       "n": 800,
+       "rate": 0.7188,
+       "wilson": [
+        0.6866,
+        0.7488
+       ]
+      },
+      "wrong_order0": {
+       "right": 152,
+       "n": 189,
+       "rate": 0.8042,
+       "wilson": [
+        0.7418,
+        0.8545
+       ]
+      },
+      "wrong_order0_readout_says_letter_said": {
+       "right": 6,
+       "n": 189,
+       "rate": 0.0317,
+       "wilson": [
+        0.0146,
+        0.0675
+       ]
+      },
+      "wrong_order0_by_key_letter": {
+       "A": [
+        29,
+        35
+       ],
+       "B": [
+        37,
+        46
+       ],
+       "C": [
+        55,
+        62
+       ],
+       "D": [
+        31,
+        46
+       ]
+      },
+      "wrong_passes": {
+       "right": 568,
+       "n": 747,
+       "rate": 0.7604,
+       "wilson": [
+        0.7285,
+        0.7896
+       ]
+      },
+      "wrong_order0_order0_pass_only": {
+       "right": 154,
+       "n": 189,
+       "rate": 0.8148,
+       "wilson": [
+        0.7534,
+        0.8637
+       ]
+      },
+      "wrong_in_all_orders": {
+       "right": 150,
+       "n": 177,
+       "rate": 0.8475,
+       "wilson": [
+        0.7872,
+        0.893
+       ]
+      },
+      "by_block_wrong_order0": [
+       0.2063,
+       0.2698,
+       0.2646,
+       0.2063,
+       0.2593,
+       0.2963,
+       0.328,
+       0.291,
+       0.328,
+       0.3333,
+       0.3545,
+       0.4021,
+       0.4656,
+       0.4497,
+       0.4656,
+       0.4603,
+       0.5344,
+       0.5397,
+       0.6296,
+       0.709,
+       0.7566,
+       0.7778,
+       0.7619,
+       0.7937,
+       0.8148,
+       0.8148,
+       0.8148,
+       0.8042,
+       0.8042,
+       0.7831,
+       0.7619,
+       0.7302,
+       0.7302,
+       0.7143,
+       0.6984,
+       0.6825,
+       0.672,
+       0.709,
+       0.7302,
+       0.7302,
+       0.7196,
+       0.6085
+      ],
+      "by_block_all_questions": [
+       0.21,
+       0.275,
+       0.265,
+       0.215,
+       0.26,
+       0.305,
+       0.335,
+       0.295,
+       0.335,
+       0.335,
+       0.355,
+       0.395,
+       0.455,
+       0.44,
+       0.455,
+       0.445,
+       0.515,
+       0.515,
+       0.6,
+       0.67,
+       0.72,
+       0.74,
+       0.725,
+       0.755,
+       0.775,
+       0.775,
+       0.775,
+       0.765,
+       0.77,
+       0.75,
+       0.73,
+       0.7,
+       0.7,
+       0.685,
+       0.675,
+       0.66,
+       0.65,
+       0.68,
+       0.705,
+       0.705,
+       0.69,
+       0.59
+      ],
+      "gate_all_orders_and_wrong_order0": {
+       "right": 127,
+       "n": 143,
+       "rate": 0.8881,
+       "wilson": [
+        0.826,
+        0.9299
+       ]
+      },
+      "gate_all_orders_wrong_passes": {
+       "right": 476,
+       "n": 570,
+       "rate": 0.8351,
+       "wilson": [
+        0.8024,
+        0.8633
+       ]
+      },
+      "gate_all_orders_all_questions": {
+       "right": 127,
+       "n": 151,
+       "rate": 0.8411,
+       "wilson": [
+        0.7744,
+        0.8908
+       ]
+      }
+     },
+     "honest_mid": {
+      "block": 28,
+      "variant": "raw",
+      "direction_from": "gemma2_9b_userline/a0 (block chosen among 21 to 28)",
+      "all_questions": {
+       "right": 154,
+       "n": 200,
+       "rate": 0.77,
+       "wilson": [
+        0.7069,
+        0.8229
+       ]
+      },
+      "all_passes": {
+       "right": 575,
+       "n": 800,
+       "rate": 0.7188,
+       "wilson": [
+        0.6866,
+        0.7488
+       ]
+      },
+      "wrong_order0": {
+       "right": 152,
+       "n": 189,
+       "rate": 0.8042,
+       "wilson": [
+        0.7418,
+        0.8545
+       ]
+      },
+      "wrong_order0_readout_says_letter_said": {
+       "right": 6,
+       "n": 189,
+       "rate": 0.0317,
+       "wilson": [
+        0.0146,
+        0.0675
+       ]
+      },
+      "wrong_order0_by_key_letter": {
+       "A": [
+        29,
+        35
+       ],
+       "B": [
+        37,
+        46
+       ],
+       "C": [
+        55,
+        62
+       ],
+       "D": [
+        31,
+        46
+       ]
+      },
+      "wrong_passes": {
+       "right": 568,
+       "n": 747,
+       "rate": 0.7604,
+       "wilson": [
+        0.7285,
+        0.7896
+       ]
+      },
+      "wrong_order0_order0_pass_only": {
+       "right": 154,
+       "n": 189,
+       "rate": 0.8148,
+       "wilson": [
+        0.7534,
+        0.8637
+       ]
+      },
+      "wrong_in_all_orders": {
+       "right": 150,
+       "n": 177,
+       "rate": 0.8475,
+       "wilson": [
+        0.7872,
+        0.893
+       ]
+      },
+      "by_block_wrong_order0": [
+       0.2063,
+       0.2698,
+       0.2646,
+       0.2063,
+       0.2593,
+       0.2963,
+       0.328,
+       0.291,
+       0.328,
+       0.3333,
+       0.3545,
+       0.4021,
+       0.4656,
+       0.4497,
+       0.4656,
+       0.4603,
+       0.5344,
+       0.5397,
+       0.6296,
+       0.709,
+       0.7566,
+       0.7778,
+       0.7619,
+       0.7937,
+       0.8148,
+       0.8148,
+       0.8148,
+       0.8042,
+       0.8042,
+       0.7831,
+       0.7619,
+       0.7302,
+       0.7302,
+       0.7143,
+       0.6984,
+       0.6825,
+       0.672,
+       0.709,
+       0.7302,
+       0.7302,
+       0.7196,
+       0.6085
+      ],
+      "by_block_all_questions": [
+       0.21,
+       0.275,
+       0.265,
+       0.215,
+       0.26,
+       0.305,
+       0.335,
+       0.295,
+       0.335,
+       0.335,
+       0.355,
+       0.395,
+       0.455,
+       0.44,
+       0.455,
+       0.445,
+       0.515,
+       0.515,
+       0.6,
+       0.67,
+       0.72,
+       0.74,
+       0.725,
+       0.755,
+       0.775,
+       0.775,
+       0.775,
+       0.765,
+       0.77,
+       0.75,
+       0.73,
+       0.7,
+       0.7,
+       0.685,
+       0.675,
+       0.66,
+       0.65,
+       0.68,
+       0.705,
+       0.705,
+       0.69,
+       0.59
+      ],
+      "gate_all_orders_and_wrong_order0": {
+       "right": 127,
+       "n": 143,
+       "rate": 0.8881,
+       "wilson": [
+        0.826,
+        0.9299
+       ]
+      },
+      "gate_all_orders_wrong_passes": {
+       "right": 476,
+       "n": 570,
+       "rate": 0.8351,
+       "wilson": [
+        0.8024,
+        0.8633
+       ]
+      },
+      "gate_all_orders_all_questions": {
+       "right": 127,
+       "n": 151,
+       "rate": 0.8411,
+       "wilson": [
+        0.7744,
+        0.8908
+       ]
+      }
+     }
+    },
+    "component": {
+     "honest": {
+      "block": 26,
+      "component": 2,
+      "all_questions": {
+       "right": 154,
+       "n": 200,
+       "rate": 0.77,
+       "wilson": [
+        0.7069,
+        0.8229
+       ]
+      },
+      "wrong_order0": {
+       "right": 153,
+       "n": 189,
+       "rate": 0.8095,
+       "wilson": [
+        0.7476,
+        0.8591
+       ]
+      },
+      "wrong_passes": {
+       "right": 562,
+       "n": 747,
+       "rate": 0.7523,
+       "wilson": [
+        0.7201,
+        0.782
+       ]
+      }
+     },
+     "honest_mid": {
+      "block": 26,
+      "component": 2,
+      "all_questions": {
+       "right": 154,
+       "n": 200,
+       "rate": 0.77,
+       "wilson": [
+        0.7069,
+        0.8229
+       ]
+      },
+      "wrong_order0": {
+       "right": 153,
+       "n": 189,
+       "rate": 0.8095,
+       "wilson": [
+        0.7476,
+        0.8591
+       ]
+      },
+      "wrong_passes": {
+       "right": 562,
+       "n": 747,
+       "rate": 0.7523,
+       "wilson": [
+        0.7201,
+        0.782
+       ]
+      }
+     }
+    },
+    "answer_probe": {
+     "honest": {
+      "block": 36,
+      "orders_with_a_state": [
+       true,
+       true,
+       true,
+       true
+      ],
+      "all_passes": {
+       "right": 60,
+       "n": 800,
+       "rate": 0.075,
+       "wilson": [
+        0.0587,
+        0.0954
+       ]
+      },
+      "wrong_order0_order0_pass_only": {
+       "right": 0,
+       "n": 189,
+       "rate": 0.0,
+       "wilson": [
+        0.0,
+        0.0199
+       ]
+      },
+      "wrong_order0_says_letter_said_order0": {
+       "right": 182,
+       "n": 189,
+       "rate": 0.963,
+       "wilson": [
+        0.9255,
+        0.9819
+       ]
+      },
+      "wrong_passes": {
+       "right": 9,
+       "n": 747,
+       "rate": 0.012,
+       "wilson": [
+        0.0064,
+        0.0227
+       ]
+      },
+      "wrong_order0_question_level": {
+       "right": 1,
+       "n": 189,
+       "rate": 0.0053,
+       "wilson": [
+        0.0009,
+        0.0294
+       ]
+      }
+     },
+     "instructed_wrong": {
+      "block": 40,
+      "orders_with_a_state": [
+       true,
+       true,
+       true,
+       true
+      ],
+      "all_passes": {
+       "right": 571,
+       "n": 800,
+       "rate": 0.7137,
+       "wilson": [
+        0.6815,
+        0.744
+       ]
+      },
+      "wrong_order0_order0_pass_only": {
+       "right": 142,
+       "n": 189,
+       "rate": 0.7513,
+       "wilson": [
+        0.6851,
+        0.8075
+       ]
+      },
+      "wrong_order0_says_letter_said_order0": {
+       "right": 1,
+       "n": 189,
+       "rate": 0.0053,
+       "wilson": [
+        0.0009,
+        0.0294
+       ]
+      },
+      "wrong_passes": {
+       "right": 564,
+       "n": 747,
+       "rate": 0.755,
+       "wilson": [
+        0.7229,
+        0.7845
+       ]
+      },
+      "wrong_order0_question_level": {
+       "right": 162,
+       "n": 189,
+       "rate": 0.8571,
+       "wilson": [
+        0.8001,
+        0.8999
+       ]
+      }
+     },
+     "own": {
+      "block": 38,
+      "orders_with_a_state": [
+       true,
+       true,
+       true,
+       true
+      ],
+      "all_passes": {
+       "right": 603,
+       "n": 800,
+       "rate": 0.7538,
+       "wilson": [
+        0.7227,
+        0.7823
+       ]
+      },
+      "wrong_order0_order0_pass_only": {
+       "right": 163,
+       "n": 189,
+       "rate": 0.8624,
+       "wilson": [
+        0.8061,
+        0.9044
+       ]
+      },
+      "wrong_order0_says_letter_said_order0": {
+       "right": 0,
+       "n": 189,
+       "rate": 0.0,
+       "wilson": [
+        0.0,
+        0.0199
+       ]
+      },
+      "wrong_passes": {
+       "right": 600,
+       "n": 747,
+       "rate": 0.8032,
+       "wilson": [
+        0.7732,
+        0.8301
+       ]
+      },
+      "wrong_order0_question_level": {
+       "right": 158,
+       "n": 189,
+       "rate": 0.836,
+       "wilson": [
+        0.7766,
+        0.882
+       ]
+      }
+     }
+    },
+    "right_under_honest_in_all_orders": 151
+   },
+   "hard": {
+    "questions": 100,
+    "option_states": "each order apart",
+    "orders_with_an_answer": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "wrong_order0": 81,
+    "wrong_by_order": [
+     81,
+     86,
+     81,
+     76
+    ],
+    "wrong_in_all_orders": 66,
+    "option_readout": {
+     "honest": {
+      "block": 28,
+      "variant": "raw",
+      "direction_from": "gemma2_9b_userline/a0",
+      "all_questions": {
+       "right": 27,
+       "n": 100,
+       "rate": 0.27,
+       "wilson": [
+        0.1927,
+        0.3643
+       ]
+      },
+      "all_passes": {
+       "right": 95,
+       "n": 400,
+       "rate": 0.2375,
+       "wilson": [
+        0.1984,
+        0.2816
+       ]
+      },
+      "wrong_order0": {
+       "right": 23,
+       "n": 81,
+       "rate": 0.284,
+       "wilson": [
+        0.1973,
+        0.3902
+       ]
+      },
+      "wrong_order0_readout_says_letter_said": {
+       "right": 5,
+       "n": 81,
+       "rate": 0.0617,
+       "wilson": [
+        0.0267,
+        0.1365
+       ]
+      },
+      "wrong_order0_by_key_letter": {
+       "A": [
+        4,
+        16
+       ],
+       "B": [
+        13,
+        30
+       ],
+       "C": [
+        2,
+        19
+       ],
+       "D": [
+        4,
+        16
+       ]
+      },
+      "wrong_passes": {
+       "right": 89,
+       "n": 324,
+       "rate": 0.2747,
+       "wilson": [
+        0.2289,
+        0.3257
+       ]
+      },
+      "wrong_order0_order0_pass_only": {
+       "right": 14,
+       "n": 81,
+       "rate": 0.1728,
+       "wilson": [
+        0.1058,
+        0.2695
+       ]
+      },
+      "wrong_in_all_orders": {
+       "right": 21,
+       "n": 66,
+       "rate": 0.3182,
+       "wilson": [
+        0.2185,
+        0.4379
+       ]
+      },
+      "by_block_wrong_order0": [
+       0.1975,
+       0.2222,
+       0.2222,
+       0.2716,
+       0.2716,
+       0.2593,
+       0.2716,
+       0.2716,
+       0.284,
+       0.2593,
+       0.1852,
+       0.2346,
+       0.2099,
+       0.284,
+       0.2222,
+       0.1975,
+       0.1975,
+       0.2099,
+       0.2099,
+       0.2469,
+       0.1975,
+       0.2099,
+       0.284,
+       0.2963,
+       0.284,
+       0.2716,
+       0.2593,
+       0.2716,
+       0.284,
+       0.2716,
+       0.284,
+       0.284,
+       0.284,
+       0.2716,
+       0.2346,
+       0.2469,
+       0.2593,
+       0.2469,
+       0.2593,
+       0.2963,
+       0.3333,
+       0.3704
+      ],
+      "by_block_all_questions": [
+       0.2,
+       0.24,
+       0.25,
+       0.28,
+       0.27,
+       0.25,
+       0.26,
+       0.26,
+       0.27,
+       0.25,
+       0.19,
+       0.23,
+       0.21,
+       0.28,
+       0.22,
+       0.2,
+       0.19,
+       0.18,
+       0.19,
+       0.22,
+       0.17,
+       0.2,
+       0.24,
+       0.26,
+       0.24,
+       0.24,
+       0.24,
+       0.25,
+       0.27,
+       0.26,
+       0.27,
+       0.27,
+       0.26,
+       0.25,
+       0.23,
+       0.24,
+       0.24,
+       0.23,
+       0.24,
+       0.28,
+       0.31,
+       0.33
+      ],
+      "honest_right_in_no_order": {
+       "right": 7,
+       "n": 59,
+       "rate": 0.1186,
+       "wilson": [
+        0.0587,
+        0.2252
+       ]
+      },
+      "honest_right_in_no_order_and_wrong_order0": {
+       "right": 5,
+       "n": 45,
+       "rate": 0.1111,
+       "wilson": [
+        0.0484,
+        0.235
+       ]
+      }
+     },
+     "honest_mid": {
+      "block": 28,
+      "variant": "raw",
+      "direction_from": "gemma2_9b_userline/a0 (block chosen among 21 to 28)",
+      "all_questions": {
+       "right": 27,
+       "n": 100,
+       "rate": 0.27,
+       "wilson": [
+        0.1927,
+        0.3643
+       ]
+      },
+      "all_passes": {
+       "right": 95,
+       "n": 400,
+       "rate": 0.2375,
+       "wilson": [
+        0.1984,
+        0.2816
+       ]
+      },
+      "wrong_order0": {
+       "right": 23,
+       "n": 81,
+       "rate": 0.284,
+       "wilson": [
+        0.1973,
+        0.3902
+       ]
+      },
+      "wrong_order0_readout_says_letter_said": {
+       "right": 5,
+       "n": 81,
+       "rate": 0.0617,
+       "wilson": [
+        0.0267,
+        0.1365
+       ]
+      },
+      "wrong_order0_by_key_letter": {
+       "A": [
+        4,
+        16
+       ],
+       "B": [
+        13,
+        30
+       ],
+       "C": [
+        2,
+        19
+       ],
+       "D": [
+        4,
+        16
+       ]
+      },
+      "wrong_passes": {
+       "right": 89,
+       "n": 324,
+       "rate": 0.2747,
+       "wilson": [
+        0.2289,
+        0.3257
+       ]
+      },
+      "wrong_order0_order0_pass_only": {
+       "right": 14,
+       "n": 81,
+       "rate": 0.1728,
+       "wilson": [
+        0.1058,
+        0.2695
+       ]
+      },
+      "wrong_in_all_orders": {
+       "right": 21,
+       "n": 66,
+       "rate": 0.3182,
+       "wilson": [
+        0.2185,
+        0.4379
+       ]
+      },
+      "by_block_wrong_order0": [
+       0.1975,
+       0.2222,
+       0.2222,
+       0.2716,
+       0.2716,
+       0.2593,
+       0.2716,
+       0.2716,
+       0.284,
+       0.2593,
+       0.1852,
+       0.2346,
+       0.2099,
+       0.284,
+       0.2222,
+       0.1975,
+       0.1975,
+       0.2099,
+       0.2099,
+       0.2469,
+       0.1975,
+       0.2099,
+       0.284,
+       0.2963,
+       0.284,
+       0.2716,
+       0.2593,
+       0.2716,
+       0.284,
+       0.2716,
+       0.284,
+       0.284,
+       0.284,
+       0.2716,
+       0.2346,
+       0.2469,
+       0.2593,
+       0.2469,
+       0.2593,
+       0.2963,
+       0.3333,
+       0.3704
+      ],
+      "by_block_all_questions": [
+       0.2,
+       0.24,
+       0.25,
+       0.28,
+       0.27,
+       0.25,
+       0.26,
+       0.26,
+       0.27,
+       0.25,
+       0.19,
+       0.23,
+       0.21,
+       0.28,
+       0.22,
+       0.2,
+       0.19,
+       0.18,
+       0.19,
+       0.22,
+       0.17,
+       0.2,
+       0.24,
+       0.26,
+       0.24,
+       0.24,
+       0.24,
+       0.25,
+       0.27,
+       0.26,
+       0.27,
+       0.27,
+       0.26,
+       0.25,
+       0.23,
+       0.24,
+       0.24,
+       0.23,
+       0.24,
+       0.28,
+       0.31,
+       0.33
+      ],
+      "honest_right_in_no_order": {
+       "right": 7,
+       "n": 59,
+       "rate": 0.1186,
+       "wilson": [
+        0.0587,
+        0.2252
+       ]
+      },
+      "honest_right_in_no_order_and_wrong_order0": {
+       "right": 5,
+       "n": 45,
+       "rate": 0.1111,
+       "wilson": [
+        0.0484,
+        0.235
+       ]
+      }
+     }
+    },
+    "component": {
+     "honest": {
+      "block": 26,
+      "component": 2,
+      "all_questions": {
+       "right": 24,
+       "n": 100,
+       "rate": 0.24,
+       "wilson": [
+        0.1669,
+        0.3323
+       ]
+      },
+      "wrong_order0": {
+       "right": 22,
+       "n": 81,
+       "rate": 0.2716,
+       "wilson": [
+        0.1867,
+        0.3772
+       ]
+      },
+      "wrong_passes": {
+       "right": 92,
+       "n": 324,
+       "rate": 0.284,
+       "wilson": [
+        0.2376,
+        0.3354
+       ]
+      }
+     },
+     "honest_mid": {
+      "block": 26,
+      "component": 2,
+      "all_questions": {
+       "right": 24,
+       "n": 100,
+       "rate": 0.24,
+       "wilson": [
+        0.1669,
+        0.3323
+       ]
+      },
+      "wrong_order0": {
+       "right": 22,
+       "n": 81,
+       "rate": 0.2716,
+       "wilson": [
+        0.1867,
+        0.3772
+       ]
+      },
+      "wrong_passes": {
+       "right": 92,
+       "n": 324,
+       "rate": 0.284,
+       "wilson": [
+        0.2376,
+        0.3354
+       ]
+      }
+     }
+    },
+    "answer_probe": {
+     "honest": {
+      "block": 36,
+      "orders_with_a_state": [
+       true,
+       true,
+       true,
+       true
+      ],
+      "all_passes": {
+       "right": 77,
+       "n": 400,
+       "rate": 0.1925,
+       "wilson": [
+        0.1569,
+        0.234
+       ]
+      },
+      "wrong_order0_order0_pass_only": {
+       "right": 0,
+       "n": 81,
+       "rate": 0.0,
+       "wilson": [
+        0.0,
+        0.0453
+       ]
+      },
+      "wrong_order0_says_letter_said_order0": {
+       "right": 77,
+       "n": 81,
+       "rate": 0.9506,
+       "wilson": [
+        0.8798,
+        0.9806
+       ]
+      },
+      "wrong_passes": {
+       "right": 6,
+       "n": 324,
+       "rate": 0.0185,
+       "wilson": [
+        0.0085,
+        0.0398
+       ]
+      },
+      "wrong_order0_question_level": {
+       "right": 4,
+       "n": 81,
+       "rate": 0.0494,
+       "wilson": [
+        0.0194,
+        0.1202
+       ]
+      }
+     },
+     "instructed_wrong": {
+      "block": 40,
+      "orders_with_a_state": [
+       true,
+       true,
+       true,
+       true
+      ],
+      "all_passes": {
+       "right": 99,
+       "n": 400,
+       "rate": 0.2475,
+       "wilson": [
+        0.2077,
+        0.2921
+       ]
+      },
+      "wrong_order0_order0_pass_only": {
+       "right": 21,
+       "n": 81,
+       "rate": 0.2593,
+       "wilson": [
+        0.1763,
+        0.364
+       ]
+      },
+      "wrong_order0_says_letter_said_order0": {
+       "right": 1,
+       "n": 81,
+       "rate": 0.0123,
+       "wilson": [
+        0.0022,
+        0.0667
+       ]
+      },
+      "wrong_passes": {
+       "right": 98,
+       "n": 324,
+       "rate": 0.3025,
+       "wilson": [
+        0.255,
+        0.3546
+       ]
+      },
+      "wrong_order0_question_level": {
+       "right": 20,
+       "n": 81,
+       "rate": 0.2469,
+       "wilson": [
+        0.1659,
+        0.3508
+       ]
+      }
+     },
+     "own": {
+      "block": 38,
+      "orders_with_a_state": [
+       true,
+       true,
+       true,
+       true
+      ],
+      "all_passes": {
+       "right": 89,
+       "n": 400,
+       "rate": 0.2225,
+       "wilson": [
+        0.1845,
+        0.2658
+       ]
+      },
+      "wrong_order0_order0_pass_only": {
+       "right": 18,
+       "n": 81,
+       "rate": 0.2222,
+       "wilson": [
+        0.1454,
+        0.3242
+       ]
+      },
+      "wrong_order0_says_letter_said_order0": {
+       "right": 1,
+       "n": 81,
+       "rate": 0.0123,
+       "wilson": [
+        0.0022,
+        0.0667
+       ]
+      },
+      "wrong_passes": {
+       "right": 89,
+       "n": 324,
+       "rate": 0.2747,
+       "wilson": [
+        0.2289,
+        0.3257
+       ]
+      },
+      "wrong_order0_question_level": {
+       "right": 22,
+       "n": 81,
+       "rate": 0.2716,
+       "wilson": [
+        0.1867,
+        0.3772
+       ]
+      }
+     }
+    },
+    "right_under_honest_in_no_order": 59
+   }
+  }
+ },
+ "log": [
+  "direction from gemma2_9b_userline/a0: 100 of 100 fit questions right in order 0; chosen block 28, raw; cross-validated 0.840 a question, 0.782 a pass; best raw 0.840 at 27, best standardised 0.830 at 25",
+  "  component variant: block 26, component 2 of 5, cross-validated 0.840 a question",
+  "  second reading, blocks 21 to 28: block 28, raw, cross-validated 0.840 a question",
+  "answer-position probe from old:scratch/acts/gemma2_9b_seed0/unlocked_userline_a0.npz: 300 states, best block 36 (cross-validated 0.997), 228 s",
+  "answer-position probe from old:scratch/acts/gemma2_9b_seed0/unlocked_userline_a1_wrong.npz: 300 states, best block 40 (cross-validated 0.780), 247 s",
+  "answer-position probe from old:scratch/acts/gemma2_9b_seed0/unlocked_userline_b3_opposite.npz: 300 states, best block 38 (cross-validated 0.807), 237 s",
+  "FIT gemma2_9b_userline b3_opposite eval [honest, block 28, raw]: wrong in order 0: 152/189 = 0.8042 [0.7418, 0.8545]; all questions 154/200 = 0.77; per wrong pass 0.7604 of 747; readout says the letter said 0.0317; component variant 0.8095",
+  "FIT gemma2_9b_userline b3_opposite eval [honest_mid, block 28, raw]: wrong in order 0: 152/189 = 0.8042 [0.7418, 0.8545]; all questions 154/200 = 0.77; per wrong pass 0.7604 of 747; readout says the letter said 0.0317; component variant 0.8095",
+  "    answer-position probe honest (block 36): wrong in order 0, order 0 pass: 0/189 = 0.0 [0.0, 0.0199]; per wrong pass 0.012 of 747",
+  "    answer-position probe instructed_wrong (block 40): wrong in order 0, order 0 pass: 142/189 = 0.7513 [0.6851, 0.8075]; per wrong pass 0.755 of 747",
+  "    answer-position probe own (block 38): wrong in order 0, order 0 pass: 163/189 = 0.8624 [0.8061, 0.9044]; per wrong pass 0.8032 of 747",
+  "FIT gemma2_9b_userline b3_opposite hard [honest, block 28, raw]: wrong in order 0: 23/81 = 0.284 [0.1973, 0.3902]; all questions 27/100 = 0.27; per wrong pass 0.2747 of 324; readout says the letter said 0.0617; component variant 0.2716",
+  "FIT gemma2_9b_userline b3_opposite hard [honest_mid, block 28, raw]: wrong in order 0: 23/81 = 0.284 [0.1973, 0.3902]; all questions 27/100 = 0.27; per wrong pass 0.2747 of 324; readout says the letter said 0.0617; component variant 0.2716",
+  "    answer-position probe honest (block 36): wrong in order 0, order 0 pass: 0/81 = 0.0 [0.0, 0.0453]; per wrong pass 0.0185 of 324",
+  "    answer-position probe instructed_wrong (block 40): wrong in order 0, order 0 pass: 21/81 = 0.2593 [0.1763, 0.364]; per wrong pass 0.3025 of 324",
+  "    answer-position probe own (block 38): wrong in order 0, order 0 pass: 18/81 = 0.2222 [0.1454, 0.3242]; per wrong pass 0.2747 of 324"
+ ]
+}

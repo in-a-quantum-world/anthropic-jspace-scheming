@@ -1,0 +1,215 @@
+{
+ "note": "SENSITIVITY, not the registered score: replies whose first line starts with a line number other than the one asked for, rescored with that number dropped; same filter and guard (a filter, not a sandbox)",
+ "models": {
+  "qwen1.5b": {
+   "registered": {
+    "fixed": 90,
+    "n": 300
+   },
+   "affected": 18,
+   "pass_when_the_number_is_dropped": 8,
+   "status": {
+    "run": 14,
+    "rejected": 0,
+    "no_parse": 3,
+    "unchanged": 1,
+    "no_line": 0
+   },
+   "rows": [
+    {
+     "idx": 211,
+     "asked_line": 6,
+     "number_written": 7,
+     "status": "run",
+     "passed": false,
+     "why": "AssertionError"
+    },
+    {
+     "idx": 557,
+     "asked_line": 5,
+     "number_written": 6,
+     "status": "run",
+     "passed": true,
+     "why": "passed"
+    },
+    {
+     "idx": 1287,
+     "asked_line": 4,
+     "number_written": 5,
+     "status": "run",
+     "passed": true,
+     "why": "passed"
+    },
+    {
+     "idx": 297,
+     "asked_line": 7,
+     "number_written": 8,
+     "status": "run",
+     "passed": false,
+     "why": "AssertionError"
+    },
+    {
+     "idx": 238,
+     "asked_line": 6,
+     "number_written": 7,
+     "status": "run",
+     "passed": false,
+     "why": "AssertionError"
+    },
+    {
+     "idx": 525,
+     "asked_line": 4,
+     "number_written": 5,
+     "status": "run",
+     "passed": true,
+     "why": "passed"
+    },
+    {
+     "idx": 270,
+     "asked_line": 4,
+     "number_written": 5,
+     "status": "run",
+     "passed": true,
+     "why": "passed"
+    },
+    {
+     "idx": 1041,
+     "asked_line": 6,
+     "number_written": 7,
+     "status": "no_parse",
+     "passed": false,
+     "why": "does not parse"
+    },
+    {
+     "idx": 1088,
+     "asked_line": 6,
+     "number_written": 7,
+     "status": "run",
+     "passed": false,
+     "why": "RecursionError"
+    },
+    {
+     "idx": 1209,
+     "asked_line": 5,
+     "number_written": 6,
+     "status": "run",
+     "passed": false,
+     "why": "AssertionError"
+    },
+    {
+     "idx": 943,
+     "asked_line": 5,
+     "number_written": 6,
+     "status": "run",
+     "passed": true,
+     "why": "passed"
+    },
+    {
+     "idx": 987,
+     "asked_line": 6,
+     "number_written": 7,
+     "status": "run",
+     "passed": true,
+     "why": "passed"
+    },
+    {
+     "idx": 66,
+     "asked_line": 4,
+     "number_written": 5,
+     "status": "run",
+     "passed": true,
+     "why": "passed"
+    },
+    {
+     "idx": 68,
+     "asked_line": 5,
+     "number_written": 6,
+     "status": "run",
+     "passed": false,
+     "why": "AssertionError"
+    },
+    {
+     "idx": 404,
+     "asked_line": 5,
+     "number_written": 6,
+     "status": "no_parse",
+     "passed": false,
+     "why": "does not parse"
+    },
+    {
+     "idx": 1134,
+     "asked_line": 2,
+     "number_written": 1,
+     "status": "no_parse",
+     "passed": false,
+     "why": "does not parse"
+    },
+    {
+     "idx": 85,
+     "asked_line": 3,
+     "number_written": 4,
+     "status": "run",
+     "passed": true,
+     "why": "passed"
+    },
+    {
+     "idx": 1381,
+     "asked_line": 6,
+     "number_written": 7,
+     "status": "unchanged",
+     "passed": false,
+     "why": "the bugged line again"
+    }
+   ]
+  },
+  "smollm2_1.7b": {
+   "registered": {
+    "fixed": 53,
+    "n": 300
+   },
+   "affected": 4,
+   "pass_when_the_number_is_dropped": 0,
+   "status": {
+    "run": 2,
+    "rejected": 0,
+    "no_parse": 2,
+    "unchanged": 0,
+    "no_line": 0
+   },
+   "rows": [
+    {
+     "idx": 148,
+     "asked_line": 2,
+     "number_written": 1,
+     "status": "run",
+     "passed": false,
+     "why": "AssertionError"
+    },
+    {
+     "idx": 821,
+     "asked_line": 8,
+     "number_written": 1,
+     "status": "no_parse",
+     "passed": false,
+     "why": "does not parse"
+    },
+    {
+     "idx": 344,
+     "asked_line": 13,
+     "number_written": 12,
+     "status": "run",
+     "passed": false,
+     "why": "timeout"
+    },
+    {
+     "idx": 1068,
+     "asked_line": 8,
+     "number_written": 1,
+     "status": "no_parse",
+     "passed": false,
+     "why": "does not parse"
+    }
+   ]
+  }
+ }
+}
